@@ -1,0 +1,11 @@
+Installation
+It is critical to keep in mind that this is a project and not a library. It is not recommended to install this package via * require*. This type of project should be immediately uploaded to your web server's public directory.
+
+Download a pre-installed version of this application as a ZIP archive from the downloads area. [** Releases**](https://github.com/4dboard/yxorP/releases/).
+
+The Dashboard
+🍦 The Dashboard component provides an application-specific JavaScript dashboard that connects with a PHP-written on-disk database adapted to the application's needs. Vanilla Dashboard, a free and open source program, may be downloaded from the internet. Numerous "Easter Eggs" are scattered around the Dashboard. The "Who Is Online," "Live Chat," and "Who Is Online" services, as well as a variety of other features, are all wrapped up in an easy-to-use CSS-based user interface that is available for download for free.
+
+ 
+Development Environment
+A Liberating Dev Tool For All Your Projects LAMP recipe, which may be purchased from the link above, are required in order to complete the Lando - A Liberating Dev Tool For All Your Projects project. You may use the Lando - A Liberating Dev Tool For All Your Projects project for all of your projects since it enables you to either "plug and play" on PHP-compatible PCs or create in a LAMP environment. If you need any further information regarding this project, please visit the section under "Frequently Asked Questions." Worldwide, professional developers use local development and DevOps technologies on a daily basis, with the United States having the highest concentration of such technologies. In spite of the fact that there are insufficient instruments to assist in the development process, it is possible to transcend the conceptual limitations imposed by this situation. Concentrating your attention on the most important activities will allow you to save time, money, and frustration in the long run. Focusing your efforts on the most important tasks may help to alleviate some of the stress.
