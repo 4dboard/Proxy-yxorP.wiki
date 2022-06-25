@@ -1,15 +1,2529 @@
 
+## Structure
+
+### \ Namespaces \ Classes
+
+| Class | Description |
+|-------|-------------|
+| [`BarBucCommand`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/BarBucCommand.md) | Base class for all commands.|
+| [`BlockListPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/BlockListPlugin.md) | |
+| [`ComposerAutoloaderInitc066c7ec9ff8668257accf86723d8f09`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ComposerAutoloaderInitc066c7ec9ff8668257accf86723d8f09.md) | |
+| [`CookiePlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/CookiePlugin.md) | |
+| [`D`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/D.md) | |
+| [`DailyMotionPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/DailyMotionPlugin.md) | |
+| [`Foo1Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Foo1Command.md) | Base class for all commands.|
+| [`Foo2Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Foo2Command.md) | Base class for all commands.|
+| [`Foo3Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Foo3Command.md) | Base class for all commands.|
+| [`Foo4Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Foo4Command.md) | Base class for all commands.|
+| [`Foo5Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Foo5Command.md) | Base class for all commands.|
+| [`Foo6Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Foo6Command.md) | Base class for all commands.|
+| [`FooCommand`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/FooCommand.md) | Base class for all commands.|
+| [`FooOptCommand`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/FooOptCommand.md) | Base class for all commands.|
+| [`FooSubnamespaced1Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/FooSubnamespaced1Command.md) | Base class for all commands.|
+| [`FooSubnamespaced2Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/FooSubnamespaced2Command.md) | Base class for all commands.|
+| [`FoobarCommand`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/FoobarCommand.md) | Base class for all commands.|
+| [`HeaderRewritePlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/HeaderRewritePlugin.md) | |
+| [`LogPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/LogPlugin.md) | |
+| [`Objet`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Objet.md) | |
+| [`OverridePlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/OverridePlugin.md) | |
+| [`Parsedown`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Parsedown.md) | |
+| [`Pimple`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Pimple.md) | Pimple main class.|
+| [`ProxifyPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ProxifyPlugin.md) | |
+| [`StreamPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/StreamPlugin.md) | |
+| [`Symfony_Component_Debug_Tests_Fixtures_PEARClass`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony_Component_Debug_Tests_Fixtures_PEARClass.md) | |
+| [`TestCommand`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/TestCommand.md) | Base class for all commands.|
+| [`TestTiti`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/TestTiti.md) | Base class for all commands.|
+| [`TestToto`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/TestToto.md) | Base class for all commands.|
+| [`Twig_Autoloader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Autoloader.md) | Autoloads Twig classes.|
+| [`Twig_BaseNodeVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_BaseNodeVisitor.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
+| [`Twig_CacheInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_CacheInterface.md) | Interface implemented by cache classes.|
+| [`Twig_Cache_Filesystem`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Cache_Filesystem.md) | Implements a cache on the filesystem.|
+| [`Twig_Cache_Null`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Cache_Null.md) | Implements a no-cache strategy.|
+| [`Twig_Compiler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Compiler.md) | Compiles a node to PHP code.|
+| [`Twig_ContainerRuntimeLoader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_ContainerRuntimeLoader.md) | Lazily loads Twig runtime implementations from a PSR-11 container.|
+| [`Twig_Environment`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Environment.md) | Stores the Twig configuration and renders templates.|
+| [`Twig_Error`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Error.md) | Twig base exception.|
+| [`Twig_Error_Loader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Error_Loader.md) | Exception thrown when an error occurs during template loading.|
+| [`Twig_Error_Runtime`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Error_Runtime.md) | Exception thrown when an error occurs at runtime.|
+| [`Twig_Error_Syntax`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Error_Syntax.md) | \Exception thrown when a syntax error occurs during lexing or parsing of a template.|
+| [`Twig_ExistsLoaderInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_ExistsLoaderInterface.md) | Adds an exists() method for loaders.|
+| [`Twig_ExpressionParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_ExpressionParser.md) | |
+| [`Twig_Extension`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension.md) | |
+| [`Twig_ExtensionInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_ExtensionInterface.md) | Interface implemented by extension classes.|
+| [`Twig_Extension_Core`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_Core.md) | |
+| [`Twig_Extension_Debug`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_Debug.md) | |
+| [`Twig_Extension_Escaper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_Escaper.md) | |
+| [`Twig_Extension_GlobalsInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_GlobalsInterface.md) | Enables usage of the deprecated Twig\Extension\AbstractExtension::getGlobals() method.|
+| [`Twig_Extension_InitRuntimeInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_InitRuntimeInterface.md) | Enables usage of the deprecated Twig\Extension\AbstractExtension::initRuntime() method.|
+| [`Twig_Extension_Optimizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_Optimizer.md) | |
+| [`Twig_Extension_Profiler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_Profiler.md) | |
+| [`Twig_Extension_Sandbox`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_Sandbox.md) | |
+| [`Twig_Extension_Staging`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_Staging.md) | |
+| [`Twig_Extension_StringLoader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Extension_StringLoader.md) | |
+| [`Twig_FactoryRuntimeLoader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_FactoryRuntimeLoader.md) | Lazy loads the runtime implementations for a Twig element.|
+| [`Twig_FileExtensionEscapingStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_FileExtensionEscapingStrategy.md) | Default autoescaping strategy based on file names.|
+| [`Twig_Filter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Filter.md) | Represents a template filter.|
+| [`Twig_Filter_Function`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Filter_Function.md) | Represents a function template filter.|
+| [`Twig_Filter_Method`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Filter_Method.md) | Represents a method template filter.|
+| [`Twig_Filter_Node`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Filter_Node.md) | Represents a template filter as a node.|
+| [`Twig_Function`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Function.md) | Represents a template function.|
+| [`Twig_Function_Function`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Function_Function.md) | Represents a function template function.|
+| [`Twig_Function_Method`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Function_Method.md) | Represents a method template function.|
+| [`Twig_Function_Node`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Function_Node.md) | Represents a template function as a node.|
+| [`Twig_Lexer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Lexer.md) | Lexes a template string.|
+| [`Twig_LoaderInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_LoaderInterface.md) | Interface all loaders must implement.|
+| [`Twig_Loader_Array`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Loader_Array.md) | Loads a template from an array.|
+| [`Twig_Loader_Chain`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Loader_Chain.md) | Loads templates from other loaders.|
+| [`Twig_Loader_Filesystem`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Loader_Filesystem.md) | Loads template from the filesystem.|
+| [`Twig_Markup`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Markup.md) | Marks a content as safe.|
+| [`Twig_Node`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node.md) | Represents a node in the AST.|
+| [`Twig_NodeCaptureInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeCaptureInterface.md) | Represents a node that captures any nested displayable nodes.|
+| [`Twig_NodeOutputInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeOutputInterface.md) | Represents a displayable node in the AST.|
+| [`Twig_NodeTraverser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeTraverser.md) | A node traverser.|
+| [`Twig_NodeVisitorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeVisitorInterface.md) | Interface for node visitor classes.|
+| [`Twig_NodeVisitor_Escaper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeVisitor_Escaper.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
+| [`Twig_NodeVisitor_Optimizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeVisitor_Optimizer.md) | Tries to optimize the AST.|
+| [`Twig_NodeVisitor_SafeAnalysis`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeVisitor_SafeAnalysis.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
+| [`Twig_NodeVisitor_Sandbox`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeVisitor_Sandbox.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
+| [`Twig_Node_AutoEscape`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_AutoEscape.md) | Represents an autoescape node.|
+| [`Twig_Node_Block`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Block.md) | Represents a block node.|
+| [`Twig_Node_BlockReference`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_BlockReference.md) | Represents a block call node.|
+| [`Twig_Node_Body`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Body.md) | Represents a body node.|
+| [`Twig_Node_CheckSecurity`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_CheckSecurity.md) | Represents a node in the AST.|
+| [`Twig_Node_Deprecated`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Deprecated.md) | Represents a deprecated node.|
+| [`Twig_Node_Do`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Do.md) | Represents a do node.|
+| [`Twig_Node_Embed`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Embed.md) | Represents an embed node.|
+| [`Twig_Node_Expression`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Array`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Array.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_AssignName`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_AssignName.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Add`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Add.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_And`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_And.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_BitwiseAnd`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_BitwiseAnd.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_BitwiseOr`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_BitwiseOr.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_BitwiseXor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_BitwiseXor.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Concat`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Concat.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Div`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Div.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_EndsWith`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_EndsWith.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Equal`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Equal.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_FloorDiv`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_FloorDiv.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Greater`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Greater.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_GreaterEqual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_GreaterEqual.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_In`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_In.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Less`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Less.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_LessEqual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_LessEqual.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Matches`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Matches.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Mod`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Mod.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Mul`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Mul.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_NotEqual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_NotEqual.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_NotIn`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_NotIn.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Or`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Or.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Power`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Power.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Range`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Range.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_StartsWith`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_StartsWith.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Binary_Sub`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Binary_Sub.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_BlockReference`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_BlockReference.md) | Represents a block call node.|
+| [`Twig_Node_Expression_Call`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Call.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Conditional`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Conditional.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Constant`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Constant.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_ExtensionReference`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_ExtensionReference.md) | Represents an extension call node.|
+| [`Twig_Node_Expression_Filter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Filter.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Filter_Default`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Filter_Default.md) | Returns the value or the default value when it is undefined or empty.|
+| [`Twig_Node_Expression_Function`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Function.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_GetAttr`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_GetAttr.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_MethodCall`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_MethodCall.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Name`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Name.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_NullCoalesce`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_NullCoalesce.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Parent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Parent.md) | Represents a parent node.|
+| [`Twig_Node_Expression_TempName`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_TempName.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Test`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Test.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Test_Constant`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Test_Constant.md) | Checks if a variable is the exact same value as a constant.|
+| [`Twig_Node_Expression_Test_Defined`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Test_Defined.md) | Checks if a variable is defined in the current context.|
+| [`Twig_Node_Expression_Test_Divisibleby`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Test_Divisibleby.md) | Checks if a variable is divisible by a number.|
+| [`Twig_Node_Expression_Test_Even`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Test_Even.md) | Checks if a number is even.|
+| [`Twig_Node_Expression_Test_Null`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Test_Null.md) | Checks that a variable is null.|
+| [`Twig_Node_Expression_Test_Odd`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Test_Odd.md) | Checks if a number is odd.|
+| [`Twig_Node_Expression_Test_Sameas`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Test_Sameas.md) | Checks if a variable is the same as another one (=== in PHP).|
+| [`Twig_Node_Expression_Unary`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Unary.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Unary_Neg`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Unary_Neg.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Unary_Not`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Unary_Not.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Expression_Unary_Pos`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Expression_Unary_Pos.md) | Abstract class for all nodes that represents an expression.|
+| [`Twig_Node_Flush`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Flush.md) | Represents a flush node.|
+| [`Twig_Node_For`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_For.md) | Represents a for node.|
+| [`Twig_Node_ForLoop`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_ForLoop.md) | Internal node used by the for node.|
+| [`Twig_Node_If`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_If.md) | Represents an if node.|
+| [`Twig_Node_Import`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Import.md) | Represents an import node.|
+| [`Twig_Node_Include`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Include.md) | Represents an include node.|
+| [`Twig_Node_Macro`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Macro.md) | Represents a macro node.|
+| [`Twig_Node_Module`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Module.md) | Represents a module node.|
+| [`Twig_Node_Print`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Print.md) | Represents a node that outputs an expression.|
+| [`Twig_Node_Sandbox`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Sandbox.md) | Represents a sandbox node.|
+| [`Twig_Node_SandboxedPrint`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_SandboxedPrint.md) | Adds a check for the __toString() method when the variable is an object and the sandbox is activated.|
+| [`Twig_Node_Set`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Set.md) | Represents a set node.|
+| [`Twig_Node_SetTemp`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_SetTemp.md) | |
+| [`Twig_Node_Spaceless`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Spaceless.md) | Represents a spaceless node.|
+| [`Twig_Node_Text`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_Text.md) | Represents a text node.|
+| [`Twig_Node_With`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Node_With.md) | Represents a nested &quot;with&quot; scope.|
+| [`Twig_Parser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Parser.md) | Default parser implementation.|
+| [`Twig_Profiler_Dumper_Base`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Profiler_Dumper_Base.md) | |
+| [`Twig_Profiler_Dumper_Blackfire`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Profiler_Dumper_Blackfire.md) | |
+| [`Twig_Profiler_Dumper_Html`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Profiler_Dumper_Html.md) | |
+| [`Twig_Profiler_Dumper_Text`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Profiler_Dumper_Text.md) | |
+| [`Twig_Profiler_NodeVisitor_Profiler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Profiler_NodeVisitor_Profiler.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
+| [`Twig_Profiler_Node_EnterProfile`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Profiler_Node_EnterProfile.md) | Represents a profile enter node.|
+| [`Twig_Profiler_Node_LeaveProfile`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Profiler_Node_LeaveProfile.md) | Represents a profile leave node.|
+| [`Twig_Profiler_Profile`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Profiler_Profile.md) | |
+| [`Twig_RuntimeLoaderInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_RuntimeLoaderInterface.md) | Creates runtime implementations for Twig elements (filters/functions/tests).|
+| [`Twig_Sandbox_SecurityError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Sandbox_SecurityError.md) | Exception thrown when a security error occurs at runtime.|
+| [`Twig_Sandbox_SecurityNotAllowedFilterError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Sandbox_SecurityNotAllowedFilterError.md) | Exception thrown when a not allowed filter is used in a template.|
+| [`Twig_Sandbox_SecurityNotAllowedFunctionError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Sandbox_SecurityNotAllowedFunctionError.md) | Exception thrown when a not allowed function is used in a template.|
+| [`Twig_Sandbox_SecurityNotAllowedMethodError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Sandbox_SecurityNotAllowedMethodError.md) | Exception thrown when a not allowed class method is used in a template.|
+| [`Twig_Sandbox_SecurityNotAllowedPropertyError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Sandbox_SecurityNotAllowedPropertyError.md) | Exception thrown when a not allowed class property is used in a template.|
+| [`Twig_Sandbox_SecurityNotAllowedTagError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Sandbox_SecurityNotAllowedTagError.md) | Exception thrown when a not allowed tag is used in a template.|
+| [`Twig_Sandbox_SecurityPolicy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Sandbox_SecurityPolicy.md) | Represents a security policy which need to be enforced when sandbox mode is enabled.|
+| [`Twig_Sandbox_SecurityPolicyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Sandbox_SecurityPolicyInterface.md) | Interface that all security policy classes must implements.|
+| [`Twig_SimpleFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_SimpleFilter.md) | Represents a template filter.|
+| [`Twig_SimpleFunction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_SimpleFunction.md) | Represents a template function.|
+| [`Twig_SimpleTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_SimpleTest.md) | Represents a template test.|
+| [`Twig_Source`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Source.md) | Holds information about a non-compiled Twig template.|
+| [`Twig_SourceContextLoaderInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_SourceContextLoaderInterface.md) | Adds a getSourceContext() method for loaders.|
+| [`Twig_Template`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Template.md) | |
+| [`Twig_TemplateWrapper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TemplateWrapper.md) | Exposes a template to userland.|
+| [`Twig_Test`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Test.md) | Represents a template test.|
+| [`Twig_Test_Function`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Test_Function.md) | Represents a function template test.|
+| [`Twig_Test_IntegrationTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Test_IntegrationTestCase.md) | Integration test helper.|
+| [`Twig_Test_Method`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Test_Method.md) | Represents a method template test.|
+| [`Twig_Test_Node`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Test_Node.md) | Represents a template test as a Node.|
+| [`Twig_Test_NodeTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Test_NodeTestCase.md) | |
+| [`Twig_Token`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Token.md) | Represents a Token.|
+| [`Twig_TokenParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser.md) | Base class for all token parsers.|
+| [`Twig_TokenParserBroker`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParserBroker.md) | Default implementation of a token parser broker.|
+| [`Twig_TokenParserInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParserInterface.md) | Interface implemented by token parsers.|
+| [`Twig_TokenParser_AutoEscape`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_AutoEscape.md) | Marks a section of a template to be escaped or not.|
+| [`Twig_TokenParser_Block`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Block.md) | Marks a section of a template as being reusable.|
+| [`Twig_TokenParser_Deprecated`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Deprecated.md) | Deprecates a section of a template.|
+| [`Twig_TokenParser_Do`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Do.md) | Evaluates an expression, discarding the returned value.|
+| [`Twig_TokenParser_Embed`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Embed.md) | Embeds a template.|
+| [`Twig_TokenParser_Extends`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Extends.md) | Extends a template by another one.|
+| [`Twig_TokenParser_Filter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Filter.md) | Filters a section of a template by applying filters.|
+| [`Twig_TokenParser_Flush`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Flush.md) | Flushes the output to the client.|
+| [`Twig_TokenParser_For`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_For.md) | Loops over each item of a sequence.|
+| [`Twig_TokenParser_From`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_From.md) | Imports macros.|
+| [`Twig_TokenParser_If`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_If.md) | Tests a condition.|
+| [`Twig_TokenParser_Import`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Import.md) | Imports macros.|
+| [`Twig_TokenParser_Include`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Include.md) | Includes a template.|
+| [`Twig_TokenParser_Macro`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Macro.md) | Defines a macro.|
+| [`Twig_TokenParser_Sandbox`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Sandbox.md) | Marks a section of a template as untrusted code that must be evaluated in the sandbox mode.|
+| [`Twig_TokenParser_Set`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Set.md) | Defines a variable.|
+| [`Twig_TokenParser_Spaceless`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Spaceless.md) | Remove whitespaces between HTML tags.|
+| [`Twig_TokenParser_Use`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_Use.md) | Imports blocks defined in another template into the current template.|
+| [`Twig_TokenParser_With`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParser_With.md) | Creates a nested scope.|
+| [`Twig_TokenStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenStream.md) | Represents a token stream.|
+| [`Twig_Util_DeprecationCollector`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Util_DeprecationCollector.md) | |
+| [`Twig_Util_TemplateDirIterator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_Util_TemplateDirIterator.md) | |
+| [`TwitterPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/TwitterPlugin.md) | |
+| [`UseTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/UseTest.md) | |
+| [`YoutubePlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/YoutubePlugin.md) | |
+| [`ab`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ab.md) | |
+| [`customSingleton`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/customSingleton.md) | |
+| [`customSingletonConfiguration`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/customSingletonConfiguration.md) | |
+| [`erMyClass1`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/erMyClass1.md) | |
+| [`erMyClass2`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/erMyClass2.md) | |
+| [`erYourClass1`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/erYourClass1.md) | |
+| [`erYourClass2`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/erYourClass2.md) | |
+| [`extTranslationTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/extTranslationTest.md) | |
+| [`ezcBase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBase.md) | Base class implements the methods needed to use the eZ components.|
+| [`ezcBaseAutoloadException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseAutoloadException.md) | ezcBaseAutoloadException is thrown whenever a class can not be found with<br />the autoload mechanism.|
+| [`ezcBaseAutoloadOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseAutoloadOptions.md) | Class containing the basic options for ezcBase&#039; autoload.|
+| [`ezcBaseDoubleClassRepositoryPrefixException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseDoubleClassRepositoryPrefixException.md) | ezcBaseDoubleClassRepositoryPrefixException is thrown whenever you try to<br />register a class repository with a prefix that has already been added<br />before.|
+| [`ezcBaseException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseException.md) | ezcBaseException is a container from which all other exceptions in the<br />components library descent.|
+| [`ezcBaseExtensionNotFoundException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseExtensionNotFoundException.md) | ezcBaseExtensionNotFoundException is thrown when a requested PHP extension was not found.|
+| [`ezcBaseFeatures`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFeatures.md) | Provides methods needed to check for features.|
+| [`ezcBaseFeaturesUnixTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFeaturesUnixTest.md) | |
+| [`ezcBaseFeaturesWindowsTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFeaturesWindowsTest.md) | |
+| [`ezcBaseFileCalculateRelativePathTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileCalculateRelativePathTest.md) | |
+| [`ezcBaseFileCopyRecursiveTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileCopyRecursiveTest.md) | |
+| [`ezcBaseFileException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileException.md) | ezcBaseFileException is the exception from which all file related exceptions<br />inherit.|
+| [`ezcBaseFileFindContext`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileFindContext.md) | Struct which defines the information collected by the file walker for locating files.|
+| [`ezcBaseFileFindRecursiveTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileFindRecursiveTest.md) | |
+| [`ezcBaseFileIoException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileIoException.md) | ezcBaseFileIoException is thrown when a problem occurs while writing<br />and reading to/from an open file.|
+| [`ezcBaseFileIsAbsoluteTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileIsAbsoluteTest.md) | |
+| [`ezcBaseFileNotFoundException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileNotFoundException.md) | ezcBaseFileNotFoundException is thrown when a file or directory was tried to<br />be opened, but did not exist.|
+| [`ezcBaseFilePermissionException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFilePermissionException.md) | ezcBaseFilePermissionException is thrown whenever a permission problem with<br />a file, directory or stream occurred.|
+| [`ezcBaseFileRemoveRecursiveTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFileRemoveRecursiveTest.md) | |
+| [`ezcBaseFunctionalityNotSupportedException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseFunctionalityNotSupportedException.md) | The ezcBaseFunctionalityNotSupportedException is thrown when a requested<br />PHP function was not found.|
+| [`ezcBaseInit`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseInit.md) | Provides a method to implement delayed initialization of objects.|
+| [`ezcBaseInitCallbackConfiguredException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseInitCallbackConfiguredException.md) | ezcBaseInitCallbackConfiguredException is thrown when you try to assign a<br />callback clasname to an identifier, while there is already a callback class<br />configured for this identifier.|
+| [`ezcBaseInitInvalidCallbackClassException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseInitInvalidCallbackClassException.md) | Exception that is thrown if an invalid class is passed as callback class for<br />delayed object configuration.|
+| [`ezcBaseInitTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseInitTest.md) | |
+| [`ezcBaseInvalidParentClassException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseInvalidParentClassException.md) | Exception that is thrown if an invalid class is passed as custom class.|
+| [`ezcBaseMetaData`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseMetaData.md) | Base class implements ways of fetching information about the installed<br />eZ Components. It knows whether to use the PEAR registry or the bundled XML<br />file, depending on how eZ Components is installed.|
+| [`ezcBaseMetaDataPearReader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseMetaDataPearReader.md) | Base class implements ways of fetching information about the installed<br />eZ Components when installed as tarball.|
+| [`ezcBaseMetaDataPearTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseMetaDataPearTest.md) | |
+| [`ezcBaseMetaDataTarballReader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseMetaDataTarballReader.md) | Base class implements ways of fetching information about the installed<br />eZ Components when installed as tarball.|
+| [`ezcBaseOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseOptions.md) | Base options class for all eZ components.|
+| [`ezcBaseOptionsTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseOptionsTest.md) | |
+| [`ezcBasePropertyNotFoundException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBasePropertyNotFoundException.md) | ezcBasePropertyNotFoundException is thrown whenever a non existent property<br />is accessed in the Components library.|
+| [`ezcBasePropertyPermissionException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBasePropertyPermissionException.md) | ezcBasePropertyPermissionException is thrown whenever a read-only property<br />is tried to be changed, or when a write-only property was accessed for reading.|
+| [`ezcBaseRepositoryDirectory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseRepositoryDirectory.md) | Struct which defines a repository directory.|
+| [`ezcBaseSettingNotFoundException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseSettingNotFoundException.md) | ezcBaseSettingNotFoundException is thrown whenever there is a name passed as<br />part as the options array to setOptions() for an option that doesn&#039;t exist.|
+| [`ezcBaseSettingValueException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseSettingValueException.md) | ezcBaseSettingValueExeception is thrown whenever a value to a class&#039;<br />configuration option is either of the wrong type, or has a wrong value.|
+| [`ezcBaseStruct`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseStruct.md) | Base class for all struct classes.|
+| [`ezcBaseStructTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseStructTest.md) | |
+| [`ezcBaseTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseTest.md) | |
+| [`ezcBaseTestOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseTestOptions.md) | Base options class for all eZ components.|
+| [`ezcBaseValueException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseValueException.md) | ezcBaseValueException is thrown whenever the type or value of the given<br />variable is not as expected.|
+| [`ezcBaseWhateverException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseWhateverException.md) | ezcBaseWhateverException is thrown whenever something is so seriously wrong.|
+| [`ezcConverterDocbookEzXmlOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcConverterDocbookEzXmlOptionsTests.md) | Test suite for class.|
+| [`ezcConverterEzXmlDocbookOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcConverterEzXmlDocbookOptionsTests.md) | Test suite for class.|
+| [`ezcConverterOdtOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcConverterOdtOptionsTests.md) | Test suite for class.|
+| [`ezcConverterOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcConverterOptionsTests.md) | Test suite for class.|
+| [`ezcConverterRstOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcConverterRstOptionsTests.md) | Test suite for class.|
+| [`ezcConverterWikiOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcConverterWikiOptionsTests.md) | Test suite for class.|
+| [`ezcConverterXsltOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcConverterXsltOptionsTests.md) | Test suite for class.|
+| [`ezcDocument`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocument.md) | A base class for document type handlers.|
+| [`ezcDocumentAlnumListItemGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentAlnumListItemGenerator.md) | List item generator|
+| [`ezcDocumentAlphaListItemGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentAlphaListItemGenerator.md) | Numbered list item generator|
+| [`ezcDocumentBBCode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCode.md) | Document handler for BBCode text documents.|
+| [`ezcDocumentBBCodeBlockLevelNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeBlockLevelNode.md) | Struct for BBCode document block level abstract syntax tree nodes|
+| [`ezcDocumentBBCodeBulletListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeBulletListNode.md) | Struct for BBCode document bullet list abstract syntax tree nodes|
+| [`ezcDocumentBBCodeClosingTagNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeClosingTagNode.md) | Struct for BBCode document inline abstract syntax tree nodes|
+| [`ezcDocumentBBCodeDocbookVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeDocbookVisitor.md) | Docbook visitor for the BBCode AST.|
+| [`ezcDocumentBBCodeDocbookVisitorTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeDocbookVisitorTests.md) | Test suite for class.|
+| [`ezcDocumentBBCodeDocumentNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeDocumentNode.md) | Struct for BBCode document abstract syntax tree root nodes|
+| [`ezcDocumentBBCodeEmailPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeEmailPlugin.md) | Visitor for bbcode email tags|
+| [`ezcDocumentBBCodeEmphasisPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeEmphasisPlugin.md) | Visitor for bbcode emphasis tags|
+| [`ezcDocumentBBCodeEndOfFileToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeEndOfFileToken.md) | Struct for BBCode document end of file tokens|
+| [`ezcDocumentBBCodeEnumeratedListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeEnumeratedListNode.md) | Struct for BBCode document enumerated list abstract syntax tree nodes|
+| [`ezcDocumentBBCodeImagePlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeImagePlugin.md) | Visitor for bbcode url tags|
+| [`ezcDocumentBBCodeInlineLiteralNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeInlineLiteralNode.md) | Struct for BBCode document inline literal abstract syntax tree nodes|
+| [`ezcDocumentBBCodeLineBreakToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeLineBreakToken.md) | Struct for BBCode document inline line break tokens|
+| [`ezcDocumentBBCodeListEndNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeListEndNode.md) | Struct for BBCode document list end abstract syntax tree nodes|
+| [`ezcDocumentBBCodeListItemNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeListItemNode.md) | Struct for BBCode document inline literal abstract syntax tree nodes|
+| [`ezcDocumentBBCodeListItemToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeListItemToken.md) | Struct for BBCode document nline markup tokens|
+| [`ezcDocumentBBCodeListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeListNode.md) | Struct for BBCode document list abstract syntax tree nodes|
+| [`ezcDocumentBBCodeLiteralBlockNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeLiteralBlockNode.md) | Struct for BBCode document literal block abstract syntax tree nodes|
+| [`ezcDocumentBBCodeLiteralBlockToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeLiteralBlockToken.md) | Struct for BBCode document literal block tokens|
+| [`ezcDocumentBBCodeNewLineToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeNewLineToken.md) | Struct for BBCode document new line tokens|
+| [`ezcDocumentBBCodeNoMarkupPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeNoMarkupPlugin.md) | Visitor for bbcode emphasis tags|
+| [`ezcDocumentBBCodeNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeNode.md) | Struct for BBCode document document abstract syntax tree nodes|
+| [`ezcDocumentBBCodeOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeOptions.md) | Class containing the basic options for the ezcDocumentBBCode.|
+| [`ezcDocumentBBCodeParagraphNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeParagraphNode.md) | Struct for BBCode document paragraph abstract syntax tree nodes|
+| [`ezcDocumentBBCodeParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeParser.md) | Parser for bbcode documents.|
+| [`ezcDocumentBBCodeParserTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeParserTests.md) | Test suite for class.|
+| [`ezcDocumentBBCodePlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodePlugin.md) | Visitor for bbcode plugins|
+| [`ezcDocumentBBCodeQuotePlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeQuotePlugin.md) | Visitor for bbcode emphasis tags|
+| [`ezcDocumentBBCodeSpecialCharsToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeSpecialCharsToken.md) | Struct for BBCode document special character tokens|
+| [`ezcDocumentBBCodeTagCloseToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeTagCloseToken.md) | Struct for BBCode document nline markup tokens|
+| [`ezcDocumentBBCodeTagNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeTagNode.md) | Struct for BBCode document inline abstract syntax tree nodes|
+| [`ezcDocumentBBCodeTagOpenToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeTagOpenToken.md) | Struct for BBCode document nline markup tokens|
+| [`ezcDocumentBBCodeTextLineToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeTextLineToken.md) | Struct for BBCode document text line tokens|
+| [`ezcDocumentBBCodeTextNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeTextNode.md) | Struct for BBCode document abstract syntax tree text nodes|
+| [`ezcDocumentBBCodeToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeToken.md) | Struct for BBCode document document tokens|
+| [`ezcDocumentBBCodeTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeTokenizer.md) | Tokenizer for bbcode documents|
+| [`ezcDocumentBBCodeTokenizerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeTokenizerTests.md) | Test suite for class.|
+| [`ezcDocumentBBCodeUrlPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeUrlPlugin.md) | Visitor for bbcode url tags|
+| [`ezcDocumentBBCodeVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeVisitor.md) | Abstract visitor base for BBCode documents represented by the parser AST.|
+| [`ezcDocumentBBCodeWhitespaceToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBBCodeWhitespaceToken.md) | Struct for BBCode document whitespace tokens|
+| [`ezcDocumentBulletListItemGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentBulletListItemGenerator.md) | List item generator.|
+| [`ezcDocumentConfluenceWiki`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConfluenceWiki.md) | Document handler for Confluence wiki text documents.|
+| [`ezcDocumentConversionException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConversionException.md) | Exception thrown, when the RST parser could not parse asome token sequence.|
+| [`ezcDocumentConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverter.md) | A base class for document type converters.|
+| [`ezcDocumentConverterDocbookToEzXmlTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverterDocbookToEzXmlTests.md) | Test suite for class.|
+| [`ezcDocumentConverterDocbookToHtmlTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverterDocbookToHtmlTests.md) | Test suite for class.|
+| [`ezcDocumentConverterDocbookToHtmlXsltTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverterDocbookToHtmlXsltTests.md) | Test suite for class.|
+| [`ezcDocumentConverterDocbookToOdtTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverterDocbookToOdtTests.md) | Test suite for class.|
+| [`ezcDocumentConverterDocbookToRstTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverterDocbookToRstTests.md) | Test suite for class.|
+| [`ezcDocumentConverterDocbookToWikiTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverterDocbookToWikiTests.md) | Test suite for class.|
+| [`ezcDocumentConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverterOptions.md) | Class containing the basic options for the ezcDocumentConverter|
+| [`ezcDocumentConverterTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentConverterTests.md) | Test suite for class.|
+| [`ezcDocumentCreoleWiki`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentCreoleWiki.md) | Document handler for Creole wiki text documents.|
+| [`ezcDocumentDocbook`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbook.md) | The document handler for the docbook document markup.|
+| [`ezcDocumentDocbookOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookOptions.md) | Class containing the basic options for the ezcDocumentDocbook class.|
+| [`ezcDocumentDocbookOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookOptionsTests.md) | Test suite for class.|
+| [`ezcDocumentDocbookTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookTests.md) | Test suite for class.|
+| [`ezcDocumentDocbookToEzXmlAnchorHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlAnchorHandler.md) | Visit anchor elements.|
+| [`ezcDocumentDocbookToEzXmlCommentHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlCommentHandler.md) | Visit docbook comment.|
+| [`ezcDocumentDocbookToEzXmlConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlConverter.md) | Converter for docbook to XEzXml with a PHP callback based mechanism, for fast<br />and easy PHP based extensible transformations.|
+| [`ezcDocumentDocbookToEzXmlConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlConverterOptions.md) | Class containing the basic options for the ezcDocumentEzp3Xml class|
+| [`ezcDocumentDocbookToEzXmlEmphasisHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlEmphasisHandler.md) | Visit emphasis.|
+| [`ezcDocumentDocbookToEzXmlExternalLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlExternalLinkHandler.md) | Visit external links.|
+| [`ezcDocumentDocbookToEzXmlFootnoteHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlFootnoteHandler.md) | Visit footnotes|
+| [`ezcDocumentDocbookToEzXmlIgnoreHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlIgnoreHandler.md) | Handler for elements, which are safe to ignore|
+| [`ezcDocumentDocbookToEzXmlInternalLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlInternalLinkHandler.md) | Visit internal links.|
+| [`ezcDocumentDocbookToEzXmlItemizedListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlItemizedListHandler.md) | Visit itemized lists|
+| [`ezcDocumentDocbookToEzXmlLiteralLayoutHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlLiteralLayoutHandler.md) | Visit literallayout elements|
+| [`ezcDocumentDocbookToEzXmlMappingHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlMappingHandler.md) | Simple mapping handler|
+| [`ezcDocumentDocbookToEzXmlOrderedListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlOrderedListHandler.md) | Visit ordered lists.|
+| [`ezcDocumentDocbookToEzXmlParagraphHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlParagraphHandler.md) | Visit paragraphs|
+| [`ezcDocumentDocbookToEzXmlRecurseHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlRecurseHandler.md) | Handler for elements, which are self to ignore itself, and just should rbe<br />recursed into.|
+| [`ezcDocumentDocbookToEzXmlSectionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlSectionHandler.md) | Visit docbook sections.|
+| [`ezcDocumentDocbookToEzXmlTableCellHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlTableCellHandler.md) | Visit table cells|
+| [`ezcDocumentDocbookToEzXmlTableHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlTableHandler.md) | Visit table|
+| [`ezcDocumentDocbookToEzXmlTitleHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToEzXmlTitleHandler.md) | Visit docbook section titles|
+| [`ezcDocumentDocbookToHtmlAnchorHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlAnchorHandler.md) | Visit anchor elements|
+| [`ezcDocumentDocbookToHtmlBaseHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlBaseHandler.md) | Basic converter which stores a list of handlers for each node in the docbook<br />element tree. Those handlers will be executed for the elements, when found.|
+| [`ezcDocumentDocbookToHtmlBlockquoteHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlBlockquoteHandler.md) | Visit blockquotes|
+| [`ezcDocumentDocbookToHtmlCommentHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlCommentHandler.md) | Visit docbook comment.|
+| [`ezcDocumentDocbookToHtmlConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlConverter.md) | Converter for docbook to XHtml with a PHP callback based mechanism, for fast<br />and easy PHP based extensible transformations.|
+| [`ezcDocumentDocbookToHtmlConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlConverterOptions.md) | Class containing the basic options for the ezcDocumentEzp3Xml class|
+| [`ezcDocumentDocbookToHtmlDefinitionListEntryHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlDefinitionListEntryHandler.md) | Visit definition list entries|
+| [`ezcDocumentDocbookToHtmlEmphasisHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlEmphasisHandler.md) | Visit emphasis|
+| [`ezcDocumentDocbookToHtmlExternalLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlExternalLinkHandler.md) | Visit external links|
+| [`ezcDocumentDocbookToHtmlFootnoteHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlFootnoteHandler.md) | Visit footnotes|
+| [`ezcDocumentDocbookToHtmlHeadHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlHeadHandler.md) | Visit docbook sectioninfo elements|
+| [`ezcDocumentDocbookToHtmlIgnoreHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlIgnoreHandler.md) | Handler for elements, which are safe to ignore|
+| [`ezcDocumentDocbookToHtmlInternalLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlInternalLinkHandler.md) | Visit internal links.|
+| [`ezcDocumentDocbookToHtmlLiteralLayoutHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlLiteralLayoutHandler.md) | Visit literallayout elements|
+| [`ezcDocumentDocbookToHtmlMappingHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlMappingHandler.md) | Simple mapping handler|
+| [`ezcDocumentDocbookToHtmlMediaObjectHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlMediaObjectHandler.md) | Visit media objects|
+| [`ezcDocumentDocbookToHtmlParagraphHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlParagraphHandler.md) | Visit paragraphs|
+| [`ezcDocumentDocbookToHtmlSectionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlSectionHandler.md) | Visit docbook sections|
+| [`ezcDocumentDocbookToHtmlSpecialParagraphHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlSpecialParagraphHandler.md) | Visit special paragraphs|
+| [`ezcDocumentDocbookToHtmlTableCellHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlTableCellHandler.md) | Visit table cells|
+| [`ezcDocumentDocbookToHtmlXsltConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlXsltConverter.md) | Converter for Docbook documents to XHtml using an available XSLT.|
+| [`ezcDocumentDocbookToHtmlXsltConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToHtmlXsltConverterOptions.md) | Class containing the basic options for the docbook to HTMl conversion.|
+| [`ezcDocumentDocbookToOdtAnchorHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtAnchorHandler.md) | Visit anchors.|
+| [`ezcDocumentDocbookToOdtBaseHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtBaseHandler.md) | Base class for ODT visitor handlers.|
+| [`ezcDocumentDocbookToOdtCommentHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtCommentHandler.md) | Visit comments.|
+| [`ezcDocumentDocbookToOdtConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtConverter.md) | Converter for docbook to ODT with a PHP callback based mechanism, for fast<br />and easy PHP based extensible transformations.|
+| [`ezcDocumentDocbookToOdtConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtConverterOptions.md) | Class containing the basic options for the ezcDocumentToOdtConverter.|
+| [`ezcDocumentDocbookToOdtFootnoteHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtFootnoteHandler.md) | Visit footnotes.|
+| [`ezcDocumentDocbookToOdtIgnoreHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtIgnoreHandler.md) | Handler for elements, which are safe to be ignored.|
+| [`ezcDocumentDocbookToOdtInlineHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtInlineHandler.md) | Visit inline elements.|
+| [`ezcDocumentDocbookToOdtLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtLinkHandler.md) | Visit links.|
+| [`ezcDocumentDocbookToOdtListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtListHandler.md) | Visit lists.|
+| [`ezcDocumentDocbookToOdtLiteralLayoutHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtLiteralLayoutHandler.md) | Visit literallayout sections.|
+| [`ezcDocumentDocbookToOdtMappingHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtMappingHandler.md) | Simple mapping handler|
+| [`ezcDocumentDocbookToOdtMediaObjectHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtMediaObjectHandler.md) | Visit media objects.|
+| [`ezcDocumentDocbookToOdtPageBreakHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtPageBreakHandler.md) | Visit page-breaks.|
+| [`ezcDocumentDocbookToOdtParagraphHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtParagraphHandler.md) | Visit paragraphs.|
+| [`ezcDocumentDocbookToOdtSectionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtSectionHandler.md) | Visit docbook sections.|
+| [`ezcDocumentDocbookToOdtTableHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtTableHandler.md) | Visit tables.|
+| [`ezcDocumentDocbookToOdtUlinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToOdtUlinkHandler.md) | Visit ulinks.|
+| [`ezcDocumentDocbookToRstBaseHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstBaseHandler.md) | Basic converter which stores a list of handlers for each node in the docbook<br />element tree. Those handlers will be executed for the elements, when found.|
+| [`ezcDocumentDocbookToRstBeginPageHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstBeginPageHandler.md) | Visit begin page elements|
+| [`ezcDocumentDocbookToRstBlockquoteHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstBlockquoteHandler.md) | Visit blockquotes|
+| [`ezcDocumentDocbookToRstCitationHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstCitationHandler.md) | Visit citations|
+| [`ezcDocumentDocbookToRstCommentHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstCommentHandler.md) | Visit docbook comment|
+| [`ezcDocumentDocbookToRstConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstConverter.md) | Converter for docbook to Rst with a PHP callback based mechanism, for fast<br />and easy PHP based extensible transformations.|
+| [`ezcDocumentDocbookToRstConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstConverterOptions.md) | Class containing the basic options for the ezcDocumentEzp3Xml class|
+| [`ezcDocumentDocbookToRstEmphasisHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstEmphasisHandler.md) | Visit emphasis|
+| [`ezcDocumentDocbookToRstExternalLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstExternalLinkHandler.md) | Visit external links|
+| [`ezcDocumentDocbookToRstFootnoteHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstFootnoteHandler.md) | Visit footnotes|
+| [`ezcDocumentDocbookToRstHeadHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstHeadHandler.md) | Visit docbook sectioninfo elements|
+| [`ezcDocumentDocbookToRstIgnoreHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstIgnoreHandler.md) | Handler for elements, which are safe to ignore|
+| [`ezcDocumentDocbookToRstInlineMediaObjectHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstInlineMediaObjectHandler.md) | Visit inline media objects|
+| [`ezcDocumentDocbookToRstInternalLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstInternalLinkHandler.md) | Visit internal links.|
+| [`ezcDocumentDocbookToRstItemizedListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstItemizedListHandler.md) | Visit itemized list / bullet lists|
+| [`ezcDocumentDocbookToRstLiteralHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstLiteralHandler.md) | Visit inline literals|
+| [`ezcDocumentDocbookToRstLiteralLayoutHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstLiteralLayoutHandler.md) | Visit literallayout elements|
+| [`ezcDocumentDocbookToRstMediaObjectHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstMediaObjectHandler.md) | Visit media objects|
+| [`ezcDocumentDocbookToRstOrderedListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstOrderedListHandler.md) | Visit itemized list / bullet lists|
+| [`ezcDocumentDocbookToRstParagraphHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstParagraphHandler.md) | Visit paragraphs|
+| [`ezcDocumentDocbookToRstRecurseHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstRecurseHandler.md) | Handler for elements, which are safe to ignore, but into which contents<br />should be recursed, so the childs are still converted.|
+| [`ezcDocumentDocbookToRstSectionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstSectionHandler.md) | Visit docbook sections|
+| [`ezcDocumentDocbookToRstSpecialParagraphHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstSpecialParagraphHandler.md) | Visit special paragraphs.|
+| [`ezcDocumentDocbookToRstTableHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstTableHandler.md) | Visit tables|
+| [`ezcDocumentDocbookToRstVariableListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToRstVariableListHandler.md) | Visit itemized list / bullet lists|
+| [`ezcDocumentDocbookToWikiBaseHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiBaseHandler.md) | Basic converter which stores a list of handlers for each node in the docbook<br />element tree. Those handlers will be executed for the elements, when found.|
+| [`ezcDocumentDocbookToWikiBeginPageHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiBeginPageHandler.md) | Visit begin page elements|
+| [`ezcDocumentDocbookToWikiConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiConverter.md) | Converter for docbook to Wiki with a PHP callback based mechanism, for fast<br />and easy PHP based extensible transformations.|
+| [`ezcDocumentDocbookToWikiConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiConverterOptions.md) | Class containing the basic options for the ezcDocumentEzp3Xml class|
+| [`ezcDocumentDocbookToWikiEmphasisHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiEmphasisHandler.md) | Visit emphasis.|
+| [`ezcDocumentDocbookToWikiExternalLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiExternalLinkHandler.md) | Visit external links.|
+| [`ezcDocumentDocbookToWikiIgnoreHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiIgnoreHandler.md) | Handler for elements, which are safe to ignore.|
+| [`ezcDocumentDocbookToWikiInlineMediaObjectHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiInlineMediaObjectHandler.md) | Visit inline media objects|
+| [`ezcDocumentDocbookToWikiInternalLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiInternalLinkHandler.md) | Visit internal links.|
+| [`ezcDocumentDocbookToWikiItemizedListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiItemizedListHandler.md) | Visit itemized list / bullet lists.|
+| [`ezcDocumentDocbookToWikiLiteralHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiLiteralHandler.md) | Visit inline literals|
+| [`ezcDocumentDocbookToWikiLiteralLayoutHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiLiteralLayoutHandler.md) | Visit literallayout elements|
+| [`ezcDocumentDocbookToWikiMediaObjectHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiMediaObjectHandler.md) | Visit media objects|
+| [`ezcDocumentDocbookToWikiOrderedListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiOrderedListHandler.md) | Visit ordered list / enumerated lists|
+| [`ezcDocumentDocbookToWikiParagraphHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiParagraphHandler.md) | Visit paragraphs|
+| [`ezcDocumentDocbookToWikiRecurseHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiRecurseHandler.md) | Handler for elements, which are safe to ignore|
+| [`ezcDocumentDocbookToWikiSectionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiSectionHandler.md) | Visit docbook sections|
+| [`ezcDocumentDocbookToWikiTableHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocbookToWikiTableHandler.md) | Visit tables.|
+| [`ezcDocumentDocumentTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDocumentTests.md) | Test suite for class.|
+| [`ezcDocumentDokuwikiWiki`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentDokuwikiWiki.md) | Document handler for Dokuwiki wiki text documents.|
+| [`ezcDocumentElementVisitorConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentElementVisitorConverter.md) | Basic converter which stores a list of handlers for each node in the docbook<br />element tree. Those handlers will be executed for the elements, when found.|
+| [`ezcDocumentElementVisitorHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentElementVisitorHandler.md) | Abstract base handler class for conversions done by converters extending<br />from ezcDocumentDocbookElementVisitorConverter.|
+| [`ezcDocumentErroneousXmlException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentErroneousXmlException.md) | General exception container for the Document component.|
+| [`ezcDocumentException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentException.md) | General exception container for the Document component.|
+| [`ezcDocumentEzXml`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXml.md) | The document handler for the eZ Publish 3 XML document markup.|
+| [`ezcDocumentEzXmlDummyLinkConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlDummyLinkConverter.md) | Class for conversions of links, given as natural URLs into the eZXml storage<br />format, which may result in urlIds, nodeIds, or similar.|
+| [`ezcDocumentEzXmlDummyLinkProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlDummyLinkProvider.md) | Class providing access to links referenced in eZXml documents by url IDs,<br />node IDs or object IDs.|
+| [`ezcDocumentEzXmlLinkConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlLinkConverter.md) | Class for conversions of links, given as natural URLs into the eZXml storage<br />format, which may result in urlIds, nodeIds, or similar.|
+| [`ezcDocumentEzXmlLinkProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlLinkProvider.md) | Class providing access to links referenced in eZXml documents by url IDs,<br />node IDs or object IDs.|
+| [`ezcDocumentEzXmlOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlOptions.md) | Class containing the basic options for the ezcDocumentEzXml class|
+| [`ezcDocumentEzXmlOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlOptionsTests.md) | Test suite for class.|
+| [`ezcDocumentEzXmlTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlTests.md) | Test suite for class.|
+| [`ezcDocumentEzXmlToDocbookAnchorHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookAnchorHandler.md) | Visit anchor elements.|
+| [`ezcDocumentEzXmlToDocbookConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookConverter.md) | Converter for docbook to XDocbook with a PHP callback based mechanism, for fast<br />and easy PHP based extensible transformations.|
+| [`ezcDocumentEzXmlToDocbookConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookConverterOptions.md) | Class containing the basic options for the ezcDocumentEzp3Xml class.|
+| [`ezcDocumentEzXmlToDocbookEmphasisHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookEmphasisHandler.md) | Visit emphasis.|
+| [`ezcDocumentEzXmlToDocbookHeaderHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookHeaderHandler.md) | Visit eZXml header.|
+| [`ezcDocumentEzXmlToDocbookLineHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookLineHandler.md) | Visit eZXml line elements.|
+| [`ezcDocumentEzXmlToDocbookLinkHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookLinkHandler.md) | Visit links.|
+| [`ezcDocumentEzXmlToDocbookListHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookListHandler.md) | Visit eZXml lists.|
+| [`ezcDocumentEzXmlToDocbookLiteralHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookLiteralHandler.md) | Visit eZXml literals.|
+| [`ezcDocumentEzXmlToDocbookMappingHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookMappingHandler.md) | Simple mapping handler.|
+| [`ezcDocumentEzXmlToDocbookTableCellHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookTableCellHandler.md) | Visit eZXml table cell.|
+| [`ezcDocumentEzXmlToDocbookTableHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookTableHandler.md) | Visit eZXml table.|
+| [`ezcDocumentEzXmlToDocbookTableRowHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentEzXmlToDocbookTableRowHandler.md) | Visit eZXml table row.|
+| [`ezcDocumentHtmlConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentHtmlConverterOptions.md) | Class containing the basic options for the ezcDocumentEzp3Xml class|
+| [`ezcDocumentInvalidDocbookException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentInvalidDocbookException.md) | Exception thrown if an expectation to an incoming DocBook document is not<br />met.|
+| [`ezcDocumentInvalidFontException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentInvalidFontException.md) | Exception thrown, when the RST visitor could not visit an AST node<br />properly.|
+| [`ezcDocumentInvalidOdtException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentInvalidOdtException.md) | Exception thrown if an expectation to an incoming DocBook document is not<br />met during DocBook to ODT conversion.|
+| [`ezcDocumentListBulletGuesser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentListBulletGuesser.md) | Simple mapping class to guess bullet charachters from mark names.|
+| [`ezcDocumentListBulletGuesserTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentListBulletGuesserTest.md) | |
+| [`ezcDocumentListItemGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentListItemGenerator.md) | List item generator|
+| [`ezcDocumentLocateableDomElement`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentLocateableDomElement.md) | Custom DOMElement extension|
+| [`ezcDocumentMissingVisitorException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentMissingVisitorException.md) | Exception thrown, when a visitor could not be found for a node / subtree.|
+| [`ezcDocumentNoListItemGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentNoListItemGenerator.md) | Numbered list item generator.|
+| [`ezcDocumentNumberedListItemGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentNumberedListItemGenerator.md) | Numbered list item generator.|
+| [`ezcDocumentOdt`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdt.md) | The document handler for Open Document Text (ODT) documents.|
+| [`ezcDocumentOdtBaseFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtBaseFilter.md) | Abstract base class for ODT filters, assigning semantic information to<br />ODT documents.|
+| [`ezcDocumentOdtDefaultPcssConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtDefaultPcssConverter.md) | Default style converter which converts just to &quot;fo:$stylename&quot;.|
+| [`ezcDocumentOdtDocbookTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtDocbookTests.md) | Test suite for class.|
+| [`ezcDocumentOdtElementBaseFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementBaseFilter.md) | Basic filter class for ODT element filters.|
+| [`ezcDocumentOdtElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementFilter.md) | Filter, which assigns semantic information just on the base of ODT element<br />semantics to the tree.|
+| [`ezcDocumentOdtElementFootnoteFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementFootnoteFilter.md) | Filter for ODT &lt;text:note/&gt; elements.|
+| [`ezcDocumentOdtElementFrameFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementFrameFilter.md) | Filter for ODT &lt;draw:frame/&gt; elements.|
+| [`ezcDocumentOdtElementHeaderFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementHeaderFilter.md) | Filter for ODT &lt;text:h/&gt; elements.|
+| [`ezcDocumentOdtElementHtmlTableFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementHtmlTableFilter.md) | Filter for ODT &lt;table:table/&gt; and its child elements.|
+| [`ezcDocumentOdtElementImageFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementImageFilter.md) | Filter for ODT &lt;draw:image&gt; elements.|
+| [`ezcDocumentOdtElementLinkFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementLinkFilter.md) | Filter for ODT &lt;text:a/&gt; elements.|
+| [`ezcDocumentOdtElementListFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementListFilter.md) | Filter for ODT &lt;text:list/&gt; and &lt;text:list-item/&gt; elements.|
+| [`ezcDocumentOdtElementParagraphFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementParagraphFilter.md) | Filter for ODT &lt;text:p&gt; elements.|
+| [`ezcDocumentOdtElementTableFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementTableFilter.md) | Filter for ODT &lt;table:table&gt; elements.|
+| [`ezcDocumentOdtElementWhitespaceFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtElementWhitespaceFilter.md) | Filter for ODT &lt;text:s/&gt;, &lt;text:tab/&gt; and &lt;text:line-break/&gt; elements.|
+| [`ezcDocumentOdtEmphasisStyleFilterRule`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtEmphasisStyleFilterRule.md) | Style filter rule to detect &lt;emphasis/&gt; elements.|
+| [`ezcDocumentOdtFormattingProperties`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtFormattingProperties.md) | Class for representing formatting properties of a certain type.|
+| [`ezcDocumentOdtFormattingPropertiesExistException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtFormattingPropertiesExistException.md) | Exception thrown if formatting properties of the same type are set twice in<br />an {@link ezcDocumentOdtFormattingPropertyCollection}.|
+| [`ezcDocumentOdtFormattingPropertiesTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtFormattingPropertiesTest.md) | Test suite for class.|
+| [`ezcDocumentOdtFormattingPropertyCollection`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtFormattingPropertyCollection.md) | Class to carry and manage {@link ezcDocumentOdtFormattingProperties}.|
+| [`ezcDocumentOdtFormattingPropertyCollectionTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtFormattingPropertyCollectionTest.md) | Test suite for class.|
+| [`ezcDocumentOdtImageFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtImageFilter.md) | Filter which extracts images from FODT (flat ODT) documents and stores them<br />in the desired directory.|
+| [`ezcDocumentOdtImageLocator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtImageLocator.md) | Class to locate images in DocBook to ODT conversion.|
+| [`ezcDocumentOdtListLevelStyle`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtListLevelStyle.md) | Base class for list-level styles.|
+| [`ezcDocumentOdtListLevelStyleBullet`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtListLevelStyleBullet.md) | Bullet list-level style.|
+| [`ezcDocumentOdtListLevelStyleFilterRule`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtListLevelStyleFilterRule.md) | Style filter rule to distinguish list types.|
+| [`ezcDocumentOdtListLevelStyleNumber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtListLevelStyleNumber.md) | Number list-level style.|
+| [`ezcDocumentOdtListLevelStyleTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtListLevelStyleTest.md) | Test suite for class.|
+| [`ezcDocumentOdtListStyle`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtListStyle.md) | Class for ODT list styles.|
+| [`ezcDocumentOdtListStyleGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtListStyleGenerator.md) | Class to generate styles for lists (&lt;text:list/&gt;).|
+| [`ezcDocumentOdtMetaGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtMetaGenerator.md) | Generates basic meta data for ODT files.|
+| [`ezcDocumentOdtMetaGeneratorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtMetaGeneratorTest.md) | Test suite for class.|
+| [`ezcDocumentOdtOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtOptions.md) | Class containing the basic options for the ezcDocumentOdt class.|
+| [`ezcDocumentOdtParagraphStyleGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtParagraphStyleGenerator.md) | Class to generate styles for paragraph elements (&lt;text:h/&gt; and &lt;text:p/&gt;).|
+| [`ezcDocumentOdtPcssBorderConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssBorderConverter.md) | Style converter for border style properties.|
+| [`ezcDocumentOdtPcssColorConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssColorConverter.md) | Style converter for color style properties.|
+| [`ezcDocumentOdtPcssConverterManager`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssConverterManager.md) | Manager for ezcDocumentOdtPcssConverter instances.|
+| [`ezcDocumentOdtPcssConverterTools`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssConverterTools.md) | Tool class for ODT PCSS styles.|
+| [`ezcDocumentOdtPcssConvertersTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssConvertersTest.md) | Test suite for class.|
+| [`ezcDocumentOdtPcssFontConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssFontConverter.md) | Style converter for font style properties.|
+| [`ezcDocumentOdtPcssFontNameConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssFontNameConverter.md) | Style converter for the special font-name style property.|
+| [`ezcDocumentOdtPcssFontSizeConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssFontSizeConverter.md) | Style converter for font-size style properties.|
+| [`ezcDocumentOdtPcssFontStylePreprocessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssFontStylePreprocessor.md) | Font style pre-processor.|
+| [`ezcDocumentOdtPcssListStylePreprocessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssListStylePreprocessor.md) | List style pre-processor.|
+| [`ezcDocumentOdtPcssMarginConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssMarginConverter.md) | Style converter for margin style properties.|
+| [`ezcDocumentOdtPcssParagraphStylePreprocessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssParagraphStylePreprocessor.md) | Paragraph style pre-processor.|
+| [`ezcDocumentOdtPcssStyler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssStyler.md) | PCSS based ODT styler.|
+| [`ezcDocumentOdtPcssTextDecorationConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssTextDecorationConverter.md) | Style converter for text-decoration style properties.|
+| [`ezcDocumentOdtStyle`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyle.md) | Class for ODT styles.|
+| [`ezcDocumentOdtStyleExtractor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleExtractor.md) | Extracts style information from an ODT document.|
+| [`ezcDocumentOdtStyleExtractorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleExtractorTest.md) | Test suite for class.|
+| [`ezcDocumentOdtStyleFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleFilter.md) | Filter mechanism based on ODT style information.|
+| [`ezcDocumentOdtStyleGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleGenerator.md) | Base class for style generators.|
+| [`ezcDocumentOdtStyleInferencer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleInferencer.md) | An instance of this class inferences a style for an ODT element.|
+| [`ezcDocumentOdtStyleInformation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleInformation.md) | Struct class to cover style elements from an ODT document.|
+| [`ezcDocumentOdtStyleListPropertyGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleListPropertyGenerator.md) | List property generator.|
+| [`ezcDocumentOdtStyleParagraphPropertyGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleParagraphPropertyGenerator.md) | Paragraph property generator.|
+| [`ezcDocumentOdtStyleParagraphPropertyGeneratorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleParagraphPropertyGeneratorTest.md) | Test suite for class.|
+| [`ezcDocumentOdtStyleParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleParser.md) | Parses ODT styles.|
+| [`ezcDocumentOdtStyleParserTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleParserTest.md) | Test suite for class.|
+| [`ezcDocumentOdtStylePropertyGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStylePropertyGenerator.md) | Base class for property generators.|
+| [`ezcDocumentOdtStylePropertyGeneratorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStylePropertyGeneratorTest.md) | Test suite for class.|
+| [`ezcDocumentOdtStyleTableCellPropertyGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleTableCellPropertyGenerator.md) | Table cell property generator.|
+| [`ezcDocumentOdtStyleTablePropertyGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleTablePropertyGenerator.md) | Table property generator.|
+| [`ezcDocumentOdtStyleTableRowPropertyGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleTableRowPropertyGenerator.md) | Table row property generator.|
+| [`ezcDocumentOdtStyleTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleTest.md) | Test suite for class.|
+| [`ezcDocumentOdtStyleTextPropertyGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleTextPropertyGenerator.md) | Text property generator.|
+| [`ezcDocumentOdtStyleTextPropertyGeneratorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleTextPropertyGeneratorTest.md) | Test suite for class.|
+| [`ezcDocumentOdtTableCellStyleGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtTableCellStyleGenerator.md) | Class to generate styles for table-cell elements.|
+| [`ezcDocumentOdtTableRowStyleGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtTableRowStyleGenerator.md) | Class to generate styles for &lt;table:table-row/&gt; elements.|
+| [`ezcDocumentOdtTableStyleGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtTableStyleGenerator.md) | Class to generate styles for table elements.|
+| [`ezcDocumentOdtTestStyler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtTestStyler.md) | |
+| [`ezcDocumentOdtTextProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtTextProcessor.md) | Processes text nodes with significant whitespaces.|
+| [`ezcDocumentOdtTextProcessorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtTextProcessorTest.md) | Test suite for class.|
+| [`ezcDocumentOdtTextStyleGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtTextStyleGenerator.md) | Class to generate styles for text elements (&lt;text:span/&gt;).|
+| [`ezcDocumentOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOptions.md) | Class containing the basic options for the ezcDocument|
+| [`ezcDocumentOptionsOdtTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOptionsOdtTests.md) | Test suite for class.|
+| [`ezcDocumentOptionsTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOptionsTestCase.md) | Test suite for class.|
+| [`ezcDocumentOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOptionsTests.md) | Test suite for class.|
+| [`ezcDocumentOptionsXmlBaseTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOptionsXmlBaseTests.md) | Test suite for class.|
+| [`ezcDocumentParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentParser.md) | A base class for document parsers|
+| [`ezcDocumentParserException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentParserException.md) | Exception thrown, when the RST parser could not parse asome token sequence.|
+| [`ezcDocumentParserOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentParserOptions.md) | Class containing the basic options for the ezcDocumentParser.|
+| [`ezcDocumentParserTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentParserTests.md) | Test suite for class.|
+| [`ezcDocumentPcssDeclarationDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssDeclarationDirective.md) | Pdf CSS layout directive.|
+| [`ezcDocumentPcssDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssDirective.md) | Pdf CSS layout directive.|
+| [`ezcDocumentPcssLayoutDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssLayoutDirective.md) | Pdf CSS layout directive.|
+| [`ezcDocumentPcssLocationIdTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssLocationIdTests.md) | Test suite for class.|
+| [`ezcDocumentPcssMatchLocationIdTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssMatchLocationIdTests.md) | Test suite for class.|
+| [`ezcDocumentPcssMeasure`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssMeasure.md) | Pdf measure wrapper, including measure conversions|
+| [`ezcDocumentPcssMeasureTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssMeasureTests.md) | Test suite for class.|
+| [`ezcDocumentPcssParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssParser.md) | Parser for simplified CSS rules for PDF layout specifications|
+| [`ezcDocumentPcssParserTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssParserTests.md) | Test suite for class.|
+| [`ezcDocumentPcssStyleBorderBoxValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleBorderBoxValue.md) | Style directive border box value representation.|
+| [`ezcDocumentPcssStyleBorderValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleBorderValue.md) | Style directive border value representation.|
+| [`ezcDocumentPcssStyleBoxValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleBoxValue.md) | Abstract value tpye for box value representations.|
+| [`ezcDocumentPcssStyleColorBoxValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleColorBoxValue.md) | Style directive color box value representation|
+| [`ezcDocumentPcssStyleColorValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleColorValue.md) | Style directive color value representation.|
+| [`ezcDocumentPcssStyleInferenceTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleInferenceTests.md) | Test suite for class.|
+| [`ezcDocumentPcssStyleInferencer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleInferencer.md) | Style inferencer|
+| [`ezcDocumentPcssStyleIntValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleIntValue.md) | Style directive integer value representation|
+| [`ezcDocumentPcssStyleLineBoxValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleLineBoxValue.md) | Style directive line box value representation|
+| [`ezcDocumentPcssStyleLineValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleLineValue.md) | Style directive line style value representation|
+| [`ezcDocumentPcssStyleListValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleListValue.md) | Style directive list value representation|
+| [`ezcDocumentPcssStyleMeasureBoxValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleMeasureBoxValue.md) | Style directive measure box value representation|
+| [`ezcDocumentPcssStyleMeasureValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleMeasureValue.md) | Style directive measure value representation|
+| [`ezcDocumentPcssStyleSrcValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleSrcValue.md) | Style directive source value representation|
+| [`ezcDocumentPcssStyleStringValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleStringValue.md) | Style directive string value representation|
+| [`ezcDocumentPcssStyleValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssStyleValue.md) | Style directive value representation.|
+| [`ezcDocumentPcssValueParserTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPcssValueParserTests.md) | Test suite for class.|
+| [`ezcDocumentPdf`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdf.md) | Document handler for PDF documents.|
+| [`ezcDocumentPdfBlockRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfBlockRenderer.md) | General block renderer.|
+| [`ezcDocumentPdfBlockquoteRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfBlockquoteRenderer.md) | Renders a blockquote.|
+| [`ezcDocumentPdfBlockquoteRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfBlockquoteRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfBoundingBox`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfBoundingBox.md) | Bounding box|
+| [`ezcDocumentPdfDefaultHyphenator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfDefaultHyphenator.md) | Default hyphenation implementation, which does no word splitting at all.|
+| [`ezcDocumentPdfDefaultTableColumnWidthCalculator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfDefaultTableColumnWidthCalculator.md) | Table column width calculator|
+| [`ezcDocumentPdfDefaultTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfDefaultTokenizer.md) | Tokenizer implementation for common texts, using whitespaces as word<br />seperators.|
+| [`ezcDocumentPdfDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfDriver.md) | Abstract base class for driver implementations.|
+| [`ezcDocumentPdfDriverHaruTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfDriverHaruTests.md) | Test suite for class.|
+| [`ezcDocumentPdfDriverSvgTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfDriverSvgTests.md) | Test suite for class.|
+| [`ezcDocumentPdfDriverTcpdfTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfDriverTcpdfTests.md) | Test suite for class.|
+| [`ezcDocumentPdfDriverTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfDriverTests.md) | Test suite for class.|
+| [`ezcDocumentPdfFooterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfFooterOptions.md) | Class containing the basic options for the ezcDocumentDocbook class|
+| [`ezcDocumentPdfFooterOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfFooterOptionsTests.md) | Test suite for class.|
+| [`ezcDocumentPdfFooterPdfPart`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfFooterPdfPart.md) | Basic foot class, which renders a simple page footer including information<br />from the document.|
+| [`ezcDocumentPdfHaruDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfHaruDriver.md) | Pdf driver based on pecl/haru|
+| [`ezcDocumentPdfHeaderPdfPart`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfHeaderPdfPart.md) | Just an alias for the footer class, but will be positioned on the<br />top of a page by default.|
+| [`ezcDocumentPdfHyphenator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfHyphenator.md) | Abstract base class for hyphenation implementations.|
+| [`ezcDocumentPdfHyphenatorTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfHyphenatorTests.md) | Test suite for class.|
+| [`ezcDocumentPdfImage`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfImage.md) | PDF image handler|
+| [`ezcDocumentPdfImageHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfImageHandler.md) | PDF image handler|
+| [`ezcDocumentPdfImageHandlerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfImageHandlerTests.md) | Test suite for class.|
+| [`ezcDocumentPdfListItemGeneratorTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfListItemGeneratorTests.md) | Test suite for class.|
+| [`ezcDocumentPdfListItemRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfListItemRenderer.md) | Renders a list item.|
+| [`ezcDocumentPdfListRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfListRenderer.md) | Renders a list.|
+| [`ezcDocumentPdfListRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfListRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfLiteralBlockRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfLiteralBlockRenderer.md) | Renders a literal block / code section.|
+| [`ezcDocumentPdfLiteralTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfLiteralTokenizer.md) | Tokenizer implementation for literal blocks, preserving whitespaces.|
+| [`ezcDocumentPdfLiteralTokenizerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfLiteralTokenizerTests.md) | Test suite for class.|
+| [`ezcDocumentPdfLiterallayoutRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfLiterallayoutRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfMainRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfMainRenderer.md) | Main PDF renderer class, dispatching to sub renderer, maintaining page<br />contexts and transactions.|
+| [`ezcDocumentPdfMainRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfMainRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfMediaObjectRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfMediaObjectRenderer.md) | Media object renderer.|
+| [`ezcDocumentPdfMediaObjectRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfMediaObjectRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfOptions.md) | Class containing the basic options for the ezcDocumentDocbook class.|
+| [`ezcDocumentPdfOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfOptionsTests.md) | Test suite for class.|
+| [`ezcDocumentPdfPage`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfPage.md) | PDF page class|
+| [`ezcDocumentPdfPageTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfPageTests.md) | Test suite for class.|
+| [`ezcDocumentPdfParagraphRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfParagraphRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfPart`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfPart.md) | Abstract base class for additional PDF parts|
+| [`ezcDocumentPdfPhpImageHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfPhpImageHandler.md) | PHP image handler|
+| [`ezcDocumentPdfRenderRtlTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfRenderRtlTests.md) | Test suite for class.|
+| [`ezcDocumentPdfRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfRenderer.md) | Abstract renderer base class|
+| [`ezcDocumentPdfRendererFooterPartTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfRendererFooterPartTests.md) | Test suite for class.|
+| [`ezcDocumentPdfRendererTextDecorationsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfRendererTextDecorationsTests.md) | Test suite for class.|
+| [`ezcDocumentPdfSvgDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfSvgDriver.md) | SVG renderer for PDF driver, useful for manual introspection and test<br />comparisions.|
+| [`ezcDocumentPdfTableColumnWidthCalculator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTableColumnWidthCalculator.md) | Table column width calculator|
+| [`ezcDocumentPdfTableColumnWidthCalculatorTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTableColumnWidthCalculatorTests.md) | Test suite for class.|
+| [`ezcDocumentPdfTableRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTableRenderer.md) | Renders a table.|
+| [`ezcDocumentPdfTableRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTableRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfTcpdfDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTcpdfDriver.md) | Pdf driver based on TCPDF|
+| [`ezcDocumentPdfTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTestCase.md) | Base test suite for PDF tests, implementing an assertion on PDF<br />equality.|
+| [`ezcDocumentPdfTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTests.md) | Test suite for class.|
+| [`ezcDocumentPdfTextBlockRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTextBlockRenderer.md) | Text block renderer|
+| [`ezcDocumentPdfTextBoxRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTextBoxRenderer.md) | Renders a single text box|
+| [`ezcDocumentPdfTextBoxRendererBaseTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTextBoxRendererBaseTests.md) | Test suite for class.|
+| [`ezcDocumentPdfTextBoxRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTextBoxRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfTitleRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTitleRenderer.md) | Title renderer|
+| [`ezcDocumentPdfTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTokenizer.md) | Abstract base class for tokenizer implementations.|
+| [`ezcDocumentPdfTokenizerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTokenizerTests.md) | Test suite for class.|
+| [`ezcDocumentPdfTransactionalDriverWrapper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTransactionalDriverWrapper.md) | PDF driver proxy, which records write calls to proxied driver, wraps them<br />into transactions to optionally revert or commit them later.|
+| [`ezcDocumentPdfTransactionalDriverWrapperState`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTransactionalDriverWrapperState.md) | Driver wrapper state.|
+| [`ezcDocumentPdfTransactionalDriverWrapperTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfTransactionalDriverWrapperTests.md) | Test suite for class.|
+| [`ezcDocumentPdfVariableListRendererTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfVariableListRendererTests.md) | Test suite for class.|
+| [`ezcDocumentPdfWrappingTextBoxRenderer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPdfWrappingTextBoxRenderer.md) | Renders an optionally wrapped text box|
+| [`ezcDocumentPropertyContainerDomElement`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentPropertyContainerDomElement.md) | Wrapper class around DOMElement to store additional information<br />associated with DOMElement nodes.|
+| [`ezcDocumentRomanListItemGenerator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRomanListItemGenerator.md) | Roman number list item generator.|
+| [`ezcDocumentRst`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRst.md) | Document handler for RST text documents.|
+| [`ezcDocumentRstAnonymousLinkNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstAnonymousLinkNode.md) | The anonymous link AST node|
+| [`ezcDocumentRstAnonymousReferenceNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstAnonymousReferenceNode.md) | The AST node for anonymous hyperlink references|
+| [`ezcDocumentRstAttentionDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstAttentionDirective.md) | Visitor for RST important directives|
+| [`ezcDocumentRstBlockNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstBlockNode.md) | The paragraph AST node|
+| [`ezcDocumentRstBlockquoteAnnotationNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstBlockquoteAnnotationNode.md) | The blockquote annotation AST node|
+| [`ezcDocumentRstBlockquoteNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstBlockquoteNode.md) | The blockquote AST node|
+| [`ezcDocumentRstBulletListListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstBulletListListNode.md) | An aggregating AST node for bullet list items nodes|
+| [`ezcDocumentRstBulletListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstBulletListNode.md) | The bullet list item AST node|
+| [`ezcDocumentRstCommentNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstCommentNode.md) | The comment AST node|
+| [`ezcDocumentRstContentsDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstContentsDirective.md) | Visitor for RST contents directives|
+| [`ezcDocumentRstDangerDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstDangerDirective.md) | Visitor for RST danger directives|
+| [`ezcDocumentRstDefinitionListListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstDefinitionListListNode.md) | An aggregating AST node for definition list items nodes|
+| [`ezcDocumentRstDefinitionListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstDefinitionListNode.md) | The definition list item AST node|
+| [`ezcDocumentRstDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstDirective.md) | Visitor for RST directives|
+| [`ezcDocumentRstDirectiveNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstDirectiveNode.md) | The AST node for RST document directives|
+| [`ezcDocumentRstDocbookVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstDocbookVisitor.md) | Docbook visitor for the RST AST.|
+| [`ezcDocumentRstDocbookVisitorTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstDocbookVisitorTests.md) | Test suite for class.|
+| [`ezcDocumentRstDocumentNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstDocumentNode.md) | The document AST node|
+| [`ezcDocumentRstEmphasisTextRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstEmphasisTextRole.md) | Visitor for RST emphasis text roles.|
+| [`ezcDocumentRstEnumeratedListListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstEnumeratedListListNode.md) | An aggregating AST node for enumeration list items nodes|
+| [`ezcDocumentRstEnumeratedListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstEnumeratedListNode.md) | The enumeration lsit item AST node|
+| [`ezcDocumentRstExternalReferenceNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstExternalReferenceNode.md) | The external reference AST node|
+| [`ezcDocumentRstFieldListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstFieldListNode.md) | The field list item AST node|
+| [`ezcDocumentRstFigureDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstFigureDirective.md) | Visitor for RST image directives|
+| [`ezcDocumentRstFootnoteNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstFootnoteNode.md) | The footnote AST node|
+| [`ezcDocumentRstImageDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstImageDirective.md) | Visitor for RST image directives|
+| [`ezcDocumentRstIncludeDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstIncludeDirective.md) | Visitor for RST include directives|
+| [`ezcDocumentRstLineBlockLineNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstLineBlockLineNode.md) | The line block line nodes AST node|
+| [`ezcDocumentRstLineBlockNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstLineBlockNode.md) | The line block AST node|
+| [`ezcDocumentRstLinkNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstLinkNode.md) | The base link AST node|
+| [`ezcDocumentRstLiteralBlockNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstLiteralBlockNode.md) | The literal block AST node.|
+| [`ezcDocumentRstLiteralNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstLiteralNode.md) | The inline literal AST node|
+| [`ezcDocumentRstLiteralTextRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstLiteralTextRole.md) | Visitor for RST literal text roles.|
+| [`ezcDocumentRstMarkupEmphasisNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstMarkupEmphasisNode.md) | The inline emphasis markup AST node|
+| [`ezcDocumentRstMarkupInlineLiteralNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstMarkupInlineLiteralNode.md) | The inline literal markup node AST node|
+| [`ezcDocumentRstMarkupInterpretedTextNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstMarkupInterpretedTextNode.md) | The inline interpreted text markup AST node|
+| [`ezcDocumentRstMarkupNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstMarkupNode.md) | The abstract inline markup base AST node|
+| [`ezcDocumentRstMarkupStrongEmphasisNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstMarkupStrongEmphasisNode.md) | The inline markup AST node for strong emphasis markup|
+| [`ezcDocumentRstMarkupSubstitutionNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstMarkupSubstitutionNode.md) | The inline AST node for substitution references|
+| [`ezcDocumentRstMissingDirectiveHandlerException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstMissingDirectiveHandlerException.md) | Exception thrown, when a RST contains a directive, for which no handler has<br />been registerd.|
+| [`ezcDocumentRstMissingTextRoleHandlerException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstMissingTextRoleHandlerException.md) | Exception thrown, when a RST contains a text role, for which no handler has<br />been registered.|
+| [`ezcDocumentRstNamedReferenceNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstNamedReferenceNode.md) | The inline markup AST node for named references (hyperlinks)|
+| [`ezcDocumentRstNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstNode.md) | Struct for RST document document abstract syntax tree nodes|
+| [`ezcDocumentRstNoteDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstNoteDirective.md) | Visitor for RST note directives|
+| [`ezcDocumentRstNoticeDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstNoticeDirective.md) | Visitor for RST tip directives|
+| [`ezcDocumentRstOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstOptions.md) | Class containing the basic options for the ezcDocumentRst.|
+| [`ezcDocumentRstOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstOptionsTests.md) | Test suite for class.|
+| [`ezcDocumentRstParagraphNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstParagraphNode.md) | The paragraph AST node|
+| [`ezcDocumentRstParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstParser.md) | Parser for RST documents|
+| [`ezcDocumentRstParserTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstParserTests.md) | Test suite for class.|
+| [`ezcDocumentRstReferenceNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstReferenceNode.md) | The internal footnote reference AST node|
+| [`ezcDocumentRstSectionNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstSectionNode.md) | The document section AST node|
+| [`ezcDocumentRstStack`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstStack.md) | RST document stack|
+| [`ezcDocumentRstStackTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstStackTests.md) | Test suite for class.|
+| [`ezcDocumentRstStrongTextRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstStrongTextRole.md) | Visitor for RST strong text roles.|
+| [`ezcDocumentRstSubscriptTextRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstSubscriptTextRole.md) | Visitor for RST subscript text roles.|
+| [`ezcDocumentRstSubstitutionNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstSubstitutionNode.md) | The substitution target AST node|
+| [`ezcDocumentRstSuperscriptTextRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstSuperscriptTextRole.md) | Visitor for RST superscript text roles.|
+| [`ezcDocumentRstTableBodyNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTableBodyNode.md) | The table body AST node|
+| [`ezcDocumentRstTableCellNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTableCellNode.md) | The table cell AST node|
+| [`ezcDocumentRstTableHeadNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTableHeadNode.md) | The table head AST node|
+| [`ezcDocumentRstTableNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTableNode.md) | The table AST node|
+| [`ezcDocumentRstTableRowNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTableRowNode.md) | The table row AST node|
+| [`ezcDocumentRstTargetNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTargetNode.md) | The internal target AST node|
+| [`ezcDocumentRstTextLineNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTextLineNode.md) | The AST node for plain text|
+| [`ezcDocumentRstTextRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTextRole.md) | Visitor for RST text roles|
+| [`ezcDocumentRstTitleNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTitleNode.md) | The document title AST node|
+| [`ezcDocumentRstTitleReferenceTextRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTitleReferenceTextRole.md) | Visitor for RST title reference text roles.|
+| [`ezcDocumentRstToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstToken.md) | Struct for RST document document tokens|
+| [`ezcDocumentRstTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTokenizer.md) | Tokenizer for RST documents|
+| [`ezcDocumentRstTokenizerException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTokenizerException.md) | Exception thrown, when the RST tokenizer could not tokenize a character<br />sequence.|
+| [`ezcDocumentRstTokenizerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTokenizerTests.md) | Test suite for class.|
+| [`ezcDocumentRstTransitionNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstTransitionNode.md) | The AST node for document transitions|
+| [`ezcDocumentRstValidationTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstValidationTests.md) | Test suite for class.|
+| [`ezcDocumentRstVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstVisitor.md) | Abstract visitor base for RST documents represented by the parser AST.|
+| [`ezcDocumentRstWarningDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstWarningDirective.md) | Visitor for RST warning directives|
+| [`ezcDocumentRstXhtmlBodyVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstXhtmlBodyVisitor.md) | HTML visitor for the RST AST, which only produces contents to be embedded<br />somewhere into the body of an existing HTML document.|
+| [`ezcDocumentRstXhtmlBodyVisitorTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstXhtmlBodyVisitorTests.md) | Test suite for class.|
+| [`ezcDocumentRstXhtmlVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstXhtmlVisitor.md) | HTML visitor for the RST AST.|
+| [`ezcDocumentRstXhtmlVisitorTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstXhtmlVisitorTests.md) | Test suite for class.|
+| [`ezcDocumentTestDummyDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentTestDummyDirective.md) | Visitor for RST directives|
+| [`ezcDocumentTestDummyPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentTestDummyPlugin.md) | Visitor for wiki directives|
+| [`ezcDocumentTestDummyRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentTestDummyRole.md) | Visitor for RST text roles|
+| [`ezcDocumentTestDummyXhtmlDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentTestDummyXhtmlDirective.md) | Visitor for RST directives|
+| [`ezcDocumentTestParagraphDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentTestParagraphDirective.md) | Visitor for RST directives|
+| [`ezcDocumentValidationError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentValidationError.md) | Unifies different errors into a single structure for all kinds of validation<br />errors. The validation error message can be fetched using the __toString()<br />method, while the original error is still be available, fi required.|
+| [`ezcDocumentVisitException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentVisitException.md) | Exception thrown, when the RST visitor could not visit an AST node<br />properly.|
+| [`ezcDocumentWiki`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWiki.md) | Document handler for wiki text documents.|
+| [`ezcDocumentWikiBlockLevelNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiBlockLevelNode.md) | Struct for Wiki document block level abstract syntax tree nodes|
+| [`ezcDocumentWikiBlockMarkupToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiBlockMarkupToken.md) | Struct for Wiki document nline markup tokens|
+| [`ezcDocumentWikiBlockquoteNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiBlockquoteNode.md) | Struct for Wiki document abstract syntax tree blockquote nodes|
+| [`ezcDocumentWikiBoldNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiBoldNode.md) | Struct for Wiki document inline bold syntax tree nodes|
+| [`ezcDocumentWikiBoldToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiBoldToken.md) | Struct for Wiki document bold inline markup tokens|
+| [`ezcDocumentWikiBulletListItemNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiBulletListItemNode.md) | Struct for Wiki document abstract syntax tree bullet list item nodes|
+| [`ezcDocumentWikiBulletListItemToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiBulletListItemToken.md) | Struct for Wiki document bullet list item tokens|
+| [`ezcDocumentWikiBulletListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiBulletListNode.md) | Struct for Wiki document bullet list abstract syntax tree nodes|
+| [`ezcDocumentWikiCodePlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiCodePlugin.md) | Visitor for wiki directives|
+| [`ezcDocumentWikiConfluenceLinkStartToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiConfluenceLinkStartToken.md) | Struct for Wiki document link start marker tokens.|
+| [`ezcDocumentWikiConfluenceTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiConfluenceTokenizer.md) | Tokenizer for Confluence wiki documents.|
+| [`ezcDocumentWikiConfluenceTokenizerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiConfluenceTokenizerTests.md) | Test suite for class.|
+| [`ezcDocumentWikiCreoleTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiCreoleTokenizer.md) | Tokenizer for Creole wiki documents.|
+| [`ezcDocumentWikiCreoleTokenizerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiCreoleTokenizerTests.md) | Test suite for class.|
+| [`ezcDocumentWikiDefinitionListItemToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiDefinitionListItemToken.md) | Struct for Wiki document definition list item tokens|
+| [`ezcDocumentWikiDeletedNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiDeletedNode.md) | Struct for Wiki document inline deleted syntax tree nodes|
+| [`ezcDocumentWikiDeletedToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiDeletedToken.md) | Struct for Wiki document deleted inline markup tokens|
+| [`ezcDocumentWikiDocbookVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiDocbookVisitor.md) | Docbook visitor for the Wiki AST.|
+| [`ezcDocumentWikiDocbookVisitorTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiDocbookVisitorTests.md) | Test suite for class.|
+| [`ezcDocumentWikiDocumentNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiDocumentNode.md) | Struct for Wiki document abstract syntax tree root nodes|
+| [`ezcDocumentWikiDokuwikiTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiDokuwikiTokenizer.md) | Tokenizer for Dokuwiki wiki documents.|
+| [`ezcDocumentWikiDokuwikiTokenizerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiDokuwikiTokenizerTests.md) | Test suite for class.|
+| [`ezcDocumentWikiEndOfFileToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiEndOfFileToken.md) | Struct for Wiki document end of file tokens|
+| [`ezcDocumentWikiEnumeratedListItemNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiEnumeratedListItemNode.md) | Struct for Wiki document abstract syntax tree enumerated list item nodes|
+| [`ezcDocumentWikiEnumeratedListItemToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiEnumeratedListItemToken.md) | Struct for Wiki document enumerated list item tokens|
+| [`ezcDocumentWikiEnumeratedListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiEnumeratedListNode.md) | Struct for Wiki document enumerated list abstract syntax tree nodes|
+| [`ezcDocumentWikiEscapeCharacterToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiEscapeCharacterToken.md) | Struct for Wiki document escape character tokens|
+| [`ezcDocumentWikiExternalLinkNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiExternalLinkNode.md) | Struct for Wiki document inline external link syntax tree nodes|
+| [`ezcDocumentWikiExternalLinkToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiExternalLinkToken.md) | Struct for Wiki document external link tokens|
+| [`ezcDocumentWikiFootnoteEndNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiFootnoteEndNode.md) | Struct for Wiki document inline footnote end syntax tree nodes|
+| [`ezcDocumentWikiFootnoteEndToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiFootnoteEndToken.md) | Struct for Wiki document footnote tag close marker tokens|
+| [`ezcDocumentWikiFootnoteNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiFootnoteNode.md) | Struct for Wiki document inline footnote syntax tree nodes|
+| [`ezcDocumentWikiFootnoteStartToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiFootnoteStartToken.md) | Struct for Wiki document footnote tag open marker tokens|
+| [`ezcDocumentWikiImageEndNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiImageEndNode.md) | Struct for Wiki document inline image end syntax tree nodes|
+| [`ezcDocumentWikiImageEndToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiImageEndToken.md) | Struct for Wiki document image tag close marker tokens|
+| [`ezcDocumentWikiImageNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiImageNode.md) | Struct for Wiki document inline image syntax tree nodes|
+| [`ezcDocumentWikiImageStartToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiImageStartToken.md) | Struct for Wiki document image tag open marker tokens|
+| [`ezcDocumentWikiInlineLiteralNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInlineLiteralNode.md) | Struct for Wiki document inline literal syntax tree nodes|
+| [`ezcDocumentWikiInlineLiteralToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInlineLiteralToken.md) | Struct for Wiki document literal inline markup tokens|
+| [`ezcDocumentWikiInlineMarkupToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInlineMarkupToken.md) | Struct for Wiki document nline markup tokens|
+| [`ezcDocumentWikiInlineNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInlineNode.md) | Struct for Wiki document inline abstract syntax tree nodes|
+| [`ezcDocumentWikiInlineQuoteNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInlineQuoteNode.md) | Struct for Wiki document inline quote syntax tree nodes|
+| [`ezcDocumentWikiInlineQuoteToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInlineQuoteToken.md) | Struct for Wiki document inline quote markup tokens|
+| [`ezcDocumentWikiInterWikiLinkNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInterWikiLinkNode.md) | Struct for Wiki document inline inter wiki link syntax tree nodes|
+| [`ezcDocumentWikiInterWikiLinkToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInterWikiLinkToken.md) | Struct for Wiki document inter wiki link tokens|
+| [`ezcDocumentWikiInternalLinkNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInternalLinkNode.md) | Struct for Wiki document inline internal link syntax tree nodes|
+| [`ezcDocumentWikiInternalLinkToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInternalLinkToken.md) | Struct for Wiki document internal link tokens|
+| [`ezcDocumentWikiInvisibleBreakNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiInvisibleBreakNode.md) | Struct for Wiki document abstract syntax tree title nodes|
+| [`ezcDocumentWikiItalicNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiItalicNode.md) | Struct for Wiki document inline italic syntax tree nodes|
+| [`ezcDocumentWikiItalicToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiItalicToken.md) | Struct for Wiki document italic inline markup tokens|
+| [`ezcDocumentWikiLineBreakNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLineBreakNode.md) | Struct for Wiki document inline intentional line break syntax tree nodes|
+| [`ezcDocumentWikiLineBreakToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLineBreakToken.md) | Struct for Wiki document inline line break tokens|
+| [`ezcDocumentWikiLineLevelNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLineLevelNode.md) | Struct for Wiki document block level abstract syntax tree nodes|
+| [`ezcDocumentWikiLineMarkupToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLineMarkupToken.md) | Struct for Wiki document nline markup tokens|
+| [`ezcDocumentWikiLinkEndNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLinkEndNode.md) | Struct for Wiki document inline link end syntax tree nodes|
+| [`ezcDocumentWikiLinkEndToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLinkEndToken.md) | Struct for Wiki document link end marker tokens|
+| [`ezcDocumentWikiLinkNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLinkNode.md) | Struct for Wiki document inline link syntax tree nodes|
+| [`ezcDocumentWikiLinkStartToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLinkStartToken.md) | Struct for Wiki document link start marker tokens|
+| [`ezcDocumentWikiListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiListNode.md) | Struct for Wiki document list abstract syntax tree nodes|
+| [`ezcDocumentWikiLiteralBlockNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLiteralBlockNode.md) | Struct for Wiki document literal block abstract syntax tree nodes|
+| [`ezcDocumentWikiLiteralBlockToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLiteralBlockToken.md) | Struct for Wiki document literal block tokens|
+| [`ezcDocumentWikiLiteralLineToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiLiteralLineToken.md) | Struct for Wiki document literal line tokens|
+| [`ezcDocumentWikiMatchingInlineNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiMatchingInlineNode.md) | Struct for Wiki document inline abstract syntax tree nodes|
+| [`ezcDocumentWikiMediawikiEmphasisToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiMediawikiEmphasisToken.md) | Struct for Wiki document emphasis markup, especially for mediawiki, because<br />here it can only be decided during the actual parsing, if this is a strong<br />or normal emphasis.|
+| [`ezcDocumentWikiMediawikiTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiMediawikiTokenizer.md) | Tokenizer for Mediawiki wiki documents.|
+| [`ezcDocumentWikiMediawikiTokenizerTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiMediawikiTokenizerTests.md) | Test suite for class.|
+| [`ezcDocumentWikiMissingPluginHandlerException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiMissingPluginHandlerException.md) | Exception thrown, when a wiki contains a plugin, for which no handler has<br />been registerd.|
+| [`ezcDocumentWikiMonospaceNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiMonospaceNode.md) | Struct for Wiki document inline monospace syntax tree nodes|
+| [`ezcDocumentWikiMonospaceToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiMonospaceToken.md) | Struct for Wiki document monospace inline markup tokens|
+| [`ezcDocumentWikiNewLineToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiNewLineToken.md) | Struct for Wiki document new line tokens|
+| [`ezcDocumentWikiNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiNode.md) | Struct for Wiki document document abstract syntax tree nodes|
+| [`ezcDocumentWikiOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiOptions.md) | Class containing the basic options for the ezcDocumentWiki.|
+| [`ezcDocumentWikiOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiOptionsTests.md) | Test suite for class.|
+| [`ezcDocumentWikiPageBreakNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiPageBreakNode.md) | Struct for Wiki document abstract syntax tree page break nodes|
+| [`ezcDocumentWikiPageBreakToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiPageBreakToken.md) | Struct for Wiki document page break tokens|
+| [`ezcDocumentWikiParagraphIndentationToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiParagraphIndentationToken.md) | Struct for Wiki document paragraph indentation tokens|
+| [`ezcDocumentWikiParagraphNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiParagraphNode.md) | Struct for Wiki document paragraph abstract syntax tree nodes|
+| [`ezcDocumentWikiParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiParser.md) | Parser for wiki documents.|
+| [`ezcDocumentWikiParserTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiParserTests.md) | Test suite for class.|
+| [`ezcDocumentWikiPlugin`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiPlugin.md) | Visitor for wiki directives|
+| [`ezcDocumentWikiPluginNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiPluginNode.md) | Struct for Wiki document plugin abstract syntax tree nodes|
+| [`ezcDocumentWikiPluginToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiPluginToken.md) | Struct for Wiki plugin token.|
+| [`ezcDocumentWikiQuoteToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiQuoteToken.md) | Struct for Wiki document quote markup tokens|
+| [`ezcDocumentWikiSectionNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiSectionNode.md) | Struct for Wiki section abstract syntax tree root nodes|
+| [`ezcDocumentWikiSeparatorNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiSeparatorNode.md) | Struct for Wiki document inline seperator syntax tree nodes|
+| [`ezcDocumentWikiSeparatorToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiSeparatorToken.md) | Struct for Wiki document general separator tokens|
+| [`ezcDocumentWikiSpecialCharsToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiSpecialCharsToken.md) | Struct for Wiki document special character tokens|
+| [`ezcDocumentWikiStrikeToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiStrikeToken.md) | Struct for Wiki document strike-through inline markup tokens|
+| [`ezcDocumentWikiSubscriptNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiSubscriptNode.md) | Struct for Wiki document inline subscript syntax tree nodes|
+| [`ezcDocumentWikiSubscriptToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiSubscriptToken.md) | Struct for Wiki document subscript inline markup tokens|
+| [`ezcDocumentWikiSuperscriptNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiSuperscriptNode.md) | Struct for Wiki document inline superscript syntax tree nodes|
+| [`ezcDocumentWikiSuperscriptToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiSuperscriptToken.md) | Struct for Wiki document superscript inline markup tokens|
+| [`ezcDocumentWikiTableCellNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTableCellNode.md) | Struct for Wiki document abstract syntax tree table cell item nodes|
+| [`ezcDocumentWikiTableHeaderSeparatorNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTableHeaderSeparatorNode.md) | Struct for Wiki document inline seperator syntax tree nodes.|
+| [`ezcDocumentWikiTableHeaderToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTableHeaderToken.md) | Struct for Wiki document table header tokens|
+| [`ezcDocumentWikiTableNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTableNode.md) | Struct for Wiki document abstract syntax tree table item nodes|
+| [`ezcDocumentWikiTableRowNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTableRowNode.md) | Struct for Wiki document abstract syntax tree table row item nodes|
+| [`ezcDocumentWikiTableRowToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTableRowToken.md) | Struct for Wiki document table row start tokens|
+| [`ezcDocumentWikiTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTests.md) | Test suite for class.|
+| [`ezcDocumentWikiTextLineToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTextLineToken.md) | Struct for Wiki document text line tokens|
+| [`ezcDocumentWikiTextNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTextNode.md) | Struct for Wiki document abstract syntax tree text nodes|
+| [`ezcDocumentWikiTitleNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTitleNode.md) | Struct for Wiki document abstract syntax tree title nodes|
+| [`ezcDocumentWikiTitleToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTitleToken.md) | Struct for Wiki document title tokens|
+| [`ezcDocumentWikiToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiToken.md) | Struct for Wiki document document tokens|
+| [`ezcDocumentWikiTokenizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTokenizer.md) | Tokenizer for wiki documents|
+| [`ezcDocumentWikiTokenizerException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiTokenizerException.md) | Exception thrown, when the Wiki tokenizer could not tokenize a character<br />sequence.|
+| [`ezcDocumentWikiUnderlineNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiUnderlineNode.md) | Struct for Wiki document inline underline syntax tree nodes|
+| [`ezcDocumentWikiUnderlineToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiUnderlineToken.md) | Struct for Wiki document underline inline markup tokens|
+| [`ezcDocumentWikiVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiVisitor.md) | Abstract visitor base for Wiki documents represented by the parser AST.|
+| [`ezcDocumentWikiWhitespaceToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentWikiWhitespaceToken.md) | Struct for Wiki document whitespace tokens|
+| [`ezcDocumentXhtml`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtml.md) | The document handler for XHTML document markup.|
+| [`ezcDocumentXhtmlBaseFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlBaseFilter.md) | Abstract base class for XHtml filters, assigning semantic information to<br />XHtml documents.|
+| [`ezcDocumentXhtmlBlockquoteElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlBlockquoteElementFilter.md) | Filter for XHtml blockquotes and blockquote attributions|
+| [`ezcDocumentXhtmlContentLocatorFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlContentLocatorFilter.md) | Filter, which tries to lacate the relevant content nodes in a HTML document,<br />and ignores all layout stuff around that.|
+| [`ezcDocumentXhtmlDefinitionListElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlDefinitionListElementFilter.md) | Filter for XHtml definition lists|
+| [`ezcDocumentXhtmlDocbookTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlDocbookTests.md) | Test suite for class.|
+| [`ezcDocumentXhtmlElementBaseFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlElementBaseFilter.md) | Filter for XHTML elements.|
+| [`ezcDocumentXhtmlElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlElementFilter.md) | Filter, which assigns semantic information just on the base of XHtml element<br />semantics to the tree.|
+| [`ezcDocumentXhtmlElementMappingFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlElementMappingFilter.md) | Filter for XHtml elements, which just do require some plain mapping to<br />semantic docbook elements.|
+| [`ezcDocumentXhtmlEnumeratedElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlEnumeratedElementFilter.md) | Filter for XHtml enumerated lists.|
+| [`ezcDocumentXhtmlFootnoteElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlFootnoteElementFilter.md) | Filter for XHtml footnotes, as generated by ezcDocument.|
+| [`ezcDocumentXhtmlHeaderElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlHeaderElementFilter.md) | Filter for XHtml header elements, including grouping all following siblings<br />on the same header level in a section.|
+| [`ezcDocumentXhtmlImageElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlImageElementFilter.md) | Filter for XHtml images.|
+| [`ezcDocumentXhtmlLineBlockElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlLineBlockElementFilter.md) | Filter for XHtml line blocks|
+| [`ezcDocumentXhtmlLinkElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlLinkElementFilter.md) | Filter for XHtml links.|
+| [`ezcDocumentXhtmlLiteralElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlLiteralElementFilter.md) | Filter for XHtml literals.|
+| [`ezcDocumentXhtmlMetadataFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlMetadataFilter.md) | Filter, which assigns semantic information just on the base of XHtml element<br />semantics to the tree.|
+| [`ezcDocumentXhtmlOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlOptions.md) | Class containing the basic options for the ezcDocumentXhtml class.|
+| [`ezcDocumentXhtmlOptionsTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlOptionsTests.md) | Test suite for class.|
+| [`ezcDocumentXhtmlParagraphElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlParagraphElementFilter.md) | Filter for XHtml table cells.|
+| [`ezcDocumentXhtmlSpecialParagraphElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlSpecialParagraphElementFilter.md) | Filter for XHtml table cells.|
+| [`ezcDocumentXhtmlStrongElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlStrongElementFilter.md) | Filter for XHtml strong emphasis.|
+| [`ezcDocumentXhtmlTableCellElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlTableCellElementFilter.md) | Filter for XHtml table cells.|
+| [`ezcDocumentXhtmlTableElementFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlTableElementFilter.md) | Filter for XHtml table elements.|
+| [`ezcDocumentXhtmlTablesFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlTablesFilter.md) | Filter, which tries to filter out tables, which do not have typical table<br />contents. Eg. are used for layout instead of content markup.|
+| [`ezcDocumentXhtmlTextToParagraphFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlTextToParagraphFilter.md) | Filter for abandoned text|
+| [`ezcDocumentXhtmlValidationTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlValidationTests.md) | Test suite for class.|
+| [`ezcDocumentXhtmlXpathFilter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlXpathFilter.md) | Filter, which lets you locate the relevant content nodes by a XPath query.|
+| [`ezcDocumentXmlBase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXmlBase.md) | A base class for XML based document type handlers.|
+| [`ezcDocumentXmlBaseTests`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXmlBaseTests.md) | Test suite for class.|
+| [`ezcDocumentXmlOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXmlOptions.md) | Class containing the basic options for the ezcDocumentXmlBase|
+| [`ezcDocumentXsltConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXsltConverter.md) | Base class for conversions between XML documents using XSLT.|
+| [`ezcDocumentXsltConverterOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXsltConverterOptions.md) | Class containing the basic options for the ezcDocumentEzp3Xml class|
+| [`ezcTestDocumentPdfHyphenator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcTestDocumentPdfHyphenator.md) | Default hyphenation implementation, which does no word splitting at all.|
+| [`ezcTestDocumentPdfMockDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcTestDocumentPdfMockDriver.md) | Test implemenation of PDF driver mocking actual driver behaviour|
+| [`myAddressDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/myAddressDirective.md) | Visitor for RST directives|
+| [`myAddressElementHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/myAddressElementHandler.md) | Basic converter which stores a list of handlers for each node in the docbook<br />element tree. Those handlers will be executed for the elements, when found.|
+| [`myAddressElementHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/myAddressElementHandler.md) | Basic converter which stores a list of handlers for each node in the docbook<br />element tree. Those handlers will be executed for the elements, when found.|
+| [`myLinkProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/myLinkProvider.md) | Class providing access to links referenced in eZXml documents by url IDs,<br />node IDs or object IDs.|
+| [`myProgressFinder`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/myProgressFinder.md) | |
+| [`testBaseInitCallback`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/testBaseInitCallback.md) | Test class for ezcBaseInitTest.|
+| [`testBaseInitClass`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/testBaseInitClass.md) | Test class for ezcBaseInitTest.|
+| [`trBasetestClass`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/trBasetestClass.md) | |
+| [`trBasetestClass2`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/trBasetestClass2.md) | |
+| [`trBasetestLongClass`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/trBasetestLongClass.md) | |
+| [`yxorP`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`Twig_CompilerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_CompilerInterface.md) | Interface implemented by compiler classes.|
+| [`Twig_FilterCallableInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_FilterCallableInterface.md) | Represents a callable template filter.|
+| [`Twig_FilterInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_FilterInterface.md) | Represents a template filter.|
+| [`Twig_FunctionCallableInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_FunctionCallableInterface.md) | Represents a callable template function.|
+| [`Twig_FunctionInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_FunctionInterface.md) | Represents a template function.|
+| [`Twig_LexerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_LexerInterface.md) | Interface implemented by lexer classes.|
+| [`Twig_NodeInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_NodeInterface.md) | Represents a node in the AST.|
+| [`Twig_ParserInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_ParserInterface.md) | Interface implemented by parser classes.|
+| [`Twig_TemplateInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TemplateInterface.md) | Interface implemented by all compiled templates.|
+| [`Twig_TestCallableInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TestCallableInterface.md) | Represents a callable template test.|
+| [`Twig_TestInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TestInterface.md) | Represents a template test.|
+| [`Twig_TokenParserBrokerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Twig_TokenParserBrokerInterface.md) | Interface implemented by token parser brokers.|
+| [`ezcBaseConfigurationInitializer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseConfigurationInitializer.md) | This class provides the interface that classes need to implement to act as<br />an callback initializer class to work with the delayed initialization<br />mechanism.|
+| [`ezcBaseExportable`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBaseExportable.md) | Interface for class of which instances can be exported using var_export().|
+| [`ezcBasePersistable`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcBasePersistable.md) | This class provides the interface that classes need to implement to be able<br />to be used by the PersistentObject and Search components.|
+| [`ezcDocumentErrorReporting`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentErrorReporting.md) | Interface for error reporting.|
+| [`ezcDocumentLocateable`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentLocateable.md) | Interface for elements, which have a location ID, and thus can be used by<br />the style inferencer.|
+| [`ezcDocumentOdtPcssConverter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssConverter.md) | Interface for style converters.|
+| [`ezcDocumentOdtPcssPreprocessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtPcssPreprocessor.md) | PCSS style preprocessor interface.|
+| [`ezcDocumentOdtStyleFilterRule`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyleFilterRule.md) | Interface for style filter rules.|
+| [`ezcDocumentOdtStyler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentOdtStyler.md) | Interface for ODT stylers.|
+| [`ezcDocumentRstXhtmlDirective`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstXhtmlDirective.md) | Interface for directives also supporting HTML output|
+| [`ezcDocumentRstXhtmlTextRole`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentRstXhtmlTextRole.md) | Interface for text roles also supporting HTML output|
+| [`ezcDocumentValidation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentValidation.md) | Interface specifying, that the document may be directly exported to HTML.|
+| [`ezcDocumentXhtmlConversion`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ezcDocumentXhtmlConversion.md) | An interface indicating the ability to transform a document directly into<br />XHTML.|
+
+### \Cilex
+
 #### Classes
 
 | Class | Description |
 |-------|-------------|
-| [`Array_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Expr/Cast/Array_.md) | |
-| [`Bool_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Expr/Cast/Bool_.md) | |
-| [`Double`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Expr/Cast/Double.md) | |
-| [`Int_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Expr/Cast/Int_.md) | |
-| [`Object_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Expr/Cast/Object_.md) | |
-| [`String_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Expr/Cast/String_.md) | |
-| [`Unset_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Expr/Cast/Unset_.md) | |
+| [`Application`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Application.md) | The Cilex framework class.|
+| [`Compiler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Compiler.md) | The Compiler class compiles the Cilex framework.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ServiceProviderInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/ServiceProviderInterface.md) | Interface that must implement all Cilex service providers.|
+
+### \Cilex\Command
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Command`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Command/Command.md) | Base class for Cilex commands.|
+| [`DemoInfoCommand`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Command/DemoInfoCommand.md) | Example command for testing purposes.|
+| [`GreetCommand`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Command/GreetCommand.md) | Example command for testing purposes.|
+
+### \Cilex\Provider
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ConfigServiceProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/ConfigServiceProvider.md) | |
+| [`DoctrineServiceProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/DoctrineServiceProvider.md) | Doctrine DBAL Provider.|
+| [`JmsSerializerServiceProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/JmsSerializerServiceProvider.md) | Cilex Service Provider to provide serialization services.|
+| [`MonologServiceProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/MonologServiceProvider.md) | Monolog Provider.|
+| [`ValidatorServiceProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/ValidatorServiceProvider.md) | Symfony Validator component Provider.|
+
+### \Cilex\Provider\Console
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`BaseConsoleServiceProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/Console/BaseConsoleServiceProvider.md) | Pimple Console Service Provider|
+| [`ConsoleServiceProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/Console/ConsoleServiceProvider.md) | Cilex Console Service Provider|
+| [`ContainerAwareApplication`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/Console/ContainerAwareApplication.md) | Cilex Pimple Console Application|
+
+### \Cilex\Provider\Console\Adapter\Silex
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ConsoleServiceProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Provider/Console/Adapter/Silex/ConsoleServiceProvider.md) | Silex Console Service Provider adapter|
+
+### \Cilex\Tests
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ApplicationTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Tests/ApplicationTest.md) | Application test cases.|
+| [`ServiceProviderMock`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Tests/ServiceProviderMock.md) | Mock class used to test the register method.|
+
+### \Cilex\Tests\Command
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`CommandMock`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Tests/Command/CommandMock.md) | Base class for Cilex commands.|
+| [`CommandTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Tests/Command/CommandTest.md) | Command\Command test cases.|
+
+### \Cilex\Tests\Provider
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ConfigServiceProviderTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Tests/Provider/ConfigServiceProviderTest.md) | Test file for ConfigServiceProvider|
+| [`ValidatorServiceProviderTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cilex/Tests/Provider/ValidatorServiceProviderTest.md) | ValidatorServiceProvider.|
+
+### \Composer
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`InstalledVersions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Composer/InstalledVersions.md) | This class is copied in every Composer installed project and available to all|
+
+### \Composer\Autoload
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ClassLoader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Composer/Autoload/ClassLoader.md) | ClassLoader implements a PSR-0, PSR-4 and classmap class loader.|
+| [`ComposerStaticInitc066c7ec9ff8668257accf86723d8f09`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Composer/Autoload/ComposerStaticInitc066c7ec9ff8668257accf86723d8f09.md) | |
+
+### \Cvuorinen\PhpdocMarkdownPublic\Extension
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`TwigClassPublicMethods`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cvuorinen/PhpdocMarkdownPublic/Extension/TwigClassPublicMethods.md) | Twig extension to get only the public methods from a \phpDocumentor\Descriptor\ClassDescriptor instance.|
+| [`TwigMarkdownAnchorLink`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Cvuorinen/PhpdocMarkdownPublic/Extension/TwigMarkdownAnchorLink.md) | Twig extension to create Markdown anchor links (within a single page).|
+
+### \Doctrine\Common\Annotations
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Annotation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Annotation.md) | Annotations class.|
+| [`AnnotationException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/AnnotationException.md) | Description of AnnotationException|
+| [`AnnotationReader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/AnnotationReader.md) | A reader for docblock annotations.|
+| [`AnnotationRegistry`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/AnnotationRegistry.md) | |
+| [`CachedReader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/CachedReader.md) | A cache aware annotation reader.|
+| [`DocLexer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/DocLexer.md) | Simple lexer for docblock annotations.|
+| [`DocParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/DocParser.md) | A parser for docblock annotations.|
+| [`FileCacheReader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/FileCacheReader.md) | File cache reader for annotations.|
+| [`ImplicitlyIgnoredAnnotationNames`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/ImplicitlyIgnoredAnnotationNames.md) | A list of annotations that are implicitly ignored during the parsing process.|
+| [`IndexedReader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/IndexedReader.md) | Allows the reader to be used in-place of Doctrine&#039;s reader.|
+| [`PhpParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/PhpParser.md) | Parses a file for namespaces/use/class declarations.|
+| [`PsrCachedReader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/PsrCachedReader.md) | A cache aware annotation reader.|
+| [`SimpleAnnotationReader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/SimpleAnnotationReader.md) | Simple Annotation Reader.|
+| [`TokenParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/TokenParser.md) | Parses a file for namespaces/use/class declarations.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`NamedArgumentConstructorAnnotation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/NamedArgumentConstructorAnnotation.md) | Marker interface for PHP7/PHP8 compatible support<br />for named arguments (and constructor property promotion).|
+| [`Reader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Reader.md) | Interface for annotation readers.|
+
+### \Doctrine\Common\Annotations\Annotation
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Attribute`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Annotation/Attribute.md) | Annotation that can be used to signal to the parser<br />to check the attribute type during the parsing process.|
+| [`Attributes`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Annotation/Attributes.md) | Annotation that can be used to signal to the parser<br />to check the types of all declared attributes during the parsing process.|
+| [`Enum`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Annotation/Enum.md) | Annotation that can be used to signal to the parser<br />to check the available values during the parsing process.|
+| [`IgnoreAnnotation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Annotation/IgnoreAnnotation.md) | Annotation that can be used to signal to the parser to ignore specific<br />annotations during the parsing process.|
+| [`NamedArgumentConstructor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Annotation/NamedArgumentConstructor.md) | Annotation that indicates that the annotated class should be constructed with a named argument call.|
+| [`Required`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Annotation/Required.md) | Annotation that can be used to signal to the parser<br />to check if that attribute is required during the parsing process.|
+| [`Target`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Annotations/Annotation/Target.md) | Annotation that can be used to signal to the parser<br />to check the annotation target during the parsing process.|
+
+### \Doctrine\Common\Lexer
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractLexer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Common/Lexer/AbstractLexer.md) | Base class for writing simple lexers, i.e. for creating small DSLs.|
+
+### \Doctrine\Instantiator
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Instantiator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Instantiator/Instantiator.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`InstantiatorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Instantiator/InstantiatorInterface.md) | Instantiator provides utility methods to build objects without invoking their constructors|
+
+### \Doctrine\Instantiator\Exception
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Instantiator/Exception/InvalidArgumentException.md) | Exception for invalid arguments provided to the instantiator|
+| [`UnexpectedValueException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Instantiator/Exception/UnexpectedValueException.md) | Exception for given parameters causing invalid/unexpected state on instantiation|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Doctrine/Instantiator/Exception/ExceptionInterface.md) | Base exception marker interface for the instantiator component|
+
+### \Humbug
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`FileGetContents`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/FileGetContents.md) | This is largely extracted from the Composer Installer where originally implemented.|
+
+### \Humbug\SelfUpdate
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Updater`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Updater.md) | |
+| [`VersionParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/VersionParser.md) | |
+
+### \Humbug\SelfUpdate\Exception
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`FilesystemException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Exception/FilesystemException.md) | |
+| [`HttpRequestException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Exception/HttpRequestException.md) | |
+| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Exception/InvalidArgumentException.md) | |
+| [`JsonParsingException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Exception/JsonParsingException.md) | |
+| [`NoSignatureException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Exception/NoSignatureException.md) | |
+| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Exception/RuntimeException.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Exception/ExceptionInterface.md) | |
+
+### \Humbug\SelfUpdate\Strategy
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`GithubStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Strategy/GithubStrategy.md) | |
+| [`ShaStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Strategy/ShaStrategy.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`StrategyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/SelfUpdate/Strategy/StrategyInterface.md) | |
+
+### \Humbug\Test
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`FunctionTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/Test/FunctionTest.md) | |
+
+### \Humbug\Test\SelfUpdate
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`FooStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/Test/SelfUpdate/FooStrategy.md) | |
+| [`GithubTestStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/Test/SelfUpdate/GithubTestStrategy.md) | |
+| [`UpdaterGithubStrategyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/Test/SelfUpdate/UpdaterGithubStrategyTest.md) | |
+| [`UpdaterTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/Test/SelfUpdate/UpdaterTest.md) | |
+| [`VersionParserTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Humbug/Test/SelfUpdate/VersionParserTest.md) | |
+
+### \Interop\Container
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ContainerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Interop/Container/ContainerInterface.md) | Describes the interface of a container that exposes methods to read its entries.|
+
+### \Interop\Container\Exception
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ContainerException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Interop/Container/Exception/ContainerException.md) | Base interface representing a generic exception in a container.|
+| [`NotFoundException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Interop/Container/Exception/NotFoundException.md) | No entry was found in the container.|
+
+### \JMS\Parser
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractLexer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Parser/AbstractLexer.md) | Abstract Lexer.|
+| [`AbstractLexerTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Parser/AbstractLexerTest.md) | |
+| [`AbstractParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Parser/AbstractParser.md) | Base Parser which provides some useful parsing methods intended for sub-classing.|
+| [`SimpleLexer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Parser/SimpleLexer.md) | The simple lexer is a fully usable lexer that does not require sub-classing.|
+| [`SyntaxErrorException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Parser/SyntaxErrorException.md) | |
+
+### \JMS\Parser\Tests
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractParserTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Parser/Tests/AbstractParserTest.md) | |
+
+### \JMS\Serializer
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/AbstractVisitor.md) | |
+| [`Context`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Context.md) | |
+| [`DeserializationContext`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/DeserializationContext.md) | |
+| [`GenericDeserializationVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/GenericDeserializationVisitor.md) | Generic Deserialization Visitor.|
+| [`GenericSerializationVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/GenericSerializationVisitor.md) | |
+| [`GraphNavigator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/GraphNavigator.md) | Handles traversal along the object graph.|
+| [`JsonDeserializationVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/JsonDeserializationVisitor.md) | Generic Deserialization Visitor.|
+| [`JsonSerializationVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/JsonSerializationVisitor.md) | |
+| [`SerializationContext`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/SerializationContext.md) | |
+| [`Serializer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Serializer.md) | Serializer Implementation.|
+| [`SerializerBuilder`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/SerializerBuilder.md) | Builder for serializer instances.|
+| [`TypeParser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/TypeParser.md) | Parses a serializer type.|
+| [`XmlDeserializationVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/XmlDeserializationVisitor.md) | |
+| [`XmlSerializationVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/XmlSerializationVisitor.md) | XmlSerializationVisitor.|
+| [`YamlSerializationVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/YamlSerializationVisitor.md) | Serialization Visitor for the YAML format.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ArrayTransformerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/ArrayTransformerInterface.md) | Interface for array transformation.|
+| [`SerializerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/SerializerInterface.md) | Serializer Interface.|
+| [`VisitorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/VisitorInterface.md) | Interface for visitors.|
+
+### \JMS\Serializer\Accessor
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DefaultAccessorStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Accessor/DefaultAccessorStrategy.md) | |
+| [`ExpressionAccessorStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Accessor/ExpressionAccessorStrategy.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`AccessorStrategyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Accessor/AccessorStrategyInterface.md) | |
+
+### \JMS\Serializer\Annotation
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AccessType`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/AccessType.md) | |
+| [`Accessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Accessor.md) | |
+| [`AccessorOrder`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/AccessorOrder.md) | Controls the order of properties in a class.|
+| [`Discriminator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Discriminator.md) | |
+| [`Exclude`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Exclude.md) | |
+| [`ExclusionPolicy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/ExclusionPolicy.md) | |
+| [`Expose`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Expose.md) | |
+| [`Groups`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Groups.md) | |
+| [`HandlerCallback`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/HandlerCallback.md) | |
+| [`Inline`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Inline.md) | |
+| [`MaxDepth`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/MaxDepth.md) | |
+| [`PostDeserialize`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/PostDeserialize.md) | This annotation can be defined on methods which are called after the<br />deserialization of the object is complete.|
+| [`PostSerialize`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/PostSerialize.md) | |
+| [`PreSerialize`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/PreSerialize.md) | This annotation can be declared on methods which should be called<br />before the Serialization process.|
+| [`SerializedName`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/SerializedName.md) | |
+| [`Since`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Since.md) | |
+| [`SkipWhenEmpty`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/SkipWhenEmpty.md) | |
+| [`Type`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Type.md) | |
+| [`Until`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Until.md) | |
+| [`Version`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/Version.md) | |
+| [`VirtualProperty`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/VirtualProperty.md) | |
+| [`XmlAttribute`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlAttribute.md) | |
+| [`XmlAttributeMap`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlAttributeMap.md) | |
+| [`XmlCollection`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlCollection.md) | |
+| [`XmlDiscriminator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlDiscriminator.md) | |
+| [`XmlElement`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlElement.md) | |
+| [`XmlKeyValuePairs`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlKeyValuePairs.md) | |
+| [`XmlList`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlList.md) | |
+| [`XmlMap`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlMap.md) | |
+| [`XmlNamespace`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlNamespace.md) | |
+| [`XmlRoot`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlRoot.md) | |
+| [`XmlValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Annotation/XmlValue.md) | |
+
+### \JMS\Serializer\Builder
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`CallbackDriverFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Builder/CallbackDriverFactory.md) | |
+| [`DefaultDriverFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Builder/DefaultDriverFactory.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`DriverFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Builder/DriverFactoryInterface.md) | |
+
+### \JMS\Serializer\Construction
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DoctrineObjectConstructor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Construction/DoctrineObjectConstructor.md) | Doctrine object constructor for new (or existing) objects during deserialization.|
+| [`UnserializeObjectConstructor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Construction/UnserializeObjectConstructor.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ObjectConstructorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Construction/ObjectConstructorInterface.md) | Implementations of this interface construct new objects during deserialization.|
+
+### \JMS\Serializer\ContextFactory
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`CallableContextFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/ContextFactory/CallableContextFactory.md) | Context Factory using a callable.|
+| [`CallableDeserializationContextFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/ContextFactory/CallableDeserializationContextFactory.md) | Deserialization Context Factory using a callable.|
+| [`CallableSerializationContextFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/ContextFactory/CallableSerializationContextFactory.md) | Serialization Context Factory using a callable.|
+| [`DefaultDeserializationContextFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/ContextFactory/DefaultDeserializationContextFactory.md) | Default Deserialization Context Factory.|
+| [`DefaultSerializationContextFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/ContextFactory/DefaultSerializationContextFactory.md) | Default Serialization Context Factory.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`DeserializationContextFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/ContextFactory/DeserializationContextFactoryInterface.md) | Deserialization Context Factory Interface.|
+| [`SerializationContextFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/ContextFactory/SerializationContextFactoryInterface.md) | Serialization Context Factory Interface.|
+
+### \JMS\Serializer\EventDispatcher
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Event`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/Event.md) | |
+| [`EventDispatcher`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/EventDispatcher.md) | Light-weight event dispatcher.|
+| [`Events`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/Events.md) | |
+| [`LazyEventDispatcher`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/LazyEventDispatcher.md) | Light-weight event dispatcher.|
+| [`ObjectEvent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/ObjectEvent.md) | |
+| [`PreDeserializeEvent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/PreDeserializeEvent.md) | |
+| [`PreSerializeEvent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/PreSerializeEvent.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`EventDispatcherInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/EventDispatcherInterface.md) | |
+| [`EventSubscriberInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/EventSubscriberInterface.md) | |
+
+### \JMS\Serializer\EventDispatcher\Subscriber
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DoctrineProxySubscriber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/Subscriber/DoctrineProxySubscriber.md) | |
+| [`SymfonyValidatorSubscriber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/Subscriber/SymfonyValidatorSubscriber.md) | |
+| [`SymfonyValidatorValidatorSubscriber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/EventDispatcher/Subscriber/SymfonyValidatorValidatorSubscriber.md) | |
+
+### \JMS\Serializer\Exception
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ExpressionLanguageRequiredException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/ExpressionLanguageRequiredException.md) | LogicException for the Serializer.|
+| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/InvalidArgumentException.md) | InvalidArgumentException for the Serializer.|
+| [`LogicException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/LogicException.md) | LogicException for the Serializer.|
+| [`ObjectConstructionException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/ObjectConstructionException.md) | InvalidArgumentException for the Serializer.|
+| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/RuntimeException.md) | RuntimeException for the Serializer.|
+| [`UnsupportedFormatException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/UnsupportedFormatException.md) | InvalidArgumentException for the Serializer.|
+| [`ValidationFailedException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/ValidationFailedException.md) | RuntimeException for the Serializer.|
+| [`XmlErrorException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/XmlErrorException.md) | RuntimeException for the Serializer.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`Exception`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exception/Exception.md) | Base exception for the Serializer.|
+
+### \JMS\Serializer\Exclusion
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DepthExclusionStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exclusion/DepthExclusionStrategy.md) | |
+| [`DisjunctExclusionStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exclusion/DisjunctExclusionStrategy.md) | Disjunct Exclusion Strategy.|
+| [`GroupsExclusionStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exclusion/GroupsExclusionStrategy.md) | |
+| [`VersionExclusionStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exclusion/VersionExclusionStrategy.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ExclusionStrategyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Exclusion/ExclusionStrategyInterface.md) | Interface for exclusion strategies.|
+
+### \JMS\Serializer\Expression
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ExpressionEvaluator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Expression/ExpressionEvaluator.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ExpressionEvaluatorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Expression/ExpressionEvaluatorInterface.md) | |
+
+### \JMS\Serializer\Handler
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ArrayCollectionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/ArrayCollectionHandler.md) | |
+| [`ConstraintViolationHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/ConstraintViolationHandler.md) | |
+| [`DateHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/DateHandler.md) | |
+| [`FormErrorHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/FormErrorHandler.md) | |
+| [`HandlerRegistry`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/HandlerRegistry.md) | |
+| [`LazyHandlerRegistry`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/LazyHandlerRegistry.md) | |
+| [`PhpCollectionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/PhpCollectionHandler.md) | |
+| [`PropelCollectionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/PropelCollectionHandler.md) | |
+| [`StdClassHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/StdClassHandler.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`HandlerRegistryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/HandlerRegistryInterface.md) | Handler Registry Interface.|
+| [`SubscribingHandlerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Handler/SubscribingHandlerInterface.md) | |
+
+### \JMS\Serializer\Metadata
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ClassMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/ClassMetadata.md) | Class Metadata used to customize the serialization process.|
+| [`ExpressionPropertyMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/ExpressionPropertyMetadata.md) | Base class for property metadata.|
+| [`PropertyMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/PropertyMetadata.md) | Base class for property metadata.|
+| [`StaticPropertyMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/StaticPropertyMetadata.md) | Base class for property metadata.|
+| [`VirtualPropertyMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/VirtualPropertyMetadata.md) | Base class for property metadata.|
+
+### \JMS\Serializer\Metadata\Driver
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractDoctrineTypeDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/Driver/AbstractDoctrineTypeDriver.md) | This class decorates any other driver. If the inner driver does not provide a<br />a property type, the decorator will guess based on Doctrine 2 metadata.|
+| [`AnnotationDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/Driver/AnnotationDriver.md) | |
+| [`DoctrinePHPCRTypeDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/Driver/DoctrinePHPCRTypeDriver.md) | This class decorates any other driver. If the inner driver does not provide a<br />a property type, the decorator will guess based on Doctrine 2 metadata.|
+| [`DoctrineTypeDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/Driver/DoctrineTypeDriver.md) | This class decorates any other driver. If the inner driver does not provide a<br />a property type, the decorator will guess based on Doctrine 2 metadata.|
+| [`PhpDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/Driver/PhpDriver.md) | Base file driver implementation.|
+| [`XmlDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/Driver/XmlDriver.md) | Base file driver implementation.|
+| [`YamlDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Metadata/Driver/YamlDriver.md) | Base file driver implementation.|
+
+### \JMS\Serializer\Naming
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`CacheNamingStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Naming/CacheNamingStrategy.md) | |
+| [`CamelCaseNamingStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Naming/CamelCaseNamingStrategy.md) | Generic naming strategy which translates a camel-cased property name.|
+| [`IdenticalPropertyNamingStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Naming/IdenticalPropertyNamingStrategy.md) | |
+| [`SerializedNameAnnotationStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Naming/SerializedNameAnnotationStrategy.md) | Naming strategy which uses an annotation to translate the property name.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`PropertyNamingStrategyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Naming/PropertyNamingStrategyInterface.md) | Interface for property naming strategies.|
+
+### \JMS\Serializer\Tests
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`SerializerBuilderTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/SerializerBuilderTest.md) | |
+
+### \JMS\Serializer\Tests\Exclusion
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DisjunctExclusionStrategyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Exclusion/DisjunctExclusionStrategyTest.md) | |
+| [`GroupsExclusionStrategyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Exclusion/GroupsExclusionStrategyTest.md) | |
+
+### \JMS\Serializer\Tests\Fixtures
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AccessorOrderChild`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AccessorOrderChild.md) | |
+| [`AccessorOrderMethod`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AccessorOrderMethod.md) | |
+| [`AccessorOrderParent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AccessorOrderParent.md) | |
+| [`AccessorSetter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AccessorSetter.md) | |
+| [`AccessorSetterElement`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AccessorSetterElement.md) | |
+| [`AllExcludedObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AllExcludedObject.md) | |
+| [`Article`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Article.md) | |
+| [`Author`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Author.md) | |
+| [`AuthorExpressionAccess`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AuthorExpressionAccess.md) | |
+| [`AuthorList`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AuthorList.md) | An array-acting object that holds many author instances.|
+| [`AuthorReadOnly`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AuthorReadOnly.md) | |
+| [`AuthorReadOnlyPerClass`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/AuthorReadOnlyPerClass.md) | |
+| [`BlogPost`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/BlogPost.md) | |
+| [`CircularReferenceChild`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/CircularReferenceChild.md) | |
+| [`CircularReferenceParent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/CircularReferenceParent.md) | No annotation|
+| [`Comment`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Comment.md) | |
+| [`CurrencyAwareOrder`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/CurrencyAwareOrder.md) | |
+| [`CurrencyAwarePrice`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/CurrencyAwarePrice.md) | |
+| [`CustomDeserializationObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/CustomDeserializationObject.md) | |
+| [`DateTimeArraysObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/DateTimeArraysObject.md) | |
+| [`Garage`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Garage.md) | |
+| [`GetSetObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/GetSetObject.md) | |
+| [`GroupsObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/GroupsObject.md) | blablub|
+| [`GroupsUser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/GroupsUser.md) | |
+| [`IndexedCommentsBlogPost`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/IndexedCommentsBlogPost.md) | |
+| [`IndexedCommentsList`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/IndexedCommentsList.md) | |
+| [`InitializedBlogPostConstructor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/InitializedBlogPostConstructor.md) | |
+| [`InitializedObjectConstructor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/InitializedObjectConstructor.md) | Object constructor that allows deserialization into already constructed<br />objects passed through the deserialization context|
+| [`InlineChild`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/InlineChild.md) | |
+| [`InlineChildEmpty`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/InlineChildEmpty.md) | |
+| [`InlineChildWithGroups`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/InlineChildWithGroups.md) | |
+| [`InlineParent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/InlineParent.md) | |
+| [`Input`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Input.md) | |
+| [`InvalidGroupsObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/InvalidGroupsObject.md) | |
+| [`InvalidUsageOfXmlValue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/InvalidUsageOfXmlValue.md) | Dummy|
+| [`Log`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Log.md) | |
+| [`NamedDateTimeArraysObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/NamedDateTimeArraysObject.md) | |
+| [`NamedDateTimeImmutableArraysObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/NamedDateTimeImmutableArraysObject.md) | |
+| [`Node`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Node.md) | |
+| [`ObjectWithAbsentXmlListNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithAbsentXmlListNode.md) | |
+| [`ObjectWithEmptyArrayAndHash`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithEmptyArrayAndHash.md) | |
+| [`ObjectWithEmptyHash`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithEmptyHash.md) | |
+| [`ObjectWithEmptyNullableAndEmptyArrays`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithEmptyNullableAndEmptyArrays.md) | |
+| [`ObjectWithExpressionVirtualPropertiesAndExcludeAll`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithExpressionVirtualPropertiesAndExcludeAll.md) | |
+| [`ObjectWithHandlerCallbacks`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithHandlerCallbacks.md) | |
+| [`ObjectWithIntListAndIntMap`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithIntListAndIntMap.md) | |
+| [`ObjectWithLifecycleCallbacks`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithLifecycleCallbacks.md) | |
+| [`ObjectWithNamespacesAndList`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithNamespacesAndList.md) | |
+| [`ObjectWithNullProperty`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithNullProperty.md) | |
+| [`ObjectWithObjectProperty`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithObjectProperty.md) | |
+| [`ObjectWithToString`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithToString.md) | |
+| [`ObjectWithVersionedVirtualProperties`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithVersionedVirtualProperties.md) | dummy comment|
+| [`ObjectWithVirtualProperties`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithVirtualProperties.md) | |
+| [`ObjectWithVirtualPropertiesAndExcludeAll`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithVirtualPropertiesAndExcludeAll.md) | |
+| [`ObjectWithVirtualXmlProperties`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithVirtualXmlProperties.md) | |
+| [`ObjectWithXmlKeyValuePairs`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithXmlKeyValuePairs.md) | |
+| [`ObjectWithXmlNamespaces`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithXmlNamespaces.md) | |
+| [`ObjectWithXmlNamespacesAndObjectProperty`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithXmlNamespacesAndObjectProperty.md) | |
+| [`ObjectWithXmlNamespacesAndObjectPropertyAuthor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithXmlNamespacesAndObjectPropertyAuthor.md) | |
+| [`ObjectWithXmlNamespacesAndObjectPropertyVirtual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithXmlNamespacesAndObjectPropertyVirtual.md) | |
+| [`ObjectWithXmlRootNamespace`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ObjectWithXmlRootNamespace.md) | |
+| [`Order`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Order.md) | |
+| [`ParentDoNotSkipWithEmptyChild`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ParentDoNotSkipWithEmptyChild.md) | |
+| [`ParentSkipWithEmptyChild`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ParentSkipWithEmptyChild.md) | |
+| [`Person`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Person.md) | |
+| [`PersonCollection`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/PersonCollection.md) | |
+| [`PersonLocation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/PersonLocation.md) | |
+| [`PersonSecret`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/PersonSecret.md) | |
+| [`PersonSecretMore`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/PersonSecretMore.md) | |
+| [`PersonSecretMoreVirtual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/PersonSecretMoreVirtual.md) | |
+| [`PersonSecretVirtual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/PersonSecretVirtual.md) | |
+| [`Price`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Price.md) | |
+| [`Publisher`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Publisher.md) | |
+| [`SimpleClassObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/SimpleClassObject.md) | |
+| [`SimpleObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/SimpleObject.md) | |
+| [`SimpleObjectProxy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/SimpleObjectProxy.md) | |
+| [`SimpleSubClassObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/SimpleSubClassObject.md) | |
+| [`Tag`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Tag.md) | |
+| [`Timestamp`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Timestamp.md) | |
+| [`Tree`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Tree.md) | |
+| [`VehicleInterfaceGarage`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/VehicleInterfaceGarage.md) | |
+| [`VersionedObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/VersionedObject.md) | |
+
+### \JMS\Serializer\Tests\Fixtures\Discriminator
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Car`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/Car.md) | |
+| [`Moped`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/Moped.md) | |
+| [`ObjectWithXmlAttributeDiscriminatorChild`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/ObjectWithXmlAttributeDiscriminatorChild.md) | |
+| [`ObjectWithXmlAttributeDiscriminatorParent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/ObjectWithXmlAttributeDiscriminatorParent.md) | |
+| [`ObjectWithXmlNamespaceDiscriminatorChild`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/ObjectWithXmlNamespaceDiscriminatorChild.md) | |
+| [`ObjectWithXmlNamespaceDiscriminatorParent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/ObjectWithXmlNamespaceDiscriminatorParent.md) | |
+| [`ObjectWithXmlNotCDataDiscriminatorChild`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/ObjectWithXmlNotCDataDiscriminatorChild.md) | |
+| [`ObjectWithXmlNotCDataDiscriminatorParent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/ObjectWithXmlNotCDataDiscriminatorParent.md) | |
+| [`Vehicle`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/Vehicle.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`VehicleInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Discriminator/VehicleInterface.md) | |
+
+### \JMS\Serializer\Tests\Fixtures\DiscriminatorGroup
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Car`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/DiscriminatorGroup/Car.md) | |
+| [`Vehicle`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/DiscriminatorGroup/Vehicle.md) | |
+
+### \JMS\Serializer\Tests\Fixtures\Doctrine
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Author`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/Author.md) | |
+| [`BlogPost`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/BlogPost.md) | |
+| [`Comment`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/Comment.md) | |
+
+### \JMS\Serializer\Tests\Fixtures\DoctrinePHPCR
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Author`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/DoctrinePHPCR/Author.md) | |
+| [`BlogPost`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/DoctrinePHPCR/BlogPost.md) | |
+| [`Comment`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/DoctrinePHPCR/Comment.md) | |
+
+### \JMS\Serializer\Tests\Fixtures\Doctrine\SingleTableInheritance
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractModel`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/SingleTableInheritance/AbstractModel.md) | Abstract base class without Entity annotation|
+| [`Clazz`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/SingleTableInheritance/Clazz.md) | Abstract base class without Entity annotation|
+| [`Organization`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/SingleTableInheritance/Organization.md) | |
+| [`Person`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/SingleTableInheritance/Person.md) | Abstract base class without Entity annotation|
+| [`School`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/SingleTableInheritance/School.md) | |
+| [`Student`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/SingleTableInheritance/Student.md) | Abstract base class without Entity annotation|
+| [`Teacher`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/Doctrine/SingleTableInheritance/Teacher.md) | Abstract base class without Entity annotation|
+
+### \JMS\Serializer\Tests\Fixtures\ExclusionStrategy
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AlwaysExcludeExclusionStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/ExclusionStrategy/AlwaysExcludeExclusionStrategy.md) | |
+
+### \JMS\Serializer\Tests\Fixtures\MaxDepth
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Gh236Bar`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/MaxDepth/Gh236Bar.md) | |
+| [`Gh236Foo`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Fixtures/MaxDepth/Gh236Foo.md) | |
+
+### \JMS\Serializer\Tests\Handler
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ArrayCollectionHandlerTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Handler/ArrayCollectionHandlerTest.md) | |
+| [`FormErrorHandlerTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Handler/FormErrorHandlerTest.md) | |
+| [`PropelCollectionHandlerTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Handler/PropelCollectionHandlerTest.md) | |
+| [`TestSubject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Handler/TestSubject.md) | |
+
+### \JMS\Serializer\Tests\Metadata
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ClassMetadataTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/ClassMetadataTest.md) | |
+| [`PropertyMetadataOrder`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/PropertyMetadataOrder.md) | |
+| [`PropertyMetadataPublicMethod`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/PropertyMetadataPublicMethod.md) | |
+
+### \JMS\Serializer\Tests\Metadata\Driver
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AnnotationDriverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/Driver/AnnotationDriverTest.md) | |
+| [`BaseDriverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/Driver/BaseDriverTest.md) | |
+| [`DoctrineDriverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/Driver/DoctrineDriverTest.md) | |
+| [`DoctrinePHPCRDriverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/Driver/DoctrinePHPCRDriverTest.md) | |
+| [`PhpDriverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/Driver/PhpDriverTest.md) | |
+| [`XmlDriverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/Driver/XmlDriverTest.md) | |
+| [`YamlDriverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Metadata/Driver/YamlDriverTest.md) | |
+
+### \JMS\Serializer\Tests\Serializer
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ArrayTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/ArrayTest.md) | |
+| [`BaseSerializationTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/BaseSerializationTest.md) | |
+| [`ContextTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/ContextTest.md) | |
+| [`DateIntervalFormatTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/DateIntervalFormatTest.md) | |
+| [`GraphNavigatorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/GraphNavigatorTest.md) | |
+| [`JsonSerializationTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/JsonSerializationTest.md) | |
+| [`LinkAddingSubscriber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/LinkAddingSubscriber.md) | |
+| [`ReplaceNameSubscriber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/ReplaceNameSubscriber.md) | |
+| [`SerializableClass`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/SerializableClass.md) | |
+| [`SerializationContextFactoryTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/SerializationContextFactoryTest.md) | |
+| [`TestSubscribingHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/TestSubscribingHandler.md) | |
+| [`TypeParserTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/TypeParserTest.md) | |
+| [`XmlSerializationTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/XmlSerializationTest.md) | |
+| [`YamlSerializationTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/YamlSerializationTest.md) | |
+
+### \JMS\Serializer\Tests\Serializer\Doctrine
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`IntegrationTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/Doctrine/IntegrationTest.md) | |
+| [`ObjectConstructorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/Doctrine/ObjectConstructorTest.md) | |
+| [`SimpleBaseManagerRegistry`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/Doctrine/SimpleBaseManagerRegistry.md) | |
+| [`SimpleManagerRegistry`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/Doctrine/SimpleManagerRegistry.md) | |
+
+### \JMS\Serializer\Tests\Serializer\EventDispatcher
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`EventDispatcherTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/EventDispatcher/EventDispatcherTest.md) | |
+| [`MockListener`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/EventDispatcher/MockListener.md) | |
+| [`MockSubscriber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/EventDispatcher/MockSubscriber.md) | |
+
+### \JMS\Serializer\Tests\Serializer\EventDispatcher\Subscriber
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DoctrineProxySubscriberTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/EventDispatcher/Subscriber/DoctrineProxySubscriberTest.md) | |
+| [`SymfonyValidatorSubscriberTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/EventDispatcher/Subscriber/SymfonyValidatorSubscriberTest.md) | |
+| [`SymfonyValidatorValidatorSubscriberTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/EventDispatcher/Subscriber/SymfonyValidatorValidatorSubscriberTest.md) | |
+
+### \JMS\Serializer\Tests\Serializer\Naming
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`IdenticalPropertyNamingStrategyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Serializer/Naming/IdenticalPropertyNamingStrategyTest.md) | |
+
+### \JMS\Serializer\Tests\Twig
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`SerializerExtensionTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Tests/Twig/SerializerExtensionTest.md) | |
+
+### \JMS\Serializer\Twig
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`SerializerExtension`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Twig/SerializerExtension.md) | Serializer helper twig extension|
+| [`SerializerRuntimeExtension`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Twig/SerializerRuntimeExtension.md) | |
+| [`SerializerRuntimeHelper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Twig/SerializerRuntimeHelper.md) | |
+
+### \JMS\Serializer\Util
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Writer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/JMS/Serializer/Util/Writer.md) | A writer implementation.|
+
+### \Metadata
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ClassHierarchyMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/ClassHierarchyMetadata.md) | Represents the metadata for the entire class hierarchy.|
+| [`ClassMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/ClassMetadata.md) | Base class for class metadata.|
+| [`MergeableClassMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/MergeableClassMetadata.md) | Base class for class metadata.|
+| [`MetadataFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/MetadataFactory.md) | |
+| [`MethodMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/MethodMetadata.md) | Base class for method metadata.|
+| [`NullMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/NullMetadata.md) | Represents the metadata for a class that has not metadata.|
+| [`PropertyMetadata`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/PropertyMetadata.md) | Base class for property metadata.|
+| [`Version`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Version.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`AdvancedMetadataFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/AdvancedMetadataFactoryInterface.md) | Interface for advanced Metadata Factory implementations.|
+| [`MergeableInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/MergeableInterface.md) | |
+| [`MetadataFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/MetadataFactoryInterface.md) | Interface for Metadata Factory implementations.|
+
+### \Metadata\Cache
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DoctrineCacheAdapter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Cache/DoctrineCacheAdapter.md) | |
+| [`FileCache`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Cache/FileCache.md) | |
+| [`PsrCacheAdapter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Cache/PsrCacheAdapter.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`CacheInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Cache/CacheInterface.md) | |
+
+### \Metadata\Driver
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractFileDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Driver/AbstractFileDriver.md) | Base file driver implementation.|
+| [`DriverChain`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Driver/DriverChain.md) | |
+| [`FileLocator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Driver/FileLocator.md) | |
+| [`LazyLoadingDriver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Driver/LazyLoadingDriver.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`AdvancedDriverInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Driver/AdvancedDriverInterface.md) | Forces advanced logic to drivers.|
+| [`AdvancedFileLocatorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Driver/AdvancedFileLocatorInterface.md) | Forces advanced logic on a file locator.|
+| [`DriverInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Driver/DriverInterface.md) | |
+| [`FileLocatorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Driver/FileLocatorInterface.md) | |
+
+### \Metadata\Tests
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ClassMetadataTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/ClassMetadataTest.md) | |
+| [`MergeableClassMetadataTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/MergeableClassMetadataTest.md) | |
+| [`MetadataFactoryTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/MetadataFactoryTest.md) | |
+| [`MethodMetadataTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/MethodMetadataTest.md) | |
+| [`PropertyMetadataTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/PropertyMetadataTest.md) | |
+
+### \Metadata\Tests\Cache
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DoctrineCacheAdapterTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Cache/DoctrineCacheAdapterTest.md) | |
+| [`FileCacheTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Cache/FileCacheTest.md) | |
+| [`PsrCacheAdapterTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Cache/PsrCacheAdapterTest.md) | |
+
+### \Metadata\Tests\Driver
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractFileDriverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Driver/AbstractFileDriverTest.md) | |
+| [`DriverChainTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Driver/DriverChainTest.md) | |
+| [`FileLocatorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Driver/FileLocatorTest.md) | |
+
+### \Metadata\Tests\Driver\Fixture\A
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`A`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Driver/Fixture/A/A.md) | |
+
+### \Metadata\Tests\Driver\Fixture\B
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`B`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Driver/Fixture/B/B.md) | |
+
+### \Metadata\Tests\Driver\Fixture\C\SubDir
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`C`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Driver/Fixture/C/SubDir/C.md) | |
+
+### \Metadata\Tests\Driver\Fixture\T
+
+#### Traits
+
+| Trait | Description |
+|-------|-------------|
+| [`T`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Driver/Fixture/T/T.md) | |
+
+### \Metadata\Tests\Fixtures
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`TestObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Fixtures/TestObject.md) | |
+| [`TestParent`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Fixtures/TestParent.md) | |
+
+### \Metadata\Tests\Fixtures\ComplexHierarchy
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`BaseClass`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Fixtures/ComplexHierarchy/BaseClass.md) | |
+| [`SubClassA`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Fixtures/ComplexHierarchy/SubClassA.md) | |
+| [`SubClassB`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Fixtures/ComplexHierarchy/SubClassB.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`InterfaceA`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Fixtures/ComplexHierarchy/InterfaceA.md) | |
+| [`InterfaceB`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Metadata/Tests/Fixtures/ComplexHierarchy/InterfaceB.md) | |
+
+### \Monolog
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ErrorHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/ErrorHandler.md) | Monolog error handler|
+| [`Logger`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Logger.md) | Monolog log channel|
+| [`Registry`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Registry.md) | Monolog log registry|
+| [`SignalHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/SignalHandler.md) | Monolog POSIX signal handler|
+| [`Utils`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Utils.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ResettableInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/ResettableInterface.md) | Handler or Processor implementing this interface will be reset when Logger::reset() is called.|
+
+### \Monolog\Formatter
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ChromePHPFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/ChromePHPFormatter.md) | Formats a log message according to the ChromePHP array format|
+| [`ElasticaFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/ElasticaFormatter.md) | Format a log message into an Elastica Document|
+| [`FlowdockFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/FlowdockFormatter.md) | formats the record to be used in the FlowdockHandler|
+| [`FluentdFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/FluentdFormatter.md) | Class FluentdFormatter|
+| [`GelfMessageFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/GelfMessageFormatter.md) | Serializes a log message to GELF|
+| [`HtmlFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/HtmlFormatter.md) | Formats incoming records into an HTML table|
+| [`JsonFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/JsonFormatter.md) | Encodes whatever record data is passed to it as json|
+| [`LineFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/LineFormatter.md) | Formats incoming records into a one-line string|
+| [`LogglyFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/LogglyFormatter.md) | Encodes message information into JSON in a format compatible with Loggly.|
+| [`LogstashFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/LogstashFormatter.md) | Serializes a log message to Logstash Event Format|
+| [`MongoDBFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/MongoDBFormatter.md) | Formats a record for use with the MongoDBHandler.|
+| [`NormalizerFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/NormalizerFormatter.md) | Normalizes incoming records to remove objects/resources so it&#039;s easier to dump to various targets|
+| [`ScalarFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/ScalarFormatter.md) | Formats data into an associative array of scalar values.|
+| [`WildfireFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/WildfireFormatter.md) | Serializes a log message according to Wildfire&#039;s header requirements|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`FormatterInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Formatter/FormatterInterface.md) | Interface for formatters|
+
+### \Monolog\Handler
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/AbstractHandler.md) | Base Handler class providing the Handler structure|
+| [`AbstractProcessingHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/AbstractProcessingHandler.md) | Base Handler class providing the Handler structure|
+| [`AbstractSyslogHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/AbstractSyslogHandler.md) | Common syslog functionality|
+| [`AmqpHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/AmqpHandler.md) | Base Handler class providing the Handler structure|
+| [`BrowserConsoleHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/BrowserConsoleHandler.md) | Handler sending logs to browser&#039;s javascript console with no browser extension required|
+| [`BufferHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/BufferHandler.md) | Buffers all records until closing the handler and then pass them as batch.|
+| [`ChromePHPHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/ChromePHPHandler.md) | Handler sending logs to the ChromePHP extension (http://www.chromephp.com/)|
+| [`CouchDBHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/CouchDBHandler.md) | CouchDB handler|
+| [`CubeHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/CubeHandler.md) | Logs to Cube.|
+| [`DeduplicationHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/DeduplicationHandler.md) | Simple handler wrapper that deduplicates log records across multiple requests|
+| [`DoctrineCouchDBHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/DoctrineCouchDBHandler.md) | CouchDB handler for Doctrine CouchDB ODM|
+| [`DynamoDbHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/DynamoDbHandler.md) | Amazon DynamoDB handler (http://aws.amazon.com/dynamodb/)|
+| [`ElasticSearchHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/ElasticSearchHandler.md) | Elastic Search handler|
+| [`ErrorLogHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/ErrorLogHandler.md) | Stores to PHP error_log() handler.|
+| [`FilterHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FilterHandler.md) | Simple handler wrapper that filters records based on a list of levels|
+| [`FingersCrossedHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FingersCrossedHandler.md) | Buffers all records until a certain level is reached|
+| [`FirePHPHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FirePHPHandler.md) | Simple FirePHP Handler (http://www.firephp.org/), which uses the Wildfire protocol.|
+| [`FleepHookHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FleepHookHandler.md) | Sends logs to Fleep.io using Webhook integrations|
+| [`FlowdockHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FlowdockHandler.md) | Sends notifications through the Flowdock push API|
+| [`GelfHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/GelfHandler.md) | Handler to send messages to a Graylog2 (http://www.graylog2.org) server|
+| [`GroupHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/GroupHandler.md) | Forwards records to multiple handlers|
+| [`HandlerWrapper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/HandlerWrapper.md) | This simple wrapper class can be used to extend handlers functionality.|
+| [`HipChatHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/HipChatHandler.md) | Sends notifications through the hipchat api to a hipchat room|
+| [`IFTTTHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/IFTTTHandler.md) | IFTTTHandler uses cURL to trigger IFTTT Maker actions|
+| [`InsightOpsHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/InsightOpsHandler.md) | Inspired on LogEntriesHandler.|
+| [`LogEntriesHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/LogEntriesHandler.md) | Stores to any socket - uses fsockopen() or pfsockopen().|
+| [`LogglyHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/LogglyHandler.md) | Sends errors to Loggly.|
+| [`MailHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/MailHandler.md) | Base class for all mail handlers|
+| [`MandrillHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/MandrillHandler.md) | MandrillHandler uses cURL to send the emails to the Mandrill API|
+| [`MissingExtensionException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/MissingExtensionException.md) | Exception can be thrown if an extension for an handler is missing|
+| [`MongoDBHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/MongoDBHandler.md) | Logs to a MongoDB database.|
+| [`NativeMailerHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/NativeMailerHandler.md) | NativeMailerHandler uses the mail() function to send the emails|
+| [`NewRelicHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/NewRelicHandler.md) | Class to record a log on a NewRelic application.|
+| [`NullHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/NullHandler.md) | Blackhole|
+| [`PHPConsoleHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/PHPConsoleHandler.md) | Monolog handler for Google Chrome extension &quot;PHP Console&quot;|
+| [`PsrHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/PsrHandler.md) | Proxies log messages to an existing PSR-3 compliant logger.|
+| [`PushoverHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/PushoverHandler.md) | Sends notifications through the pushover api to mobile phones|
+| [`RavenHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/RavenHandler.md) | Handler to send messages to a Sentry (https://github.com/getsentry/sentry) server<br />using sentry-php (https://github.com/getsentry/sentry-php)|
+| [`RedisHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/RedisHandler.md) | Logs to a Redis key using rpush|
+| [`RollbarHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/RollbarHandler.md) | Sends errors to Rollbar|
+| [`RotatingFileHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/RotatingFileHandler.md) | Stores logs to files that are rotated every day and a limited number of files are kept.|
+| [`SamplingHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SamplingHandler.md) | Sampling handler|
+| [`SlackHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SlackHandler.md) | Sends notifications through Slack API|
+| [`SlackWebhookHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SlackWebhookHandler.md) | Sends notifications through Slack Webhooks|
+| [`SlackbotHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SlackbotHandler.md) | Sends notifications through Slack&#039;s Slackbot|
+| [`SocketHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SocketHandler.md) | Stores to any socket - uses fsockopen() or pfsockopen().|
+| [`StreamHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/StreamHandler.md) | Stores to any stream resource|
+| [`SwiftMailerHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SwiftMailerHandler.md) | SwiftMailerHandler uses Swift_Mailer to send the emails|
+| [`SyslogHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SyslogHandler.md) | Logs to syslog service.|
+| [`SyslogUdpHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SyslogUdpHandler.md) | A Handler for logging to a remote syslogd server.|
+| [`TestHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/TestHandler.md) | Used for testing purposes.|
+| [`WhatFailureGroupHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/WhatFailureGroupHandler.md) | Forwards records to multiple handlers suppressing failures of each handler<br />and continuing through to give every handler a chance to succeed.|
+| [`ZendMonitorHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/ZendMonitorHandler.md) | Handler sending logs to Zend Monitor|
+
+#### Traits
+
+| Trait | Description |
+|-------|-------------|
+| [`FormattableHandlerTrait`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FormattableHandlerTrait.md) | Helper trait for implementing FormattableInterface|
+| [`ProcessableHandlerTrait`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/ProcessableHandlerTrait.md) | Helper trait for implementing ProcessableInterface|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`FormattableHandlerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FormattableHandlerInterface.md) | Interface to describe loggers that have a formatter|
+| [`HandlerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/HandlerInterface.md) | Interface that all Monolog Handlers must implement|
+| [`ProcessableHandlerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/ProcessableHandlerInterface.md) | Interface to describe loggers that have processors|
+
+### \Monolog\Handler\Curl
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Util`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/Curl/Util.md) | |
+
+### \Monolog\Handler\FingersCrossed
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ChannelLevelActivationStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FingersCrossed/ChannelLevelActivationStrategy.md) | Channel and Error level based monolog activation strategy. Allows to trigger activation<br />based on level per channel. e.g. trigger activation on level &#039;ERROR&#039; by default, except<br />for records of the &#039;sql&#039; channel; those should trigger activation on level &#039;WARN&#039;.|
+| [`ErrorLevelActivationStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FingersCrossed/ErrorLevelActivationStrategy.md) | Error level based activation strategy.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ActivationStrategyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/FingersCrossed/ActivationStrategyInterface.md) | Interface for activation strategies for the FingersCrossedHandler.|
+
+### \Monolog\Handler\Slack
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`SlackRecord`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/Slack/SlackRecord.md) | Slack record utility helping to log to Slack webhooks or API.|
+
+### \Monolog\Handler\SyslogUdp
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`UdpSocket`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Handler/SyslogUdp/UdpSocket.md) | |
+
+### \Monolog\Processor
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`GitProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/GitProcessor.md) | Injects Git branch and Git commit SHA in all records|
+| [`IntrospectionProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/IntrospectionProcessor.md) | Injects line/file:class/function where the log message came from|
+| [`MemoryPeakUsageProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/MemoryPeakUsageProcessor.md) | Injects memory_get_peak_usage in all records|
+| [`MemoryProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/MemoryProcessor.md) | Some methods that are common for all memory processors|
+| [`MemoryUsageProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/MemoryUsageProcessor.md) | Injects memory_get_usage in all records|
+| [`MercurialProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/MercurialProcessor.md) | Injects Hg branch and Hg revision number in all records|
+| [`ProcessIdProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/ProcessIdProcessor.md) | Adds value of getmypid into records|
+| [`PsrLogMessageProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/PsrLogMessageProcessor.md) | Processes a record&#039;s message according to PSR-3 rules|
+| [`TagProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/TagProcessor.md) | Adds a tags array into record|
+| [`UidProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/UidProcessor.md) | Adds a unique identifier into records|
+| [`WebProcessor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/WebProcessor.md) | Injects url/method and remote IP of the current web request in all records|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ProcessorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Monolog/Processor/ProcessorInterface.md) | An optional interface to allow labelling Monolog processors.|
+
+### \PHPDocMD
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Generator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PHPDocMD/Generator.md) | This class takes the output from &#039;parser&#039;, and generate the markdown<br />templates.|
+| [`Parser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PHPDocMD/Parser.md) | This class parses structure.xml and generates the api documentation.|
+
+### \PhpCollection
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractCollection`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/AbstractCollection.md) | |
+| [`AbstractMap`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/AbstractMap.md) | A simple map implementation which basically wraps an array with an object oriented interface.|
+| [`AbstractSequence`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/AbstractSequence.md) | A sequence with numerically indexed elements.|
+| [`Map`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/Map.md) | A simple map implementation which basically wraps an array with an object oriented interface.|
+| [`ObjectBasicsHandlerRegistry`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/ObjectBasicsHandlerRegistry.md) | Registry for handlers that provide ObjectBasics functionality for classes.|
+| [`Sequence`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/Sequence.md) | Unsorted sequence implementation.|
+| [`Set`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/Set.md) | Implementation of a Set.|
+| [`SortedSequence`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/SortedSequence.md) | A sequence with a fixed sort-order.|
+
+#### Traits
+
+| Trait | Description |
+|-------|-------------|
+| [`EntityLikeObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/EntityLikeObject.md) | Implementation for ObjectBasics for entity-like objects.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`CollectionInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/CollectionInterface.md) | Basic interface which adds some behaviors, and a few methods common to all collections.|
+| [`MapInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/MapInterface.md) | Basic map interface.|
+| [`ObjectBasics`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/ObjectBasics.md) | Interface that must be implemented by objects that are used as keys, or in sets.|
+| [`ObjectBasicsHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/ObjectBasicsHandler.md) | Interface for external handlers that provide ObjectBasics functionality.|
+| [`SequenceInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/SequenceInterface.md) | Interface for mutable sequences.|
+| [`SetInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/SetInterface.md) | Interface for sets.|
+| [`SortableInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/SortableInterface.md) | Interface for sortable collections.|
+
+### \PhpCollection\ObjectBasicsHandler
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`DateTimeHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/ObjectBasicsHandler/DateTimeHandler.md) | |
+| [`IdentityHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/ObjectBasicsHandler/IdentityHandler.md) | |
+
+### \PhpCollection\Tests
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`MapTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/Tests/MapTest.md) | |
+| [`ObjectThatImplementsBasics`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/Tests/ObjectThatImplementsBasics.md) | |
+| [`SequenceTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/Tests/SequenceTest.md) | |
+| [`SetTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/Tests/SetTest.md) | |
+| [`SortedSequenceTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpCollection/Tests/SortedSequenceTest.md) | |
+
+### \PhpDocumentorMarkdown\Example
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AbstractProduct`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Example/AbstractProduct.md) | Base class for all products.|
+| [`Pizza`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Example/Pizza.md) | A pizza.|
+
+#### Traits
+
+| Trait | Description |
+|-------|-------------|
+| [`ReviewableTrait`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Example/ReviewableTrait.md) | A trait for reviewable objects.|
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`ProductInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Example/ProductInterface.md) | Interface for a product.|
+
+### \PhpDocumentorMarkdown\Example\Pizza
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Base`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Example/Pizza/Base.md) | Represents a pizza base.|
+| [`Sauce`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Example/Pizza/Sauce.md) | Pizza sauce class.|
+
+### \PhpDocumentorMarkdown\Extension
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`JsonExtension`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Extension/JsonExtension.md) | |
+| [`MacroDataExtension`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Extension/MacroDataExtension.md) | |
+| [`ObjectExtension`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Extension/ObjectExtension.md) | |
+
+### \PhpDocumentorMarkdown\Test\Twig
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Extension`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Test/Twig/Extension.md) | |
+| [`TestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Test/Twig/TestCase.md) | |
+
+### \PhpDocumentorMarkdown\Test\Twig\Macro
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`MacroData`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Test/Twig/Macro/MacroData.md) | |
+| [`MacroTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Test/Twig/Macro/MacroTest.md) | |
+| [`MacroTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Test/Twig/Macro/MacroTestCase.md) | |
+
+#### Traits
+
+| Trait | Description |
+|-------|-------------|
+| [`MacroFunctionsTrait`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpDocumentorMarkdown/Test/Twig/Macro/MacroFunctionsTrait.md) | A PHP wrapper for Twig macros. Used for testing.|
+
+### \PhpOption
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`LazyOption`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpOption/LazyOption.md) | |
+| [`None`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpOption/None.md) | |
+| [`Some`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpOption/Some.md) | |
+
+### \PhpParser
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Autoloader`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Autoloader.md) | |
+| [`AutoloaderTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/AutoloaderTest.md) | |
+| [`BuilderAbstract`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/BuilderAbstract.md) | |
+| [`BuilderFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/BuilderFactory.md) | The following methods use reserved keywords, so their implementation is defined with an underscore and made available<br />with the reserved name through __call() magic.|
+| [`BuilderFactoryTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/BuilderFactoryTest.md) | |
+| [`CodeTestAbstract`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/CodeTestAbstract.md) | |
+| [`Comment`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Comment.md) | |
+| [`CommentTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/CommentTest.md) | |
+| [`DummyNode`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/DummyNode.md) | |
+| [`Error`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Error.md) | |
+| [`ErrorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/ErrorTest.md) | |
+| [`InvalidTokenLexer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/InvalidTokenLexer.md) | |
+| [`Lexer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Lexer.md) | |
+| [`LexerTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/LexerTest.md) | |
+| [`NodeAbstract`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeAbstract.md) | |
+| [`NodeAbstractTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeAbstractTest.md) | |
+| [`NodeDumper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeDumper.md) | |
+| [`NodeDumperTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeDumperTest.md) | |
+| [`NodeTraverser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeTraverser.md) | |
+| [`NodeTraverserTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeTraverserTest.md) | |
+| [`NodeVisitorAbstract`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeVisitorAbstract.md) | |
+| [`Parser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Parser.md) | |
+| [`ParserAbstract`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/ParserAbstract.md) | |
+| [`ParserTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/ParserTest.md) | |
+| [`PrettyPrinterAbstract`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/PrettyPrinterAbstract.md) | |
+| [`PrettyPrinterTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/PrettyPrinterTest.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`Builder`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder.md) | |
+| [`Node`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node.md) | |
+| [`NodeTraverserInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeTraverserInterface.md) | |
+| [`NodeVisitor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeVisitor.md) | |
+| [`Serializer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Serializer.md) | |
+| [`Unserializer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Unserializer.md) | |
+
+### \PhpParser\Builder
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ClassTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/ClassTest.md) | |
+| [`Class_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Class_.md) | |
+| [`Declaration`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Declaration.md) | |
+| [`FunctionLike`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/FunctionLike.md) | |
+| [`FunctionTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/FunctionTest.md) | |
+| [`Function_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Function_.md) | |
+| [`InterfaceTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/InterfaceTest.md) | |
+| [`Interface_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Interface_.md) | |
+| [`Method`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Method.md) | |
+| [`MethodTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/MethodTest.md) | |
+| [`NamespaceTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/NamespaceTest.md) | |
+| [`Namespace_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Namespace_.md) | |
+| [`Param`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Param.md) | |
+| [`ParamTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/ParamTest.md) | |
+| [`Property`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Property.md) | |
+| [`PropertyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/PropertyTest.md) | |
+| [`TraitTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/TraitTest.md) | |
+| [`Trait_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Trait_.md) | |
+| [`Use_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Builder/Use_.md) | |
+
+### \PhpParser\Comment
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Doc`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Comment/Doc.md) | |
+
+### \PhpParser\Lexer
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Emulative`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Lexer/Emulative.md) | ATTENTION: This code is WRITE-ONLY. Do not try to read it.|
+| [`EmulativeTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Lexer/EmulativeTest.md) | |
+
+### \PhpParser\Node
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Arg`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Arg.md) | |
+| [`Const_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Const_.md) | |
+| [`Expr`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr.md) | |
+| [`Name`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Name.md) | |
+| [`NameTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/NameTest.md) | |
+| [`Param`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Param.md) | |
+| [`Scalar`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar.md) | |
+| [`Stmt`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`FunctionLike`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/FunctionLike.md) | |
+
+### \PhpParser\NodeVisitor
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`NameResolver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeVisitor/NameResolver.md) | |
+| [`NameResolverTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/NodeVisitor/NameResolverTest.md) | |
+
+### \PhpParser\Node\Expr
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ArrayDimFetch`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/ArrayDimFetch.md) | |
+| [`ArrayItem`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/ArrayItem.md) | |
+| [`Array_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Array_.md) | |
+| [`Assign`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Assign.md) | |
+| [`AssignOp`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp.md) | |
+| [`AssignRef`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignRef.md) | |
+| [`BinaryOp`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp.md) | |
+| [`BitwiseNot`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BitwiseNot.md) | |
+| [`BooleanNot`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BooleanNot.md) | |
+| [`Cast`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Cast.md) | |
+| [`ClassConstFetch`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/ClassConstFetch.md) | |
+| [`Clone_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Clone_.md) | |
+| [`Closure`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Closure.md) | |
+| [`ClosureUse`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/ClosureUse.md) | |
+| [`ConstFetch`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/ConstFetch.md) | |
+| [`Empty_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Empty_.md) | |
+| [`ErrorSuppress`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/ErrorSuppress.md) | |
+| [`Eval_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Eval_.md) | |
+| [`Exit_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Exit_.md) | |
+| [`FuncCall`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/FuncCall.md) | |
+| [`Include_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Include_.md) | |
+| [`Instanceof_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Instanceof_.md) | |
+| [`Isset_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Isset_.md) | |
+| [`List_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/List_.md) | |
+| [`MethodCall`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/MethodCall.md) | |
+| [`New_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/New_.md) | |
+| [`PostDec`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/PostDec.md) | |
+| [`PostInc`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/PostInc.md) | |
+| [`PreDec`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/PreDec.md) | |
+| [`PreInc`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/PreInc.md) | |
+| [`Print_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Print_.md) | |
+| [`PropertyFetch`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/PropertyFetch.md) | |
+| [`ShellExec`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/ShellExec.md) | |
+| [`StaticCall`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/StaticCall.md) | |
+| [`StaticPropertyFetch`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/StaticPropertyFetch.md) | |
+| [`Ternary`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Ternary.md) | |
+| [`UnaryMinus`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/UnaryMinus.md) | |
+| [`UnaryPlus`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/UnaryPlus.md) | |
+| [`Variable`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Variable.md) | |
+| [`YieldFrom`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/YieldFrom.md) | |
+| [`Yield_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Yield_.md) | |
+
+### \PhpParser\Node\Expr\AssignOp
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`BitwiseAnd`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/BitwiseAnd.md) | |
+| [`BitwiseOr`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/BitwiseOr.md) | |
+| [`BitwiseXor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/BitwiseXor.md) | |
+| [`Concat`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/Concat.md) | |
+| [`Div`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/Div.md) | |
+| [`Minus`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/Minus.md) | |
+| [`Mod`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/Mod.md) | |
+| [`Mul`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/Mul.md) | |
+| [`Plus`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/Plus.md) | |
+| [`Pow`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/Pow.md) | |
+| [`ShiftLeft`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/ShiftLeft.md) | |
+| [`ShiftRight`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/AssignOp/ShiftRight.md) | |
+
+### \PhpParser\Node\Expr\BinaryOp
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`BitwiseAnd`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/BitwiseAnd.md) | |
+| [`BitwiseOr`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/BitwiseOr.md) | |
+| [`BitwiseXor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/BitwiseXor.md) | |
+| [`BooleanAnd`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/BooleanAnd.md) | |
+| [`BooleanOr`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/BooleanOr.md) | |
+| [`Coalesce`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Coalesce.md) | |
+| [`Concat`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Concat.md) | |
+| [`Div`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Div.md) | |
+| [`Equal`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Equal.md) | |
+| [`Greater`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Greater.md) | |
+| [`GreaterOrEqual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/GreaterOrEqual.md) | |
+| [`Identical`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Identical.md) | |
+| [`LogicalAnd`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/LogicalAnd.md) | |
+| [`LogicalOr`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/LogicalOr.md) | |
+| [`LogicalXor`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/LogicalXor.md) | |
+| [`Minus`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Minus.md) | |
+| [`Mod`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Mod.md) | |
+| [`Mul`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Mul.md) | |
+| [`NotEqual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/NotEqual.md) | |
+| [`NotIdentical`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/NotIdentical.md) | |
+| [`Plus`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Plus.md) | |
+| [`Pow`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Pow.md) | |
+| [`ShiftLeft`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/ShiftLeft.md) | |
+| [`ShiftRight`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/ShiftRight.md) | |
+| [`Smaller`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Smaller.md) | |
+| [`SmallerOrEqual`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/SmallerOrEqual.md) | |
+| [`Spaceship`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/BinaryOp/Spaceship.md) | |
+
+### \PhpParser\Node\Expr\Cast
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`Array_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Cast/Array_.md) | |
+| [`Bool_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Cast/Bool_.md) | |
+| [`Double`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Cast/Double.md) | |
+| [`Int_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Cast/Int_.md) | |
+| [`Object_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Cast/Object_.md) | |
+| [`String_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Cast/String_.md) | |
+| [`Unset_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Expr/Cast/Unset_.md) | |
 
 ### \PhpParser\Node\Name
 
@@ -17,8 +2531,8 @@
 
 | Class | Description |
 |-------|-------------|
-| [`FullyQualified`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Name/FullyQualified.md) | |
-| [`Relative`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Name/Relative.md) | |
+| [`FullyQualified`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Name/FullyQualified.md) | |
+| [`Relative`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Name/Relative.md) | |
 
 ### \PhpParser\Node\Scalar
 
@@ -26,13 +2540,13 @@
 
 | Class | Description |
 |-------|-------------|
-| [`DNumber`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/DNumber.md) | |
-| [`Encapsed`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/Encapsed.md) | |
-| [`LNumber`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/LNumber.md) | |
-| [`MagicConst`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst.md) | |
-| [`MagicConstTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConstTest.md) | |
-| [`StringTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/StringTest.md) | |
-| [`String_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/String_.md) | |
+| [`DNumber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/DNumber.md) | |
+| [`Encapsed`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/Encapsed.md) | |
+| [`LNumber`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/LNumber.md) | |
+| [`MagicConst`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst.md) | |
+| [`MagicConstTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConstTest.md) | |
+| [`StringTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/StringTest.md) | |
+| [`String_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/String_.md) | |
 
 ### \PhpParser\Node\Scalar\MagicConst
 
@@ -40,14 +2554,14 @@
 
 | Class | Description |
 |-------|-------------|
-| [`Class_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Class_.md) | |
-| [`Dir`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Dir.md) | |
-| [`File`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst/File.md) | |
-| [`Function_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Function_.md) | |
-| [`Line`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Line.md) | |
-| [`Method`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Method.md) | |
-| [`Namespace_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Namespace_.md) | |
-| [`Trait_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Trait_.md) | |
+| [`Class_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Class_.md) | |
+| [`Dir`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Dir.md) | |
+| [`File`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst/File.md) | |
+| [`Function_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Function_.md) | |
+| [`Line`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Line.md) | |
+| [`Method`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Method.md) | |
+| [`Namespace_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Namespace_.md) | |
+| [`Trait_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Scalar/MagicConst/Trait_.md) | |
 
 ### \PhpParser\Node\Stmt
 
@@ -55,51 +2569,51 @@
 
 | Class | Description |
 |-------|-------------|
-| [`Break_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Break_.md) | |
-| [`Case_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Case_.md) | |
-| [`Catch_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Catch_.md) | |
-| [`ClassConst`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/ClassConst.md) | |
-| [`ClassLike`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/ClassLike.md) | |
-| [`ClassMethod`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/ClassMethod.md) | |
-| [`ClassMethodTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/ClassMethodTest.md) | |
-| [`ClassTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/ClassTest.md) | |
-| [`Class_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Class_.md) | |
-| [`Const_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Const_.md) | |
-| [`Continue_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Continue_.md) | |
-| [`DeclareDeclare`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/DeclareDeclare.md) | |
-| [`Declare_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Declare_.md) | |
-| [`Do_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Do_.md) | |
-| [`Echo_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Echo_.md) | |
-| [`ElseIf_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/ElseIf_.md) | |
-| [`Else_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Else_.md) | |
-| [`For_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/For_.md) | |
-| [`Foreach_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Foreach_.md) | |
-| [`Function_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Function_.md) | |
-| [`Global_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Global_.md) | |
-| [`Goto_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Goto_.md) | |
-| [`HaltCompiler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/HaltCompiler.md) | |
-| [`If_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/If_.md) | |
-| [`InlineHTML`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/InlineHTML.md) | |
-| [`InterfaceTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/InterfaceTest.md) | |
-| [`Interface_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Interface_.md) | |
-| [`Label`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Label.md) | |
-| [`Namespace_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Namespace_.md) | |
-| [`Property`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Property.md) | |
-| [`PropertyProperty`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/PropertyProperty.md) | |
-| [`PropertyTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/PropertyTest.md) | |
-| [`Return_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Return_.md) | |
-| [`StaticVar`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/StaticVar.md) | |
-| [`Static_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Static_.md) | |
-| [`Switch_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Switch_.md) | |
-| [`Throw_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Throw_.md) | |
-| [`TraitUse`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/TraitUse.md) | |
-| [`TraitUseAdaptation`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/TraitUseAdaptation.md) | |
-| [`Trait_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Trait_.md) | |
-| [`TryCatch`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/TryCatch.md) | |
-| [`Unset_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Unset_.md) | |
-| [`UseUse`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/UseUse.md) | |
-| [`Use_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/Use_.md) | |
-| [`While_`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/While_.md) | |
+| [`Break_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Break_.md) | |
+| [`Case_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Case_.md) | |
+| [`Catch_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Catch_.md) | |
+| [`ClassConst`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/ClassConst.md) | |
+| [`ClassLike`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/ClassLike.md) | |
+| [`ClassMethod`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/ClassMethod.md) | |
+| [`ClassMethodTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/ClassMethodTest.md) | |
+| [`ClassTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/ClassTest.md) | |
+| [`Class_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Class_.md) | |
+| [`Const_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Const_.md) | |
+| [`Continue_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Continue_.md) | |
+| [`DeclareDeclare`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/DeclareDeclare.md) | |
+| [`Declare_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Declare_.md) | |
+| [`Do_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Do_.md) | |
+| [`Echo_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Echo_.md) | |
+| [`ElseIf_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/ElseIf_.md) | |
+| [`Else_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Else_.md) | |
+| [`For_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/For_.md) | |
+| [`Foreach_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Foreach_.md) | |
+| [`Function_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Function_.md) | |
+| [`Global_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Global_.md) | |
+| [`Goto_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Goto_.md) | |
+| [`HaltCompiler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/HaltCompiler.md) | |
+| [`If_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/If_.md) | |
+| [`InlineHTML`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/InlineHTML.md) | |
+| [`InterfaceTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/InterfaceTest.md) | |
+| [`Interface_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Interface_.md) | |
+| [`Label`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Label.md) | |
+| [`Namespace_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Namespace_.md) | |
+| [`Property`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Property.md) | |
+| [`PropertyProperty`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/PropertyProperty.md) | |
+| [`PropertyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/PropertyTest.md) | |
+| [`Return_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Return_.md) | |
+| [`StaticVar`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/StaticVar.md) | |
+| [`Static_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Static_.md) | |
+| [`Switch_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Switch_.md) | |
+| [`Throw_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Throw_.md) | |
+| [`TraitUse`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/TraitUse.md) | |
+| [`TraitUseAdaptation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/TraitUseAdaptation.md) | |
+| [`Trait_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Trait_.md) | |
+| [`TryCatch`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/TryCatch.md) | |
+| [`Unset_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Unset_.md) | |
+| [`UseUse`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/UseUse.md) | |
+| [`Use_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/Use_.md) | |
+| [`While_`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/While_.md) | |
 
 ### \PhpParser\Node\Stmt\TraitUseAdaptation
 
@@ -107,8 +2621,8 @@
 
 | Class | Description |
 |-------|-------------|
-| [`Alias`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/TraitUseAdaptation/Alias.md) | |
-| [`Precedence`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Node/Stmt/TraitUseAdaptation/Precedence.md) | |
+| [`Alias`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/TraitUseAdaptation/Alias.md) | |
+| [`Precedence`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Node/Stmt/TraitUseAdaptation/Precedence.md) | |
 
 ### \PhpParser\PrettyPrinter
 
@@ -116,7 +2630,7 @@
 
 | Class | Description |
 |-------|-------------|
-| [`Standard`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/PrettyPrinter/Standard.md) | |
+| [`Standard`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/PrettyPrinter/Standard.md) | |
 
 ### \PhpParser\Serializer
 
@@ -124,8 +2638,8 @@
 
 | Class | Description |
 |-------|-------------|
-| [`XML`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Serializer/XML.md) | |
-| [`XMLTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Serializer/XMLTest.md) | |
+| [`XML`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Serializer/XML.md) | |
+| [`XMLTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Serializer/XMLTest.md) | |
 
 ### \PhpParser\Unserializer
 
@@ -133,8 +2647,8 @@
 
 | Class | Description |
 |-------|-------------|
-| [`XML`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Unserializer/XML.md) | |
-| [`XMLTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/PhpParser/Unserializer/XMLTest.md) | |
+| [`XML`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Unserializer/XML.md) | |
+| [`XMLTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpParser/Unserializer/XMLTest.md) | |
 
 ### \Pimple\Tests
 
@@ -142,10 +2656,10 @@
 
 | Class | Description |
 |-------|-------------|
-| [`Invokable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Pimple/Tests/Invokable.md) | |
-| [`NonInvokable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Pimple/Tests/NonInvokable.md) | |
-| [`PimpleTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Pimple/Tests/PimpleTest.md) | Pimple Test|
-| [`Service`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Pimple/Tests/Service.md) | Pimple Test Service|
+| [`Invokable`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Pimple/Tests/Invokable.md) | |
+| [`NonInvokable`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Pimple/Tests/NonInvokable.md) | |
+| [`PimpleTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Pimple/Tests/PimpleTest.md) | Pimple Test|
+| [`Service`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Pimple/Tests/Service.md) | Pimple Test Service|
 
 ### \Psr\Cache
 
@@ -153,10 +2667,10 @@
 
 | Interface | Description |
 |-----------|-------------|
-| [`CacheException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Cache/CacheException.md) | Exception interface for all exceptions thrown by an Implementing Library.|
-| [`CacheItemInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Cache/CacheItemInterface.md) | CacheItemInterface defines an interface for interacting with objects inside a cache.|
-| [`CacheItemPoolInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Cache/CacheItemPoolInterface.md) | CacheItemPoolInterface generates CacheItemInterface objects.|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Cache/InvalidArgumentException.md) | Exception interface for invalid cache arguments.|
+| [`CacheException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Cache/CacheException.md) | Exception interface for all exceptions thrown by an Implementing Library.|
+| [`CacheItemInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Cache/CacheItemInterface.md) | CacheItemInterface defines an interface for interacting with objects inside a cache.|
+| [`CacheItemPoolInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Cache/CacheItemPoolInterface.md) | CacheItemPoolInterface generates CacheItemInterface objects.|
+| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Cache/InvalidArgumentException.md) | Exception interface for invalid cache arguments.|
 
 ### \Psr\Container
 
@@ -164,9 +2678,9 @@
 
 | Interface | Description |
 |-----------|-------------|
-| [`ContainerExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Container/ContainerExceptionInterface.md) | Base interface representing a generic exception in a container.|
-| [`ContainerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Container/ContainerInterface.md) | Describes the interface of a container that exposes methods to read its entries.|
-| [`NotFoundExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Container/NotFoundExceptionInterface.md) | No entry was found in the container.|
+| [`ContainerExceptionInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Container/ContainerExceptionInterface.md) | Base interface representing a generic exception in a container.|
+| [`ContainerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Container/ContainerInterface.md) | Describes the interface of a container that exposes methods to read its entries.|
+| [`NotFoundExceptionInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Container/NotFoundExceptionInterface.md) | No entry was found in the container.|
 
 ### \Psr\Log
 
@@ -174,24 +2688,24 @@
 
 | Class | Description |
 |-------|-------------|
-| [`AbstractLogger`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/AbstractLogger.md) | This is a simple Logger implementation that other Loggers can inherit from.|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/InvalidArgumentException.md) | |
-| [`LogLevel`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/LogLevel.md) | Describes log levels.|
-| [`NullLogger`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/NullLogger.md) | This Logger can be used to avoid conditional log calls.|
+| [`AbstractLogger`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/AbstractLogger.md) | This is a simple Logger implementation that other Loggers can inherit from.|
+| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/InvalidArgumentException.md) | |
+| [`LogLevel`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/LogLevel.md) | Describes log levels.|
+| [`NullLogger`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/NullLogger.md) | This Logger can be used to avoid conditional log calls.|
 
 #### Traits
 
 | Trait | Description |
 |-------|-------------|
-| [`LoggerAwareTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/LoggerAwareTrait.md) | Basic Implementation of LoggerAwareInterface.|
-| [`LoggerTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/LoggerTrait.md) | This is a simple Logger trait that classes unable to extend AbstractLogger<br />(because they extend another class, etc) can include.|
+| [`LoggerAwareTrait`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/LoggerAwareTrait.md) | Basic Implementation of LoggerAwareInterface.|
+| [`LoggerTrait`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/LoggerTrait.md) | This is a simple Logger trait that classes unable to extend AbstractLogger<br />(because they extend another class, etc) can include.|
 
 #### Interfaces
 
 | Interface | Description |
 |-----------|-------------|
-| [`LoggerAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/LoggerAwareInterface.md) | Describes a logger-aware instance.|
-| [`LoggerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/LoggerInterface.md) | Describes a logger instance.|
+| [`LoggerAwareInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/LoggerAwareInterface.md) | Describes a logger-aware instance.|
+| [`LoggerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/LoggerInterface.md) | Describes a logger instance.|
 
 ### \Psr\Log\Test
 
@@ -199,8 +2713,8 @@
 
 | Class | Description |
 |-------|-------------|
-| [`LoggerInterfaceTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/Test/LoggerInterfaceTest.md) | Provides a base test class for ensuring compliance with the LoggerInterface.|
-| [`TestLogger`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Psr/Log/Test/TestLogger.md) | Used for testing purposes.|
+| [`LoggerInterfaceTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/Test/LoggerInterfaceTest.md) | Provides a base test class for ensuring compliance with the LoggerInterface.|
+| [`TestLogger`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Psr/Log/Test/TestLogger.md) | Used for testing purposes.|
 
 ### \Symfony\Component\Config
 
@@ -208,4386 +2722,17 @@
 
 | Class | Description |
 |-------|-------------|
-| [`ConfigCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/ConfigCache.md) | ConfigCache caches arbitrary content in files on disk.|
-| [`ConfigCacheFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/ConfigCacheFactory.md) | Basic implementation of ConfigCacheFactoryInterface that<br />creates an instance of the default ConfigCache.|
-| [`FileLocator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/FileLocator.md) | FileLocator uses an array of pre-defined paths to find files.|
-| [`ResourceCheckerConfigCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/ResourceCheckerConfigCache.md) | ResourceCheckerConfigCache uses instances of ResourceCheckerInterface<br />to check whether cached data is still fresh.|
-| [`ResourceCheckerConfigCacheFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/ResourceCheckerConfigCacheFactory.md) | A ConfigCacheFactory implementation that validates the<br />cache with an arbitrary set of ResourceCheckers.|
+| [`ConfigCache`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/ConfigCache.md) | ConfigCache caches arbitrary content in files on disk.|
+| [`ConfigCacheFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/ConfigCacheFactory.md) | Basic implementation of ConfigCacheFactoryInterface that<br />creates an instance of the default ConfigCache.|
+| [`FileLocator`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/FileLocator.md) | FileLocator uses an array of pre-defined paths to find files.|
+| [`ResourceCheckerConfigCache`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/ResourceCheckerConfigCache.md) | ResourceCheckerConfigCache uses instances of ResourceCheckerInterface<br />to check whether cached data is still fresh.|
+| [`ResourceCheckerConfigCacheFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/ResourceCheckerConfigCacheFactory.md) | A ConfigCacheFactory implementation that validates the<br />cache with an arbitrary set of ResourceCheckers.|
 
 #### Interfaces
 
 | Interface | Description |
 |-----------|-------------|
-| [`ConfigCacheFactoryInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/ConfigCacheFactoryInterface.md) | Interface for a ConfigCache factory. This factory creates<br />an instance of ConfigCacheInterface and initializes the<br />cache if necessary.|
-| [`ConfigCacheInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/ConfigCacheInterface.md) | Interface for ConfigCache.|
-| [`FileLocatorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/FileLocatorInterface.md) | |
-| [`ResourceCheckerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/ResourceCheckerInterface.md) | Interface for ResourceCheckers.|
-
-### \Symfony\Component\Config\Definition
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/ArrayNode.md) | Represents an Array node in the config tree.|
-| [`BaseNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/BaseNode.md) | The base node class.|
-| [`BooleanNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/BooleanNode.md) | This node represents a Boolean value in the config tree.|
-| [`EnumNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/EnumNode.md) | Node which only allows a finite set of values.|
-| [`FloatNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/FloatNode.md) | This node represents a float value in the config tree.|
-| [`IntegerNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/IntegerNode.md) | This node represents an integer value in the config tree.|
-| [`NumericNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/NumericNode.md) | This node represents a numeric value in the config tree.|
-| [`Processor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Processor.md) | This class is the entry point for config normalization/merging/finalization.|
-| [`PrototypedArrayNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/PrototypedArrayNode.md) | Represents a prototyped Array node in the config tree.|
-| [`ReferenceDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/ReferenceDumper.md) | Dumps a Yaml reference configuration for the given configuration/node instance.|
-| [`ScalarNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/ScalarNode.md) | This node represents a scalar value in the config tree.|
-| [`VariableNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/VariableNode.md) | This node represents a value of variable type in the config tree.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ConfigurationInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/ConfigurationInterface.md) | Configuration interface.|
-| [`NodeInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/NodeInterface.md) | Common Interface among all nodes.|
-| [`PrototypeNodeInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/PrototypeNodeInterface.md) | This interface must be implemented by nodes which can be used as prototypes.|
-
-### \Symfony\Component\Config\Definition\Builder
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/ArrayNodeDefinition.md) | This class provides a fluent interface for defining an array node.|
-| [`BooleanNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/BooleanNodeDefinition.md) | This class provides a fluent interface for defining a node.|
-| [`EnumNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/EnumNodeDefinition.md) | Enum Node Definition.|
-| [`ExprBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/ExprBuilder.md) | This class builds an if expression.|
-| [`FloatNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/FloatNodeDefinition.md) | This class provides a fluent interface for defining a float node.|
-| [`IntegerNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/IntegerNodeDefinition.md) | This class provides a fluent interface for defining an integer node.|
-| [`MergeBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/MergeBuilder.md) | This class builds merge conditions.|
-| [`NodeBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/NodeBuilder.md) | This class provides a fluent interface for building a node.|
-| [`NodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/NodeDefinition.md) | This class provides a fluent interface for defining a node.|
-| [`NormalizationBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/NormalizationBuilder.md) | This class builds normalization conditions.|
-| [`NumericNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/NumericNodeDefinition.md) | Abstract class that contains common code of integer and float node definitions.|
-| [`ScalarNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/ScalarNodeDefinition.md) | This class provides a fluent interface for defining a node.|
-| [`TreeBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/TreeBuilder.md) | This is the entry class for building a config tree.|
-| [`ValidationBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/ValidationBuilder.md) | This class builds validation conditions.|
-| [`VariableNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/VariableNodeDefinition.md) | This class provides a fluent interface for defining a node.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`NodeParentInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/NodeParentInterface.md) | An interface that must be implemented by all node parents.|
-| [`ParentNodeDefinitionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Builder/ParentNodeDefinitionInterface.md) | An interface that must be implemented by nodes which can have children.|
-
-### \Symfony\Component\Config\Definition\Dumper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`XmlReferenceDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Dumper/XmlReferenceDumper.md) | Dumps a XML reference configuration for the given configuration/node instance.|
-| [`YamlReferenceDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Dumper/YamlReferenceDumper.md) | Dumps a Yaml reference configuration for the given configuration/node instance.|
-
-### \Symfony\Component\Config\Definition\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DuplicateKeyException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Exception/DuplicateKeyException.md) | This exception is thrown whenever the key of an array is not unique. This can<br />only be the case if the configuration is coming from an XML file.|
-| [`Exception`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Exception/Exception.md) | Base exception for all configuration exceptions.|
-| [`ForbiddenOverwriteException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Exception/ForbiddenOverwriteException.md) | This exception is thrown when a configuration path is overwritten from a<br />subsequent configuration file, but the entry node specifically forbids this.|
-| [`InvalidConfigurationException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Exception/InvalidConfigurationException.md) | A very general exception which can be thrown whenever non of the more specific<br />exceptions is suitable.|
-| [`InvalidDefinitionException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Exception/InvalidDefinitionException.md) | Thrown when an error is detected in a node Definition.|
-| [`InvalidTypeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Exception/InvalidTypeException.md) | This exception is thrown if an invalid type is encountered.|
-| [`UnsetKeyException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Definition/Exception/UnsetKeyException.md) | This exception is usually not encountered by the end-user, but only used<br />internally to signal the parent scope to unset a key.|
-
-### \Symfony\Component\Config\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FileLoaderImportCircularReferenceException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Exception/FileLoaderImportCircularReferenceException.md) | Exception class for when a circular reference is detected when importing resources.|
-| [`FileLoaderLoadException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Exception/FileLoaderLoadException.md) | Exception class for when a resource cannot be loaded or imported.|
-
-### \Symfony\Component\Config\Loader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DelegatingLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Loader/DelegatingLoader.md) | DelegatingLoader delegates loading to other loaders using a loader resolver.|
-| [`FileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Loader/FileLoader.md) | FileLoader is the abstract class used by all built-in loaders that are file based.|
-| [`Loader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Loader/Loader.md) | Loader is the abstract class used by all built-in loaders.|
-| [`LoaderResolver`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Loader/LoaderResolver.md) | LoaderResolver selects a loader for a given resource.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`LoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Loader/LoaderInterface.md) | LoaderInterface is the interface implemented by all loader classes.|
-| [`LoaderResolverInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Loader/LoaderResolverInterface.md) | LoaderResolverInterface selects a loader for a given resource.|
-
-### \Symfony\Component\Config\Resource
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BCResourceInterfaceChecker`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Resource/BCResourceInterfaceChecker.md) | Resource checker for the ResourceInterface. Exists for BC.|
-| [`DirectoryResource`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Resource/DirectoryResource.md) | DirectoryResource represents a resources stored in a subdirectory tree.|
-| [`FileExistenceResource`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Resource/FileExistenceResource.md) | FileExistenceResource represents a resource stored on the filesystem.|
-| [`FileResource`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Resource/FileResource.md) | FileResource represents a resource stored on the filesystem.|
-| [`SelfCheckingResourceChecker`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Resource/SelfCheckingResourceChecker.md) | Resource checker for instances of SelfCheckingResourceInterface.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ResourceInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Resource/ResourceInterface.md) | ResourceInterface is the interface that must be implemented by all Resource classes.|
-| [`SelfCheckingResourceInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Resource/SelfCheckingResourceInterface.md) | Interface for Resources that can check for freshness autonomously,<br />without special support from external services.|
-
-### \Symfony\Component\Config\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConfigCacheFactoryTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/ConfigCacheFactoryTest.md) | |
-| [`ConfigCacheTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/ConfigCacheTest.md) | |
-| [`FileLocatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/FileLocatorTest.md) | |
-| [`ResourceCheckerConfigCacheTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/ResourceCheckerConfigCacheTest.md) | |
-
-### \Symfony\Component\Config\Tests\Definition
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayNodeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/ArrayNodeTest.md) | |
-| [`BooleanNodeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/BooleanNodeTest.md) | |
-| [`EnumNodeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/EnumNodeTest.md) | |
-| [`FinalizationTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/FinalizationTest.md) | |
-| [`FloatNodeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/FloatNodeTest.md) | |
-| [`IntegerNodeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/IntegerNodeTest.md) | |
-| [`MergeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/MergeTest.md) | |
-| [`NormalizationTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/NormalizationTest.md) | |
-| [`PrototypedArrayNodeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/PrototypedArrayNodeTest.md) | |
-| [`ScalarNodeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/ScalarNodeTest.md) | |
-
-### \Symfony\Component\Config\Tests\Definition\Builder
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayNodeDefinitionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Builder/ArrayNodeDefinitionTest.md) | |
-| [`EnumNodeDefinitionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Builder/EnumNodeDefinitionTest.md) | |
-| [`ExprBuilderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Builder/ExprBuilderTest.md) | |
-| [`NodeBuilderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Builder/NodeBuilderTest.md) | |
-| [`NumericNodeDefinitionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Builder/NumericNodeDefinitionTest.md) | |
-| [`SomeNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Builder/SomeNodeDefinition.md) | This class provides a fluent interface for defining a node.|
-| [`TreeBuilderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Builder/TreeBuilderTest.md) | |
-
-### \Symfony\Component\Config\Tests\Definition\Dumper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`XmlReferenceDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Dumper/XmlReferenceDumperTest.md) | |
-| [`YamlReferenceDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Definition/Dumper/YamlReferenceDumperTest.md) | |
-
-### \Symfony\Component\Config\Tests\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FileLoaderLoadExceptionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Exception/FileLoaderLoadExceptionTest.md) | |
-
-### \Symfony\Component\Config\Tests\Fixtures
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BarNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Fixtures/BarNode.md) | Represents an Array node in the config tree.|
-
-### \Symfony\Component\Config\Tests\Fixtures\Builder
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BarNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Fixtures/Builder/BarNodeDefinition.md) | This class provides a fluent interface for defining a node.|
-| [`NodeBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Fixtures/Builder/NodeBuilder.md) | This class provides a fluent interface for building a node.|
-| [`VariableNodeDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Fixtures/Builder/VariableNodeDefinition.md) | This class provides a fluent interface for defining a node.|
-
-### \Symfony\Component\Config\Tests\Fixtures\Configuration
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExampleConfiguration`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Fixtures/Configuration/ExampleConfiguration.md) | |
-
-### \Symfony\Component\Config\Tests\Loader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DelegatingLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Loader/DelegatingLoaderTest.md) | |
-| [`FileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Loader/FileLoaderTest.md) | |
-| [`LoaderResolverTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Loader/LoaderResolverTest.md) | |
-| [`LoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Loader/LoaderTest.md) | |
-| [`ProjectLoader1`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Loader/ProjectLoader1.md) | Loader is the abstract class used by all built-in loaders.|
-| [`TestFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Loader/TestFileLoader.md) | FileLoader is the abstract class used by all built-in loaders that are file based.|
-
-### \Symfony\Component\Config\Tests\Resource
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DirectoryResourceTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Resource/DirectoryResourceTest.md) | |
-| [`FileExistenceResourceTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Resource/FileExistenceResourceTest.md) | |
-| [`FileResourceTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Resource/FileResourceTest.md) | |
-| [`ResourceStub`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Resource/ResourceStub.md) | |
-
-### \Symfony\Component\Config\Tests\Util
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`XmlUtilsTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Util/XmlUtilsTest.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`Validator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Tests/Util/Validator.md) | |
-
-### \Symfony\Component\Config\Util
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`XmlUtils`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Config/Util/XmlUtils.md) | XMLUtils is a bunch of utility methods to XML operations.|
-
-### \Symfony\Component\Console
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Application`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Application.md) | An Application is the container for a collection of commands.|
-| [`ConsoleEvents`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/ConsoleEvents.md) | Contains all events dispatched by an Application.|
-| [`Shell`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Shell.md) | A Shell wraps an Application to add shell capabilities to it.|
-
-### \Symfony\Component\Console\Command
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Command`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Command/Command.md) | Base class for all commands.|
-| [`HelpCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Command/HelpCommand.md) | HelpCommand displays the help for a given command.|
-| [`ListCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Command/ListCommand.md) | ListCommand displays the list of all available commands for the application.|
-
-### \Symfony\Component\Console\Descriptor
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`DescriptorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Descriptor/DescriptorInterface.md) | Descriptor interface.|
-
-### \Symfony\Component\Console\Event
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConsoleCommandEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Event/ConsoleCommandEvent.md) | Allows to do things before the command is executed, like skipping the command or changing the input.|
-| [`ConsoleEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Event/ConsoleEvent.md) | Allows to inspect input and output of a command.|
-| [`ConsoleExceptionEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Event/ConsoleExceptionEvent.md) | Allows to handle exception thrown in a command.|
-| [`ConsoleTerminateEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Event/ConsoleTerminateEvent.md) | Allows to manipulate the exit code of a command after its execution.|
-
-### \Symfony\Component\Console\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CommandNotFoundException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Exception/CommandNotFoundException.md) | Represents an incorrect command name typed in the console.|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Exception/InvalidArgumentException.md) | |
-| [`InvalidOptionException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Exception/InvalidOptionException.md) | Represents an incorrect option name typed in the console.|
-| [`LogicException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Exception/LogicException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Exception/RuntimeException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Exception/ExceptionInterface.md) | ExceptionInterface.|
-
-### \Symfony\Component\Console\Formatter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`OutputFormatter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Formatter/OutputFormatter.md) | Formatter class for console output.|
-| [`OutputFormatterStyle`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Formatter/OutputFormatterStyle.md) | Formatter style class for defining styles.|
-| [`OutputFormatterStyleStack`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Formatter/OutputFormatterStyleStack.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`OutputFormatterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Formatter/OutputFormatterInterface.md) | Formatter interface for console output.|
-| [`OutputFormatterStyleInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Formatter/OutputFormatterStyleInterface.md) | Formatter style interface for defining styles.|
-
-### \Symfony\Component\Console\Helper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DebugFormatterHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/DebugFormatterHelper.md) | Helps outputting debug information when running an external program from a command.|
-| [`DescriptorHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/DescriptorHelper.md) | This class adds helper method to describe objects in various formats.|
-| [`DialogHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/DialogHelper.md) | The Dialog class provides helpers to interact with the user.|
-| [`FormatterHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/FormatterHelper.md) | The Formatter class provides helpers to format messages.|
-| [`Helper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/Helper.md) | Helper is the base class for all helper classes.|
-| [`HelperSet`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/HelperSet.md) | HelperSet represents a set of helpers to be used with a command.|
-| [`InputAwareHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/InputAwareHelper.md) | An implementation of InputAwareInterface for Helpers.|
-| [`ProcessHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/ProcessHelper.md) | The ProcessHelper class provides helpers to run external processes.|
-| [`ProgressBar`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/ProgressBar.md) | The ProgressBar provides helpers to display progress output.|
-| [`ProgressHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/ProgressHelper.md) | The Progress class provides helpers to display progress output.|
-| [`ProgressIndicator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/ProgressIndicator.md) | |
-| [`QuestionHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/QuestionHelper.md) | The QuestionHelper class provides helpers to interact with the user.|
-| [`SymfonyQuestionHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/SymfonyQuestionHelper.md) | Symfony Style Guide compliant question helper.|
-| [`Table`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/Table.md) | Provides helpers to display a table.|
-| [`TableCell`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/TableCell.md) | |
-| [`TableHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/TableHelper.md) | Provides helpers to display table output.|
-| [`TableSeparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/TableSeparator.md) | Marks a row as being a separator.|
-| [`TableStyle`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/TableStyle.md) | Defines the styles for a Table.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`HelperInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Helper/HelperInterface.md) | HelperInterface is the interface all helpers must implement.|
-
-### \Symfony\Component\Console\Input
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArgvInput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/ArgvInput.md) | ArgvInput represents an input coming from the CLI arguments.|
-| [`ArrayInput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/ArrayInput.md) | ArrayInput represents an input provided as an array.|
-| [`Input`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/Input.md) | Input is the base class for all concrete Input classes.|
-| [`InputArgument`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/InputArgument.md) | Represents a command line argument.|
-| [`InputDefinition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/InputDefinition.md) | A InputDefinition represents a set of valid command line arguments and options.|
-| [`InputOption`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/InputOption.md) | Represents a command line option.|
-| [`StringInput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/StringInput.md) | StringInput represents an input provided as a string.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`InputAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/InputAwareInterface.md) | InputAwareInterface should be implemented by classes that depends on the<br />Console Input.|
-| [`InputInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Input/InputInterface.md) | InputInterface is the interface implemented by all input classes.|
-
-### \Symfony\Component\Console\Logger
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConsoleLogger`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Logger/ConsoleLogger.md) | PSR-3 compliant console logger.|
-
-### \Symfony\Component\Console\Output
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BufferedOutput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Output/BufferedOutput.md) | Base class for output classes.|
-| [`ConsoleOutput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Output/ConsoleOutput.md) | ConsoleOutput is the default class for all CLI output. It uses STDOUT.|
-| [`NullOutput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Output/NullOutput.md) | NullOutput suppresses all output.|
-| [`Output`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Output/Output.md) | Base class for output classes.|
-| [`StreamOutput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Output/StreamOutput.md) | StreamOutput writes the output to a given stream.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ConsoleOutputInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Output/ConsoleOutputInterface.md) | ConsoleOutputInterface is the interface implemented by ConsoleOutput class.|
-| [`OutputInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Output/OutputInterface.md) | OutputInterface is the interface implemented by all Output classes.|
-
-### \Symfony\Component\Console\Question
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ChoiceQuestion`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Question/ChoiceQuestion.md) | Represents a choice question.|
-| [`ConfirmationQuestion`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Question/ConfirmationQuestion.md) | Represents a yes/no question.|
-| [`Question`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Question/Question.md) | Represents a Question.|
-
-### \Symfony\Component\Console\Style
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`OutputStyle`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Style/OutputStyle.md) | Decorates output to add console style guide helpers.|
-| [`SymfonyStyle`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Style/SymfonyStyle.md) | Output decorator helpers for the Symfony Style Guide.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`StyleInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Style/StyleInterface.md) | Output style helpers.|
-
-### \Symfony\Component\Console\Tester
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ApplicationTester`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tester/ApplicationTester.md) | Eases the testing of console applications.|
-| [`CommandTester`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tester/CommandTester.md) | Eases the testing of console commands.|
-
-### \Symfony\Component\Console\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ApplicationTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/ApplicationTest.md) | |
-| [`CustomApplication`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/CustomApplication.md) | An Application is the container for a collection of commands.|
-| [`CustomDefaultCommandApplication`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/CustomDefaultCommandApplication.md) | An Application is the container for a collection of commands.|
-
-### \Symfony\Component\Console\Tests\Command
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CommandTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Command/CommandTest.md) | |
-| [`HelpCommandTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Command/HelpCommandTest.md) | |
-| [`ListCommandTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Command/ListCommandTest.md) | |
-
-### \Symfony\Component\Console\Tests\Descriptor
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractDescriptorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Descriptor/AbstractDescriptorTest.md) | |
-| [`JsonDescriptorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Descriptor/JsonDescriptorTest.md) | |
-| [`MarkdownDescriptorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Descriptor/MarkdownDescriptorTest.md) | |
-| [`ObjectsProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Descriptor/ObjectsProvider.md) | |
-| [`TextDescriptorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Descriptor/TextDescriptorTest.md) | |
-| [`XmlDescriptorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Descriptor/XmlDescriptorTest.md) | |
-
-### \Symfony\Component\Console\Tests\Fixtures
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DescriptorApplication1`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Fixtures/DescriptorApplication1.md) | An Application is the container for a collection of commands.|
-| [`DescriptorApplication2`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Fixtures/DescriptorApplication2.md) | An Application is the container for a collection of commands.|
-| [`DescriptorApplicationMbString`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Fixtures/DescriptorApplicationMbString.md) | An Application is the container for a collection of commands.|
-| [`DescriptorCommand1`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Fixtures/DescriptorCommand1.md) | Base class for all commands.|
-| [`DescriptorCommand2`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Fixtures/DescriptorCommand2.md) | Base class for all commands.|
-| [`DescriptorCommandMbString`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Fixtures/DescriptorCommandMbString.md) | Base class for all commands.|
-| [`DummyOutput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Fixtures/DummyOutput.md) | Dummy output.|
-
-### \Symfony\Component\Console\Tests\Formatter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`OutputFormatterStyleStackTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Formatter/OutputFormatterStyleStackTest.md) | |
-| [`OutputFormatterStyleTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Formatter/OutputFormatterStyleTest.md) | |
-| [`OutputFormatterTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Formatter/OutputFormatterTest.md) | |
-| [`TableCell`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Formatter/TableCell.md) | |
-
-### \Symfony\Component\Console\Tests\Helper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AutocompleteValues`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/AutocompleteValues.md) | |
-| [`FormatterHelperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/FormatterHelperTest.md) | |
-| [`HelperSetTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/HelperSetTest.md) | |
-| [`HelperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/HelperTest.md) | |
-| [`LegacyDialogHelperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/LegacyDialogHelperTest.md) | |
-| [`LegacyProgressHelperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/LegacyProgressHelperTest.md) | |
-| [`LegacyTableHelperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/LegacyTableHelperTest.md) | |
-| [`ProcessHelperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/ProcessHelperTest.md) | |
-| [`ProgressBarTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/ProgressBarTest.md) | |
-| [`ProgressIndicatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/ProgressIndicatorTest.md) | |
-| [`QuestionHelperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/QuestionHelperTest.md) | |
-| [`SymfonyQuestionHelperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/SymfonyQuestionHelperTest.md) | |
-| [`TableStyleTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/TableStyleTest.md) | |
-| [`TableTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Helper/TableTest.md) | |
-
-### \Symfony\Component\Console\Tests\Input
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArgvInputTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Input/ArgvInputTest.md) | |
-| [`ArrayInputTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Input/ArrayInputTest.md) | |
-| [`InputArgumentTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Input/InputArgumentTest.md) | |
-| [`InputDefinitionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Input/InputDefinitionTest.md) | |
-| [`InputOptionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Input/InputOptionTest.md) | |
-| [`InputTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Input/InputTest.md) | |
-| [`StringInputTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Input/StringInputTest.md) | |
-
-### \Symfony\Component\Console\Tests\Logger
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConsoleLoggerTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Logger/ConsoleLoggerTest.md) | Console logger test.|
-| [`DummyTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Logger/DummyTest.md) | |
-
-### \Symfony\Component\Console\Tests\Output
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConsoleOutputTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Output/ConsoleOutputTest.md) | |
-| [`NullOutputTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Output/NullOutputTest.md) | |
-| [`OutputTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Output/OutputTest.md) | |
-| [`StreamOutputTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Output/StreamOutputTest.md) | |
-| [`TestOutput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Output/TestOutput.md) | Base class for output classes.|
-
-### \Symfony\Component\Console\Tests\Style
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`SymfonyStyleTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Style/SymfonyStyleTest.md) | |
-| [`SymfonyStyleWithForcedLineLength`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Style/SymfonyStyleWithForcedLineLength.md) | Use this class in tests to force the line length<br />and ensure a consistent output for expectations.|
-
-### \Symfony\Component\Console\Tests\Tester
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ApplicationTesterTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Tester/ApplicationTesterTest.md) | |
-| [`CommandTesterTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Console/Tests/Tester/CommandTesterTest.md) | |
-
-### \Symfony\Component\Debug
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BufferingLogger`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/BufferingLogger.md) | A buffering logger that stacks logs for later.|
-| [`Debug`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Debug.md) | Registers all the debug tools.|
-| [`DebugClassLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/DebugClassLoader.md) | Autoloader checking if the class is really defined in the file found.|
-| [`ErrorHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/ErrorHandler.md) | A generic ErrorHandler for the PHP engine.|
-| [`ExceptionHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/ExceptionHandler.md) | ExceptionHandler converts an exception to a Response object.|
-
-### \Symfony\Component\Debug\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ClassNotFoundException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Exception/ClassNotFoundException.md) | Class (or Trait or Interface) Not Found Exception.|
-| [`ContextErrorException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Exception/ContextErrorException.md) | Error Exception with Variable Context.|
-| [`FatalErrorException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Exception/FatalErrorException.md) | Fatal Error Exception.|
-| [`FatalThrowableError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Exception/FatalThrowableError.md) | Fatal Throwable Error.|
-| [`FlattenException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Exception/FlattenException.md) | FlattenException wraps a PHP Exception to be able to serialize it.|
-| [`OutOfMemoryException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Exception/OutOfMemoryException.md) | Out of memory exception.|
-| [`UndefinedFunctionException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Exception/UndefinedFunctionException.md) | Undefined Function Exception.|
-| [`UndefinedMethodException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Exception/UndefinedMethodException.md) | Undefined Method Exception.|
-
-### \Symfony\Component\Debug\FatalErrorHandler
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ClassNotFoundFatalErrorHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/FatalErrorHandler/ClassNotFoundFatalErrorHandler.md) | ErrorHandler for classes that do not exist.|
-| [`UndefinedFunctionFatalErrorHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/FatalErrorHandler/UndefinedFunctionFatalErrorHandler.md) | ErrorHandler for undefined functions.|
-| [`UndefinedMethodFatalErrorHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/FatalErrorHandler/UndefinedMethodFatalErrorHandler.md) | ErrorHandler for undefined methods.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`FatalErrorHandlerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/FatalErrorHandler/FatalErrorHandlerInterface.md) | Attempts to convert fatal errors to exceptions.|
-
-### \Symfony\Component\Debug\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ClassLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/ClassLoader.md) | |
-| [`DebugClassLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/DebugClassLoaderTest.md) | |
-| [`ErrorHandlerTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/ErrorHandlerTest.md) | ErrorHandlerTest.|
-| [`ExceptionHandlerTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/ExceptionHandlerTest.md) | |
-| [`MockExceptionHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/MockExceptionHandler.md) | ExceptionHandler converts an exception to a Response object.|
-
-### \Symfony\Component\Debug\Tests\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FlattenExceptionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Exception/FlattenExceptionTest.md) | |
-
-### \Symfony\Component\Debug\Tests\FatalErrorHandler
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ClassNotFoundFatalErrorHandlerTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/FatalErrorHandler/ClassNotFoundFatalErrorHandlerTest.md) | |
-| [`UndefinedFunctionFatalErrorHandlerTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/FatalErrorHandler/UndefinedFunctionFatalErrorHandlerTest.md) | |
-| [`UndefinedMethodFatalErrorHandlerTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/FatalErrorHandler/UndefinedMethodFatalErrorHandlerTest.md) | |
-
-### \Symfony\Component\Debug\Tests\Fixtures
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CaseMismatch`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures/CaseMismatch.md) | |
-| [`DeprecatedClass`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures/DeprecatedClass.md) | |
-| [`NotPSR0`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures/NotPSR0.md) | |
-| [`NotPSR0bis`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures/NotPSR0bis.md) | |
-| [`PSR4CaseMismatch`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures/PSR4CaseMismatch.md) | |
-| [`ToStringThrower`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures/ToStringThrower.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`DeprecatedInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures/DeprecatedInterface.md) | |
-| [`NonDeprecatedInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures/NonDeprecatedInterface.md) | |
-
-### \Symfony\Component\Debug\Tests\Fixtures2
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`RequiredTwice`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Debug/Tests/Fixtures2/RequiredTwice.md) | |
-
-### \Symfony\Component\EventDispatcher
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ContainerAwareEventDispatcher`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/ContainerAwareEventDispatcher.md) | Lazily loads listeners and subscribers from the dependency injection<br />container.|
-| [`Event`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Event.md) | Event is the base class for classes containing event data.|
-| [`EventDispatcher`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/EventDispatcher.md) | The EventDispatcherInterface is the central point of Symfony&#039;s event listener system.|
-| [`GenericEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/GenericEvent.md) | Event encapsulation class.|
-| [`ImmutableEventDispatcher`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/ImmutableEventDispatcher.md) | A read-only proxy for an event dispatcher.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`EventDispatcherInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/EventDispatcherInterface.md) | The EventDispatcherInterface is the central point of Symfony&#039;s event listener system.|
-| [`EventSubscriberInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/EventSubscriberInterface.md) | An EventSubscriber knows himself what events he is interested in.|
-
-### \Symfony\Component\EventDispatcher\Debug
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`TraceableEventDispatcher`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Debug/TraceableEventDispatcher.md) | Collects some data about event listeners.|
-| [`WrappedListener`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Debug/WrappedListener.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`TraceableEventDispatcherInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Debug/TraceableEventDispatcherInterface.md) | The EventDispatcherInterface is the central point of Symfony&#039;s event listener system.|
-
-### \Symfony\Component\EventDispatcher\DependencyInjection
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`RegisterListenersPass`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/DependencyInjection/RegisterListenersPass.md) | Compiler pass to register tagged services for an event dispatcher.|
-
-### \Symfony\Component\EventDispatcher\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractEventDispatcherTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/AbstractEventDispatcherTest.md) | |
-| [`CallableClass`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/CallableClass.md) | |
-| [`ContainerAwareEventDispatcherTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/ContainerAwareEventDispatcherTest.md) | |
-| [`EventDispatcherTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/EventDispatcherTest.md) | |
-| [`EventTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/EventTest.md) | Test class for Event.|
-| [`GenericEventTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/GenericEventTest.md) | Test class for Event.|
-| [`ImmutableEventDispatcherTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/ImmutableEventDispatcherTest.md) | |
-| [`Service`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/Service.md) | |
-| [`SubscriberService`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/SubscriberService.md) | |
-| [`TestEventListener`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/TestEventListener.md) | |
-| [`TestEventSubscriber`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/TestEventSubscriber.md) | |
-| [`TestEventSubscriberWithMultipleListeners`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/TestEventSubscriberWithMultipleListeners.md) | |
-| [`TestEventSubscriberWithPriorities`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/TestEventSubscriberWithPriorities.md) | |
-| [`TestWithDispatcher`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/TestWithDispatcher.md) | |
-
-### \Symfony\Component\EventDispatcher\Tests\Debug
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`EventSubscriber`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/Debug/EventSubscriber.md) | |
-| [`TraceableEventDispatcherTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/Debug/TraceableEventDispatcherTest.md) | |
-
-### \Symfony\Component\EventDispatcher\Tests\DependencyInjection
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`RegisterListenersPassTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/DependencyInjection/RegisterListenersPassTest.md) | |
-| [`SubscriberService`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/EventDispatcher/Tests/DependencyInjection/SubscriberService.md) | |
-
-### \Symfony\Component\Filesystem
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Filesystem`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Filesystem.md) | Provides basic utility to manipulate the file system.|
-| [`LockHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/LockHandler.md) | LockHandler class provides a simple abstraction to lock anything by means of<br />a file lock.|
-
-### \Symfony\Component\Filesystem\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FileNotFoundException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Exception/FileNotFoundException.md) | Exception class thrown when a file couldn&#039;t be found.|
-| [`IOException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Exception/IOException.md) | Exception class thrown when a filesystem operation failure happens.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Exception/ExceptionInterface.md) | Exception interface for all exceptions thrown by the component.|
-| [`IOExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Exception/IOExceptionInterface.md) | IOException interface for file and input/output stream related exceptions thrown by the component.|
-
-### \Symfony\Component\Filesystem\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExceptionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Tests/ExceptionTest.md) | Test class for Filesystem.|
-| [`FilesystemTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Tests/FilesystemTest.md) | Test class for Filesystem.|
-| [`FilesystemTestCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Tests/FilesystemTestCase.md) | |
-| [`LockHandlerTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Tests/LockHandlerTest.md) | |
-
-### \Symfony\Component\Filesystem\Tests\Fixtures\MockStream
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`MockStream`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Filesystem/Tests/Fixtures/MockStream/MockStream.md) | Mock stream class to be used with stream_wrapper_register.|
-
-### \Symfony\Component\Finder
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Finder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Finder.md) | Finder allows to build rules to find files and directories.|
-| [`Glob`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Glob.md) | Glob matches globbing patterns against text.|
-| [`SplFileInfo`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/SplFileInfo.md) | Extends \SplFileInfo to support relative paths.|
-
-### \Symfony\Component\Finder\Adapter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Adapter/AbstractAdapter.md) | Interface for finder engine implementations.|
-| [`AbstractFindAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Adapter/AbstractFindAdapter.md) | Shell engine implementation using GNU find command.|
-| [`BsdFindAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Adapter/BsdFindAdapter.md) | Shell engine implementation using BSD find command.|
-| [`GnuFindAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Adapter/GnuFindAdapter.md) | Shell engine implementation using GNU find command.|
-| [`PhpAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Adapter/PhpAdapter.md) | PHP finder engine implementation.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`AdapterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Adapter/AdapterInterface.md) | |
-
-### \Symfony\Component\Finder\Comparator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Comparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Comparator/Comparator.md) | Comparator.|
-| [`DateComparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Comparator/DateComparator.md) | DateCompare compiles date comparisons.|
-| [`NumberComparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Comparator/NumberComparator.md) | NumberComparator compiles a simple comparison to an anonymous<br />subroutine, which you can call with a value to be tested again.|
-
-### \Symfony\Component\Finder\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AccessDeniedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Exception/AccessDeniedException.md) | |
-| [`AdapterFailureException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Exception/AdapterFailureException.md) | Base exception for all adapter failures.|
-| [`OperationNotPermitedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Exception/OperationNotPermitedException.md) | Base exception for all adapter failures.|
-| [`ShellCommandFailureException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Exception/ShellCommandFailureException.md) | Base exception for all adapter failures.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Exception/ExceptionInterface.md) | |
-
-### \Symfony\Component\Finder\Expression
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Expression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Expression/Expression.md) | |
-| [`Glob`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Expression/Glob.md) | |
-| [`Regex`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Expression/Regex.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ValueInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Expression/ValueInterface.md) | |
-
-### \Symfony\Component\Finder\Iterator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CustomFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/CustomFilterIterator.md) | CustomFilterIterator filters files by applying anonymous functions.|
-| [`DateRangeFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/DateRangeFilterIterator.md) | DateRangeFilterIterator filters out files that are not in the given date range (last modified dates).|
-| [`DepthRangeFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/DepthRangeFilterIterator.md) | DepthRangeFilterIterator limits the directory depth.|
-| [`ExcludeDirectoryFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/ExcludeDirectoryFilterIterator.md) | ExcludeDirectoryFilterIterator filters out directories.|
-| [`FilePathsIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/FilePathsIterator.md) | Iterate over shell command result.|
-| [`FileTypeFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/FileTypeFilterIterator.md) | FileTypeFilterIterator only keeps files, directories, or both.|
-| [`FilecontentFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/FilecontentFilterIterator.md) | FilecontentFilterIterator filters files by their contents using patterns (regexps or strings).|
-| [`FilenameFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/FilenameFilterIterator.md) | FilenameFilterIterator filters files by patterns (a regexp, a glob, or a string).|
-| [`FilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/FilterIterator.md) | This iterator just overrides the rewind method in order to correct a PHP bug,<br />which existed before version 5.5.23/5.6.7.|
-| [`MultiplePcreFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/MultiplePcreFilterIterator.md) | MultiplePcreFilterIterator filters files using patterns (regexps, globs or strings).|
-| [`PathFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/PathFilterIterator.md) | PathFilterIterator filters files by path patterns (e.g. some/special/dir).|
-| [`RecursiveDirectoryIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/RecursiveDirectoryIterator.md) | Extends the \RecursiveDirectoryIterator to support relative paths.|
-| [`SizeRangeFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/SizeRangeFilterIterator.md) | SizeRangeFilterIterator filters out files that are not in the given size range.|
-| [`SortableIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Iterator/SortableIterator.md) | SortableIterator applies a sort on a given Iterator.|
-
-### \Symfony\Component\Finder\Shell
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Command`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Shell/Command.md) | |
-| [`Shell`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Shell/Shell.md) | |
-
-### \Symfony\Component\Finder\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BsdFinderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/BsdFinderTest.md) | |
-| [`FinderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/FinderTest.md) | |
-| [`GlobTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/GlobTest.md) | |
-| [`GnuFinderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/GnuFinderTest.md) | |
-| [`PhpFinderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/PhpFinderTest.md) | |
-
-### \Symfony\Component\Finder\Tests\Comparator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ComparatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Comparator/ComparatorTest.md) | |
-| [`DateComparatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Comparator/DateComparatorTest.md) | |
-| [`NumberComparatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Comparator/NumberComparatorTest.md) | |
-
-### \Symfony\Component\Finder\Tests\Expression
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExpressionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Expression/ExpressionTest.md) | |
-| [`GlobTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Expression/GlobTest.md) | |
-| [`RegexTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Expression/RegexTest.md) | |
-
-### \Symfony\Component\Finder\Tests\FakeAdapter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DummyAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/FakeAdapter/DummyAdapter.md) | Interface for finder engine implementations.|
-| [`FailingAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/FakeAdapter/FailingAdapter.md) | Interface for finder engine implementations.|
-| [`NamedAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/FakeAdapter/NamedAdapter.md) | Interface for finder engine implementations.|
-| [`UnsupportedAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/FakeAdapter/UnsupportedAdapter.md) | Interface for finder engine implementations.|
-
-### \Symfony\Component\Finder\Tests\Iterator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CustomFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/CustomFilterIteratorTest.md) | |
-| [`DateRangeFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/DateRangeFilterIteratorTest.md) | |
-| [`DepthRangeFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/DepthRangeFilterIteratorTest.md) | |
-| [`ExcludeDirectoryFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/ExcludeDirectoryFilterIteratorTest.md) | |
-| [`FilePathsIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/FilePathsIteratorTest.md) | |
-| [`FileTypeFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/FileTypeFilterIteratorTest.md) | |
-| [`FilecontentFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/FilecontentFilterIteratorTest.md) | |
-| [`FilenameFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/FilenameFilterIteratorTest.md) | |
-| [`FilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/FilterIteratorTest.md) | |
-| [`InnerNameIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/InnerNameIterator.md) | |
-| [`InnerSizeIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/InnerSizeIterator.md) | |
-| [`InnerTypeIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/InnerTypeIterator.md) | |
-| [`Iterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/Iterator.md) | |
-| [`IteratorTestCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/IteratorTestCase.md) | |
-| [`MockFileListIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/MockFileListIterator.md) | |
-| [`MockSplFileInfo`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/MockSplFileInfo.md) | |
-| [`MultiplePcreFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/MultiplePcreFilterIteratorTest.md) | |
-| [`PathFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/PathFilterIteratorTest.md) | |
-| [`RealIteratorTestCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/RealIteratorTestCase.md) | |
-| [`RecursiveDirectoryIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/RecursiveDirectoryIteratorTest.md) | |
-| [`SizeRangeFilterIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/SizeRangeFilterIteratorTest.md) | |
-| [`SortableIteratorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/SortableIteratorTest.md) | |
-| [`TestMultiplePcreFilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Iterator/TestMultiplePcreFilterIterator.md) | MultiplePcreFilterIterator filters files using patterns (regexps, globs or strings).|
-
-### \Symfony\Component\Finder\Tests\Shell
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CommandTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Finder/Tests/Shell/CommandTest.md) | |
-
-### \Symfony\Component\Process
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExecutableFinder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/ExecutableFinder.md) | Generic executable finder.|
-| [`PhpExecutableFinder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/PhpExecutableFinder.md) | An executable finder specifically designed for the PHP executable.|
-| [`PhpProcess`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/PhpProcess.md) | PhpProcess runs a PHP script in an independent process.|
-| [`Process`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Process.md) | Process is a thin wrapper around proc_* functions to easily<br />start independent PHP processes.|
-| [`ProcessBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/ProcessBuilder.md) | |
-| [`ProcessUtils`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/ProcessUtils.md) | ProcessUtils is a bunch of utility methods.|
-
-### \Symfony\Component\Process\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Exception/InvalidArgumentException.md) | InvalidArgumentException for the Process Component.|
-| [`LogicException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Exception/LogicException.md) | LogicException for the Process Component.|
-| [`ProcessFailedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Exception/ProcessFailedException.md) | Exception for failed processes.|
-| [`ProcessTimedOutException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Exception/ProcessTimedOutException.md) | Exception that is thrown when a process times out.|
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Exception/RuntimeException.md) | RuntimeException for the Process Component.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Exception/ExceptionInterface.md) | Marker Interface for the Process Component.|
-
-### \Symfony\Component\Process\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExecutableFinderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/ExecutableFinderTest.md) | |
-| [`NonStringifiable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/NonStringifiable.md) | |
-| [`PhpExecutableFinderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/PhpExecutableFinderTest.md) | |
-| [`PhpProcessTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/PhpProcessTest.md) | |
-| [`ProcessBuilderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/ProcessBuilderTest.md) | |
-| [`ProcessFailedExceptionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/ProcessFailedExceptionTest.md) | |
-| [`ProcessTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/ProcessTest.md) | |
-| [`ProcessUtilsTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/ProcessUtilsTest.md) | |
-| [`Stringifiable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Process/Tests/Stringifiable.md) | |
-
-### \Symfony\Component\Stopwatch
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Section`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Stopwatch/Section.md) | Stopwatch section.|
-| [`Stopwatch`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Stopwatch/Stopwatch.md) | Stopwatch provides a way to profile code.|
-| [`StopwatchEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Stopwatch/StopwatchEvent.md) | Represents an Event managed by Stopwatch.|
-| [`StopwatchPeriod`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Stopwatch/StopwatchPeriod.md) | Represents an Period for an Event.|
-
-### \Symfony\Component\Stopwatch\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`StopwatchEventTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Stopwatch/Tests/StopwatchEventTest.md) | StopwatchEventTest.|
-| [`StopwatchTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Stopwatch/Tests/StopwatchTest.md) | StopwatchTest.|
-
-### \Symfony\Component\Translation
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DataCollectorTranslator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/DataCollectorTranslator.md) | |
-| [`IdentityTranslator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/IdentityTranslator.md) | IdentityTranslator does not translate anything.|
-| [`Interval`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Interval.md) | Tests if a given number belongs to a given math interval.|
-| [`LoggingTranslator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/LoggingTranslator.md) | |
-| [`MessageCatalogue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/MessageCatalogue.md) | MessageCatalogue.|
-| [`MessageSelector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/MessageSelector.md) | MessageSelector.|
-| [`PluralizationRules`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/PluralizationRules.md) | Returns the plural rules for a given locale.|
-| [`Translator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Translator.md) | Translator.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`MessageCatalogueInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/MessageCatalogueInterface.md) | MessageCatalogueInterface.|
-| [`MetadataAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/MetadataAwareInterface.md) | MetadataAwareInterface.|
-| [`TranslatorBagInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/TranslatorBagInterface.md) | TranslatorBagInterface.|
-| [`TranslatorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/TranslatorInterface.md) | TranslatorInterface.|
-
-### \Symfony\Component\Translation\Catalogue
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractOperation`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Catalogue/AbstractOperation.md) | Base catalogues binary operation class.|
-| [`MergeOperation`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Catalogue/MergeOperation.md) | Merge operation between two catalogues as follows:<br />all = source ∪ target = {x: x ∈ source ∨ x ∈ target}<br />new = all ∖ source = {x: x ∈ target ∧ x ∉ source}<br />obsolete = source ∖ all = {x: x ∈ source ∧ x ∉ source ∧ x ∉ target} = ∅<br />Basically, the result contains messages from both catalogues.|
-| [`TargetOperation`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Catalogue/TargetOperation.md) | Target operation between two catalogues:<br />intersection = source ∩ target = {x: x ∈ source ∧ x ∈ target}<br />all = intersection ∪ (target ∖ intersection) = target<br />new = all ∖ source = {x: x ∈ target ∧ x ∉ source}<br />obsolete = source ∖ all = source ∖ target = {x: x ∈ source ∧ x ∉ target}<br />Basically, the result contains messages from the target catalogue.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`OperationInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Catalogue/OperationInterface.md) | Represents an operation on catalogue(s).|
-
-### \Symfony\Component\Translation\DataCollector
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`TranslationDataCollector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/DataCollector/TranslationDataCollector.md) | |
-
-### \Symfony\Component\Translation\Dumper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CsvFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/CsvFileDumper.md) | CsvFileDumper generates a csv formatted string representation of a message catalogue.|
-| [`FileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/FileDumper.md) | FileDumper is an implementation of DumperInterface that dump a message catalogue to file(s).|
-| [`IcuResFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/IcuResFileDumper.md) | IcuResDumper generates an ICU ResourceBundle formatted string representation of a message catalogue.|
-| [`IniFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/IniFileDumper.md) | IniFileDumper generates an ini formatted string representation of a message catalogue.|
-| [`JsonFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/JsonFileDumper.md) | JsonFileDumper generates an json formatted string representation of a message catalogue.|
-| [`MoFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/MoFileDumper.md) | MoFileDumper generates a gettext formatted string representation of a message catalogue.|
-| [`PhpFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/PhpFileDumper.md) | PhpFileDumper generates PHP files from a message catalogue.|
-| [`PoFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/PoFileDumper.md) | PoFileDumper generates a gettext formatted string representation of a message catalogue.|
-| [`QtFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/QtFileDumper.md) | QtFileDumper generates ts files from a message catalogue.|
-| [`XliffFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/XliffFileDumper.md) | XliffFileDumper generates xliff files from a message catalogue.|
-| [`YamlFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/YamlFileDumper.md) | YamlFileDumper generates yaml files from a message catalogue.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`DumperInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Dumper/DumperInterface.md) | DumperInterface is the interface implemented by all translation dumpers.|
-
-### \Symfony\Component\Translation\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`InvalidResourceException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Exception/InvalidResourceException.md) | Thrown when a resource cannot be loaded.|
-| [`NotFoundResourceException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Exception/NotFoundResourceException.md) | Thrown when a resource does not exist.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Exception/ExceptionInterface.md) | Exception interface for all exceptions thrown by the component.|
-
-### \Symfony\Component\Translation\Extractor
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractFileExtractor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Extractor/AbstractFileExtractor.md) | Base class used by classes that extract translation messages from files.|
-| [`ChainExtractor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Extractor/ChainExtractor.md) | ChainExtractor extracts translation messages from template files.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExtractorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Extractor/ExtractorInterface.md) | Extracts translation messages from a directory or files to the catalogue.|
-
-### \Symfony\Component\Translation\Loader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/ArrayLoader.md) | ArrayLoader loads translations from a PHP array.|
-| [`CsvFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/CsvFileLoader.md) | CsvFileLoader loads translations from CSV files.|
-| [`FileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/FileLoader.md) | ArrayLoader loads translations from a PHP array.|
-| [`IcuDatFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/IcuDatFileLoader.md) | IcuResFileLoader loads translations from a resource bundle.|
-| [`IcuResFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/IcuResFileLoader.md) | IcuResFileLoader loads translations from a resource bundle.|
-| [`IniFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/IniFileLoader.md) | IniFileLoader loads translations from an ini file.|
-| [`JsonFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/JsonFileLoader.md) | JsonFileLoader loads translations from an json file.|
-| [`MoFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/MoFileLoader.md) | ArrayLoader loads translations from a PHP array.|
-| [`PhpFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/PhpFileLoader.md) | PhpFileLoader loads translations from PHP files returning an array of translations.|
-| [`PoFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/PoFileLoader.md) | ArrayLoader loads translations from a PHP array.|
-| [`QtFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/QtFileLoader.md) | QtFileLoader loads translations from QT Translations XML files.|
-| [`XliffFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/XliffFileLoader.md) | XliffFileLoader loads translations from XLIFF files.|
-| [`YamlFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/YamlFileLoader.md) | YamlFileLoader loads translations from Yaml files.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`LoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Loader/LoaderInterface.md) | LoaderInterface is the interface implemented by all translation loaders.|
-
-### \Symfony\Component\Translation\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DataCollectorTranslatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/DataCollectorTranslatorTest.md) | |
-| [`IdentityTranslatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/IdentityTranslatorTest.md) | |
-| [`IntervalTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/IntervalTest.md) | |
-| [`LoggingTranslatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/LoggingTranslatorTest.md) | |
-| [`MessageCatalogueTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/MessageCatalogueTest.md) | |
-| [`MessageSelectorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/MessageSelectorTest.md) | |
-| [`PluralizationRulesTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/PluralizationRulesTest.md) | Test should cover all languages mentioned on http://translate.sourceforge.net/wiki/l10n/pluralforms<br />and Plural forms mentioned on http://www.gnu.org/software/gettext/manual/gettext.html#Plural-forms.|
-| [`StaleResource`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/StaleResource.md) | |
-| [`StringClass`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/StringClass.md) | |
-| [`TranslatorCacheTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/TranslatorCacheTest.md) | |
-| [`TranslatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/TranslatorTest.md) | |
-
-### \Symfony\Component\Translation\Tests\Catalogue
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractOperationTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Catalogue/AbstractOperationTest.md) | |
-| [`MergeOperationTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Catalogue/MergeOperationTest.md) | |
-| [`TargetOperationTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Catalogue/TargetOperationTest.md) | |
-
-### \Symfony\Component\Translation\Tests\DataCollector
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`TranslationDataCollectorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/DataCollector/TranslationDataCollectorTest.md) | |
-
-### \Symfony\Component\Translation\Tests\Dumper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConcreteFileDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/ConcreteFileDumper.md) | FileDumper is an implementation of DumperInterface that dump a message catalogue to file(s).|
-| [`CsvFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/CsvFileDumperTest.md) | |
-| [`FileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/FileDumperTest.md) | |
-| [`IcuResFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/IcuResFileDumperTest.md) | |
-| [`IniFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/IniFileDumperTest.md) | |
-| [`JsonFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/JsonFileDumperTest.md) | |
-| [`MoFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/MoFileDumperTest.md) | |
-| [`PhpFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/PhpFileDumperTest.md) | |
-| [`PoFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/PoFileDumperTest.md) | |
-| [`QtFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/QtFileDumperTest.md) | |
-| [`XliffFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/XliffFileDumperTest.md) | |
-| [`YamlFileDumperTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Dumper/YamlFileDumperTest.md) | |
-
-### \Symfony\Component\Translation\Tests\Loader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CsvFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/CsvFileLoaderTest.md) | |
-| [`IcuDatFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/IcuDatFileLoaderTest.md) | |
-| [`IcuResFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/IcuResFileLoaderTest.md) | |
-| [`IniFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/IniFileLoaderTest.md) | |
-| [`JsonFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/JsonFileLoaderTest.md) | |
-| [`LocalizedTestCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/LocalizedTestCase.md) | |
-| [`MoFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/MoFileLoaderTest.md) | |
-| [`PhpFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/PhpFileLoaderTest.md) | |
-| [`PoFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/PoFileLoaderTest.md) | |
-| [`QtFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/QtFileLoaderTest.md) | |
-| [`XliffFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/XliffFileLoaderTest.md) | |
-| [`YamlFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Loader/YamlFileLoaderTest.md) | |
-
-### \Symfony\Component\Translation\Tests\Util
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayConverterTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Util/ArrayConverterTest.md) | |
-
-### \Symfony\Component\Translation\Tests\Writer
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BackupDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Writer/BackupDumper.md) | |
-| [`NonBackupDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Writer/NonBackupDumper.md) | |
-| [`TranslationWriterTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Tests/Writer/TranslationWriterTest.md) | |
-
-### \Symfony\Component\Translation\Util
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Util/ArrayConverter.md) | ArrayConverter generates tree like structure from a message catalogue.|
-
-### \Symfony\Component\Translation\Writer
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`TranslationWriter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Translation/Writer/TranslationWriter.md) | TranslationWriter writes translation messages.|
-
-### \Symfony\Component\Validator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Constraint`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraint.md) | Contains the properties of a constraint definition.|
-| [`ConstraintValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ConstraintValidator.md) | Base class for constraint validators.|
-| [`ConstraintValidatorFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ConstraintValidatorFactory.md) | Default implementation of the ConstraintValidatorFactoryInterface.|
-| [`ConstraintViolation`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ConstraintViolation.md) | Default implementation of {@ConstraintViolationInterface}.|
-| [`ConstraintViolationList`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ConstraintViolationList.md) | Default implementation of {@ConstraintViolationListInterface}.|
-| [`DefaultTranslator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/DefaultTranslator.md) | Simple translator implementation that simply replaces the parameters in<br />the message IDs.|
-| [`ExecutionContext`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ExecutionContext.md) | Default implementation of {@link ExecutionContextInterface}.|
-| [`Validation`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Validation.md) | Entry point for the Validator component.|
-| [`ValidationVisitor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ValidationVisitor.md) | Default implementation of {@link ValidationVisitorInterface} and<br />{@link GlobalExecutionContextInterface}.|
-| [`Validator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Validator.md) | Default implementation of {@link ValidatorInterface}.|
-| [`ValidatorBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ValidatorBuilder.md) | The default implementation of {@link ValidatorBuilderInterface}.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ClassBasedInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ClassBasedInterface.md) | An object backed by a PHP class.|
-| [`ConstraintValidatorFactoryInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ConstraintValidatorFactoryInterface.md) | Specifies an object able to return the correct ConstraintValidatorInterface<br />instance given a Constraint object.|
-| [`ConstraintValidatorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ConstraintValidatorInterface.md) | |
-| [`ConstraintViolationInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ConstraintViolationInterface.md) | A violation of a constraint that happened during validation.|
-| [`ConstraintViolationListInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ConstraintViolationListInterface.md) | A list of constraint violations.|
-| [`ExecutionContextInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ExecutionContextInterface.md) | Stores the validator&#039;s state during validation.|
-| [`GlobalExecutionContextInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/GlobalExecutionContextInterface.md) | Stores the node-independent state of a validation run.|
-| [`GroupSequenceProviderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/GroupSequenceProviderInterface.md) | Defines the interface for a group sequence provider.|
-| [`MetadataFactoryInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/MetadataFactoryInterface.md) | Returns {@link MetadataInterface} instances for values.|
-| [`MetadataInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/MetadataInterface.md) | A container for validation metadata.|
-| [`ObjectInitializerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ObjectInitializerInterface.md) | Prepares an object for validation.|
-| [`PropertyMetadataContainerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/PropertyMetadataContainerInterface.md) | A container for {@link PropertyMetadataInterface} instances.|
-| [`PropertyMetadataInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/PropertyMetadataInterface.md) | A container for validation metadata of a property.|
-| [`ValidationVisitorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ValidationVisitorInterface.md) | Validates values against constraints defined in {@link MetadataInterface}<br />instances.|
-| [`ValidatorBuilderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ValidatorBuilderInterface.md) | A configurable builder for ValidatorInterface objects.|
-| [`ValidatorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/ValidatorInterface.md) | Validates values and graphs of objects and arrays.|
-
-### \Symfony\Component\Validator\Constraints
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractComparison`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/AbstractComparison.md) | Used for the comparison of values.|
-| [`AbstractComparisonValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/AbstractComparisonValidator.md) | Provides a base class for the validation of property comparisons.|
-| [`All`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/All.md) | A constraint that is composed of other constraints.|
-| [`AllValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/AllValidator.md) | Base class for constraint validators.|
-| [`Bic`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Bic.md) | Contains the properties of a constraint definition.|
-| [`BicValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/BicValidator.md) | Base class for constraint validators.|
-| [`Blank`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Blank.md) | Contains the properties of a constraint definition.|
-| [`BlankValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/BlankValidator.md) | Base class for constraint validators.|
-| [`Callback`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Callback.md) | Contains the properties of a constraint definition.|
-| [`CallbackValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/CallbackValidator.md) | Validator for Callback constraint.|
-| [`CardScheme`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/CardScheme.md) | Metadata for the CardSchemeValidator.|
-| [`CardSchemeValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/CardSchemeValidator.md) | Validates that a card number belongs to a specified scheme.|
-| [`Choice`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Choice.md) | Contains the properties of a constraint definition.|
-| [`ChoiceValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/ChoiceValidator.md) | ChoiceValidator validates that the value is one of the expected values.|
-| [`Collection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Collection.md) | A constraint that is composed of other constraints.|
-| [`CollectionValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/CollectionValidator.md) | Base class for constraint validators.|
-| [`Composite`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Composite.md) | A constraint that is composed of other constraints.|
-| [`Count`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Count.md) | Contains the properties of a constraint definition.|
-| [`CountValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/CountValidator.md) | Base class for constraint validators.|
-| [`Country`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Country.md) | Contains the properties of a constraint definition.|
-| [`CountryValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/CountryValidator.md) | Validates whether a value is a valid country code.|
-| [`Currency`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Currency.md) | Contains the properties of a constraint definition.|
-| [`CurrencyValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/CurrencyValidator.md) | Validates whether a value is a valid currency.|
-| [`Date`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Date.md) | Contains the properties of a constraint definition.|
-| [`DateTime`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/DateTime.md) | Contains the properties of a constraint definition.|
-| [`DateTimeValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/DateTimeValidator.md) | Base class for constraint validators.|
-| [`DateValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/DateValidator.md) | Base class for constraint validators.|
-| [`Email`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Email.md) | Contains the properties of a constraint definition.|
-| [`EmailValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/EmailValidator.md) | Base class for constraint validators.|
-| [`EqualTo`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/EqualTo.md) | Used for the comparison of values.|
-| [`EqualToValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/EqualToValidator.md) | Validates values are equal (==).|
-| [`Existence`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Existence.md) | A constraint that is composed of other constraints.|
-| [`Expression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Expression.md) | Contains the properties of a constraint definition.|
-| [`ExpressionValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/ExpressionValidator.md) | Base class for constraint validators.|
-| [`False`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/False.md) | Contains the properties of a constraint definition.|
-| [`FalseValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/FalseValidator.md) | Base class for constraint validators.|
-| [`File`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/File.md) | Contains the properties of a constraint definition.|
-| [`FileValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/FileValidator.md) | Base class for constraint validators.|
-| [`GreaterThan`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/GreaterThan.md) | Used for the comparison of values.|
-| [`GreaterThanOrEqual`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/GreaterThanOrEqual.md) | Used for the comparison of values.|
-| [`GreaterThanOrEqualValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/GreaterThanOrEqualValidator.md) | Validates values are greater than or equal to the previous (&gt;=).|
-| [`GreaterThanValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/GreaterThanValidator.md) | Validates values are greater than the previous (&gt;).|
-| [`GroupSequence`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/GroupSequence.md) | A sequence of validation groups.|
-| [`GroupSequenceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/GroupSequenceProvider.md) | Annotation to define a group sequence provider.|
-| [`IbanValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IbanValidator.md) | Base class for constraint validators.|
-| [`IdenticalTo`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IdenticalTo.md) | Used for the comparison of values.|
-| [`IdenticalToValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IdenticalToValidator.md) | Validates values are identical (===).|
-| [`Image`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Image.md) | Contains the properties of a constraint definition.|
-| [`ImageValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/ImageValidator.md) | Validates whether a value is a valid image file and is valid<br />against minWidth, maxWidth, minHeight and maxHeight constraints.|
-| [`Ip`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Ip.md) | Validates that a value is a valid IP address.|
-| [`IpValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IpValidator.md) | Validates whether a value is a valid IP address.|
-| [`IsFalse`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IsFalse.md) | Contains the properties of a constraint definition.|
-| [`IsFalseValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IsFalseValidator.md) | Base class for constraint validators.|
-| [`IsNull`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IsNull.md) | Contains the properties of a constraint definition.|
-| [`IsNullValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IsNullValidator.md) | Base class for constraint validators.|
-| [`IsTrue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IsTrue.md) | Contains the properties of a constraint definition.|
-| [`IsTrueValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IsTrueValidator.md) | Base class for constraint validators.|
-| [`Isbn`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Isbn.md) | Contains the properties of a constraint definition.|
-| [`IsbnValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IsbnValidator.md) | Validates whether the value is a valid ISBN-10 or ISBN-13.|
-| [`Issn`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Issn.md) | Contains the properties of a constraint definition.|
-| [`IssnValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/IssnValidator.md) | Validates whether the value is a valid ISSN.|
-| [`Language`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Language.md) | Contains the properties of a constraint definition.|
-| [`LanguageValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/LanguageValidator.md) | Validates whether a value is a valid language code.|
-| [`Length`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Length.md) | Contains the properties of a constraint definition.|
-| [`LengthValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/LengthValidator.md) | Base class for constraint validators.|
-| [`LessThan`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/LessThan.md) | Used for the comparison of values.|
-| [`LessThanOrEqual`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/LessThanOrEqual.md) | Used for the comparison of values.|
-| [`LessThanOrEqualValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/LessThanOrEqualValidator.md) | Validates values are less than or equal to the previous (&lt;=).|
-| [`LessThanValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/LessThanValidator.md) | Validates values are less than the previous (&lt;).|
-| [`Locale`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Locale.md) | Contains the properties of a constraint definition.|
-| [`LocaleValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/LocaleValidator.md) | Validates whether a value is a valid locale code.|
-| [`Luhn`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Luhn.md) | Metadata for the LuhnValidator.|
-| [`LuhnValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/LuhnValidator.md) | Validates a PAN using the LUHN Algorithm.|
-| [`NotBlank`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NotBlank.md) | Contains the properties of a constraint definition.|
-| [`NotBlankValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NotBlankValidator.md) | Base class for constraint validators.|
-| [`NotEqualTo`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NotEqualTo.md) | Used for the comparison of values.|
-| [`NotEqualToValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NotEqualToValidator.md) | Validates values are all unequal (!=).|
-| [`NotIdenticalTo`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NotIdenticalTo.md) | Used for the comparison of values.|
-| [`NotIdenticalToValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NotIdenticalToValidator.md) | Validates values aren&#039;t identical (!==).|
-| [`NotNull`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NotNull.md) | Contains the properties of a constraint definition.|
-| [`NotNullValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NotNullValidator.md) | Base class for constraint validators.|
-| [`Null`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Null.md) | Contains the properties of a constraint definition.|
-| [`NullValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/NullValidator.md) | Base class for constraint validators.|
-| [`Optional`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Optional.md) | A constraint that is composed of other constraints.|
-| [`Range`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Range.md) | Contains the properties of a constraint definition.|
-| [`RangeValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/RangeValidator.md) | Base class for constraint validators.|
-| [`Regex`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Regex.md) | Contains the properties of a constraint definition.|
-| [`RegexValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/RegexValidator.md) | Validates whether a value match or not given regexp pattern.|
-| [`Required`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Required.md) | A constraint that is composed of other constraints.|
-| [`Time`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Time.md) | Contains the properties of a constraint definition.|
-| [`TimeValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/TimeValidator.md) | Base class for constraint validators.|
-| [`Traverse`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Traverse.md) | Contains the properties of a constraint definition.|
-| [`True`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/True.md) | Contains the properties of a constraint definition.|
-| [`TrueValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/TrueValidator.md) | Base class for constraint validators.|
-| [`Type`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Type.md) | Contains the properties of a constraint definition.|
-| [`TypeValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/TypeValidator.md) | Base class for constraint validators.|
-| [`Url`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Url.md) | Contains the properties of a constraint definition.|
-| [`UrlValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/UrlValidator.md) | Base class for constraint validators.|
-| [`Uuid`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Uuid.md) | Contains the properties of a constraint definition.|
-| [`UuidValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/UuidValidator.md) | Validates whether the value is a valid UUID (also known as GUID).|
-| [`Valid`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Valid.md) | Contains the properties of a constraint definition.|
-
-### \Symfony\Component\Validator\Constraints\Collection
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Optional`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Collection/Optional.md) | A constraint that is composed of other constraints.|
-| [`Required`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Constraints/Collection/Required.md) | A constraint that is composed of other constraints.|
-
-### \Symfony\Component\Validator\Context
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`LegacyExecutionContext`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Context/LegacyExecutionContext.md) | An execution context that is compatible with the legacy API (&lt; 2.5).|
-| [`LegacyExecutionContextFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Context/LegacyExecutionContextFactory.md) | Creates new {@link LegacyExecutionContext} instances.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExecutionContextFactoryInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Context/ExecutionContextFactoryInterface.md) | Creates instances of {@link ExecutionContextInterface}.|
-| [`ExecutionContextInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Context/ExecutionContextInterface.md) | The context of a validation run.|
-
-### \Symfony\Component\Validator\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BadMethodCallException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/BadMethodCallException.md) | Base BadMethodCallException for the Validator component.|
-| [`ConstraintDefinitionException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/ConstraintDefinitionException.md) | Base RuntimeException for the Validator component.|
-| [`GroupDefinitionException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/GroupDefinitionException.md) | Base RuntimeException for the Validator component.|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/InvalidArgumentException.md) | Base InvalidArgumentException for the Validator component.|
-| [`InvalidOptionsException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/InvalidOptionsException.md) | Base RuntimeException for the Validator component.|
-| [`MappingException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/MappingException.md) | Base RuntimeException for the Validator component.|
-| [`MissingOptionsException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/MissingOptionsException.md) | Base RuntimeException for the Validator component.|
-| [`NoSuchMetadataException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/NoSuchMetadataException.md) | Base RuntimeException for the Validator component.|
-| [`OutOfBoundsException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/OutOfBoundsException.md) | Base OutOfBoundsException for the Validator component.|
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/RuntimeException.md) | Base RuntimeException for the Validator component.|
-| [`UnexpectedTypeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/UnexpectedTypeException.md) | Base RuntimeException for the Validator component.|
-| [`UnsupportedMetadataException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/UnsupportedMetadataException.md) | Base InvalidArgumentException for the Validator component.|
-| [`ValidatorException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/ValidatorException.md) | Base RuntimeException for the Validator component.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Exception/ExceptionInterface.md) | Base ExceptionInterface for the Validator component.|
-
-### \Symfony\Component\Validator\Mapping
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BlackholeMetadataFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/BlackholeMetadataFactory.md) | Alias of {@link Factory\BlackHoleMetadataFactory}.|
-| [`CascadingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/CascadingStrategy.md) | Specifies whether an object should be cascaded.|
-| [`ClassMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/ClassMetadata.md) | Default implementation of {@link ClassMetadataInterface}.|
-| [`ClassMetadataFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/ClassMetadataFactory.md) | Alias of {@link LazyLoadingMetadataFactory}.|
-| [`ElementMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/ElementMetadata.md) | Contains the metadata of a structural element.|
-| [`GenericMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/GenericMetadata.md) | A generic container of {@link Constraint} objects.|
-| [`GetterMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/GetterMetadata.md) | Stores all metadata needed for validating a class property via its getter<br />method.|
-| [`MemberMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/MemberMetadata.md) | Stores all metadata needed for validating a class property.|
-| [`PropertyMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/PropertyMetadata.md) | Stores all metadata needed for validating a class property.|
-| [`TraversalStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/TraversalStrategy.md) | Specifies whether and how a traversable object should be traversed.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ClassMetadataInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/ClassMetadataInterface.md) | Stores all metadata needed for validating objects of specific class.|
-| [`MetadataInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/MetadataInterface.md) | A container for validation metadata.|
-| [`PropertyMetadataInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/PropertyMetadataInterface.md) | Stores all metadata needed for validating the value of a class property.|
-
-### \Symfony\Component\Validator\Mapping\Cache
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ApcCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Cache/ApcCache.md) | |
-| [`DoctrineCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Cache/DoctrineCache.md) | Adapts a Doctrine cache to a CacheInterface.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`CacheInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Cache/CacheInterface.md) | Persists ClassMetadata instances in a cache.|
-
-### \Symfony\Component\Validator\Mapping\Factory
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BlackHoleMetadataFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Factory/BlackHoleMetadataFactory.md) | Metadata factory that does not store metadata.|
-| [`LazyLoadingMetadataFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Factory/LazyLoadingMetadataFactory.md) | Creates new {@link ClassMetadataInterface} instances.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`MetadataFactoryInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Factory/MetadataFactoryInterface.md) | Returns {@link \Symfony\Component\Validator\Mapping\MetadataInterface} instances for values.|
-
-### \Symfony\Component\Validator\Mapping\Loader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/AbstractLoader.md) | Base loader for validation metadata.|
-| [`AnnotationLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/AnnotationLoader.md) | Loads validation metadata using a Doctrine annotation {@link Reader}.|
-| [`FileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/FileLoader.md) | Base loader for loading validation metadata from a file.|
-| [`FilesLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/FilesLoader.md) | Base loader for loading validation metadata from a list of files.|
-| [`LoaderChain`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/LoaderChain.md) | Loads validation metadata from multiple {@link LoaderInterface} instances.|
-| [`StaticMethodLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/StaticMethodLoader.md) | Loads validation metadata by calling a static method on the loaded class.|
-| [`XmlFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/XmlFileLoader.md) | Loads validation metadata from an XML file.|
-| [`XmlFilesLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/XmlFilesLoader.md) | Loads validation metadata from a list of XML files.|
-| [`YamlFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/YamlFileLoader.md) | Loads validation metadata from a YAML file.|
-| [`YamlFilesLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/YamlFilesLoader.md) | Loads validation metadata from a list of YAML files.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`LoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Mapping/Loader/LoaderInterface.md) | Loads validation metadata into {@link ClassMetadata} instances.|
-
-### \Symfony\Component\Validator\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConstraintTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/ConstraintTest.md) | |
-| [`ConstraintViolationListTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/ConstraintViolationListTest.md) | |
-| [`ConstraintViolationTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/ConstraintViolationTest.md) | |
-| [`ExecutionContextTest_TestClass`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/ExecutionContextTest_TestClass.md) | |
-| [`LegacyExecutionContextTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/LegacyExecutionContextTest.md) | |
-| [`LegacyValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/LegacyValidatorTest.md) | Verifies that a validator satisfies the API of Symfony &lt; 2.5.|
-| [`ValidatorBuilderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/ValidatorBuilderTest.md) | |
-
-### \Symfony\Component\Validator\Tests\Constraints
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractComparisonValidatorTestCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/AbstractComparisonValidatorTestCase.md) | |
-| [`AbstractConstraintValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/AbstractConstraintValidatorTest.md) | |
-| [`AllTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/AllTest.md) | |
-| [`AllValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/AllValidatorTest.md) | |
-| [`BicValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/BicValidatorTest.md) | |
-| [`BlankValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/BlankValidatorTest.md) | |
-| [`CallbackValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CallbackValidatorTest.md) | |
-| [`CallbackValidatorTest_Class`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CallbackValidatorTest_Class.md) | |
-| [`CallbackValidatorTest_Object`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CallbackValidatorTest_Object.md) | |
-| [`CardSchemeValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CardSchemeValidatorTest.md) | |
-| [`ChoiceValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/ChoiceValidatorTest.md) | |
-| [`CollectionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CollectionTest.md) | |
-| [`CollectionValidatorArrayObjectTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CollectionValidatorArrayObjectTest.md) | |
-| [`CollectionValidatorArrayTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CollectionValidatorArrayTest.md) | |
-| [`CollectionValidatorCustomArrayObjectTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CollectionValidatorCustomArrayObjectTest.md) | |
-| [`CollectionValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CollectionValidatorTest.md) | |
-| [`ComparisonTest_Class`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/ComparisonTest_Class.md) | |
-| [`CompositeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CompositeTest.md) | |
-| [`ConcreteComposite`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/ConcreteComposite.md) | A constraint that is composed of other constraints.|
-| [`CountValidatorArrayTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CountValidatorArrayTest.md) | |
-| [`CountValidatorCountableTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CountValidatorCountableTest.md) | |
-| [`CountValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CountValidatorTest.md) | |
-| [`CountryValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CountryValidatorTest.md) | |
-| [`CurrencyValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/CurrencyValidatorTest.md) | |
-| [`DateTimeValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/DateTimeValidatorTest.md) | |
-| [`DateValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/DateValidatorTest.md) | |
-| [`EmailProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/EmailProvider.md) | |
-| [`EmailValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/EmailValidatorTest.md) | |
-| [`EqualToValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/EqualToValidatorTest.md) | |
-| [`ExpressionValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/ExpressionValidatorTest.md) | |
-| [`FileTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/FileTest.md) | |
-| [`FileValidatorObjectTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/FileValidatorObjectTest.md) | |
-| [`FileValidatorPathTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/FileValidatorPathTest.md) | |
-| [`FileValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/FileValidatorTest.md) | |
-| [`GreaterThanOrEqualValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/GreaterThanOrEqualValidatorTest.md) | |
-| [`GreaterThanValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/GreaterThanValidatorTest.md) | |
-| [`GroupSequenceTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/GroupSequenceTest.md) | |
-| [`IbanValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/IbanValidatorTest.md) | |
-| [`IdenticalToValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/IdenticalToValidatorTest.md) | |
-| [`ImageValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/ImageValidatorTest.md) | |
-| [`IpValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/IpValidatorTest.md) | |
-| [`IsFalseValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/IsFalseValidatorTest.md) | |
-| [`IsNullValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/IsNullValidatorTest.md) | |
-| [`IsTrueValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/IsTrueValidatorTest.md) | |
-| [`IsbnValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/IsbnValidatorTest.md) | |
-| [`IssnValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/IssnValidatorTest.md) | |
-| [`LanguageValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/LanguageValidatorTest.md) | |
-| [`LengthValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/LengthValidatorTest.md) | |
-| [`LessThanOrEqualValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/LessThanOrEqualValidatorTest.md) | |
-| [`LessThanValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/LessThanValidatorTest.md) | |
-| [`LocaleValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/LocaleValidatorTest.md) | |
-| [`LuhnValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/LuhnValidatorTest.md) | |
-| [`NotBlankValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/NotBlankValidatorTest.md) | |
-| [`NotEqualToValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/NotEqualToValidatorTest.md) | |
-| [`NotIdenticalToValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/NotIdenticalToValidatorTest.md) | |
-| [`NotNullValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/NotNullValidatorTest.md) | |
-| [`RangeValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/RangeValidatorTest.md) | |
-| [`RegexTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/RegexTest.md) | |
-| [`RegexValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/RegexValidatorTest.md) | |
-| [`TimeValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/TimeValidatorTest.md) | |
-| [`TypeValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/TypeValidatorTest.md) | |
-| [`UrlValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/UrlValidatorTest.md) | |
-| [`UuidValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/UuidValidatorTest.md) | |
-| [`ValidTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Constraints/ValidTest.md) | |
-
-### \Symfony\Component\Validator\Tests\Fixtures
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CallbackClass`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/CallbackClass.md) | |
-| [`ClassConstraint`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/ClassConstraint.md) | Contains the properties of a constraint definition.|
-| [`ConstraintA`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/ConstraintA.md) | Contains the properties of a constraint definition.|
-| [`ConstraintAValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/ConstraintAValidator.md) | Base class for constraint validators.|
-| [`ConstraintB`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/ConstraintB.md) | Contains the properties of a constraint definition.|
-| [`ConstraintC`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/ConstraintC.md) | Contains the properties of a constraint definition.|
-| [`ConstraintWithValue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/ConstraintWithValue.md) | Contains the properties of a constraint definition.|
-| [`ConstraintWithValueAsDefault`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/ConstraintWithValueAsDefault.md) | Contains the properties of a constraint definition.|
-| [`Countable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/Countable.md) | |
-| [`CustomArrayObject`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/CustomArrayObject.md) | This class is a hand written simplified version of PHP native `ArrayObject`<br />class, to show that it behaves differently than the PHP native implementation.|
-| [`Entity`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/Entity.md) | |
-| [`EntityParent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/EntityParent.md) | |
-| [`EntityStaticCar`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/EntityStaticCar.md) | |
-| [`EntityStaticCarTurbo`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/EntityStaticCarTurbo.md) | |
-| [`EntityStaticVehicle`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/EntityStaticVehicle.md) | |
-| [`FailingConstraint`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/FailingConstraint.md) | Contains the properties of a constraint definition.|
-| [`FailingConstraintValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/FailingConstraintValidator.md) | Base class for constraint validators.|
-| [`FakeClassMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/FakeClassMetadata.md) | Default implementation of {@link ClassMetadataInterface}.|
-| [`FakeMetadataFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/FakeMetadataFactory.md) | |
-| [`FilesLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/FilesLoader.md) | Base loader for loading validation metadata from a list of files.|
-| [`GroupSequenceProviderChildEntity`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/GroupSequenceProviderChildEntity.md) | |
-| [`GroupSequenceProviderEntity`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/GroupSequenceProviderEntity.md) | |
-| [`InvalidConstraint`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/InvalidConstraint.md) | Contains the properties of a constraint definition.|
-| [`InvalidConstraintValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/InvalidConstraintValidator.md) | |
-| [`PropertyConstraint`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/PropertyConstraint.md) | Contains the properties of a constraint definition.|
-| [`Reference`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/Reference.md) | |
-| [`StubGlobalExecutionContext`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/StubGlobalExecutionContext.md) | |
-| [`ToString`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/ToString.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`EntityInterfaceA`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/EntityInterfaceA.md) | |
-| [`EntityInterfaceB`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/EntityInterfaceB.md) | |
-| [`EntityParentInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/EntityParentInterface.md) | |
-| [`LegacyClassMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Fixtures/LegacyClassMetadata.md) | A container for validation metadata.|
-
-### \Symfony\Component\Validator\Tests\Mapping
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ClassMetadataTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/ClassMetadataTest.md) | |
-| [`GetterMetadataTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/GetterMetadataTest.md) | |
-| [`LegacyElementMetadataTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/LegacyElementMetadataTest.md) | |
-| [`MemberMetadataTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/MemberMetadataTest.md) | |
-| [`PropertyMetadataTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/PropertyMetadataTest.md) | |
-| [`TestElementMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/TestElementMetadata.md) | Contains the metadata of a structural element.|
-| [`TestMemberMetadata`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/TestMemberMetadata.md) | Stores all metadata needed for validating a class property.|
-
-### \Symfony\Component\Validator\Tests\Mapping\Cache
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DoctrineCacheTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Cache/DoctrineCacheTest.md) | |
-| [`LegacyApcCacheTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Cache/LegacyApcCacheTest.md) | |
-
-### \Symfony\Component\Validator\Tests\Mapping\Factory
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BlackHoleMetadataFactoryTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Factory/BlackHoleMetadataFactoryTest.md) | |
-| [`LazyLoadingMetadataFactoryTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Factory/LazyLoadingMetadataFactoryTest.md) | |
-| [`TestLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Factory/TestLoader.md) | |
-
-### \Symfony\Component\Validator\Tests\Mapping\Loader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractStaticLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/AbstractStaticLoader.md) | |
-| [`AbstractStaticMethodLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/AbstractStaticMethodLoader.md) | |
-| [`AnnotationLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/AnnotationLoaderTest.md) | |
-| [`BaseStaticLoaderDocument`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/BaseStaticLoaderDocument.md) | |
-| [`FilesLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/FilesLoaderTest.md) | |
-| [`LoaderChainTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/LoaderChainTest.md) | |
-| [`StaticLoaderDocument`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/StaticLoaderDocument.md) | |
-| [`StaticLoaderEntity`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/StaticLoaderEntity.md) | |
-| [`StaticMethodLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/StaticMethodLoaderTest.md) | |
-| [`XmlFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/XmlFileLoaderTest.md) | |
-| [`YamlFileLoaderTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/YamlFileLoaderTest.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`StaticLoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Mapping/Loader/StaticLoaderInterface.md) | |
-
-### \Symfony\Component\Validator\Tests\Resources
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`TranslationFilesTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Resources/TranslationFilesTest.md) | |
-
-### \Symfony\Component\Validator\Tests\Util
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`PropertyPathTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Util/PropertyPathTest.md) | |
-
-### \Symfony\Component\Validator\Tests\Validator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Abstract2Dot5ApiTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Validator/Abstract2Dot5ApiTest.md) | Verifies that a validator satisfies the API of Symfony 2.5+.|
-| [`AbstractLegacyApiTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Validator/AbstractLegacyApiTest.md) | Verifies that a validator satisfies the API of Symfony &lt; 2.5.|
-| [`AbstractValidatorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Validator/AbstractValidatorTest.md) | |
-| [`LegacyValidator2Dot5ApiTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Validator/LegacyValidator2Dot5ApiTest.md) | Verifies that a validator satisfies the API of Symfony 2.5+.|
-| [`LegacyValidatorLegacyApiTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Validator/LegacyValidatorLegacyApiTest.md) | Verifies that a validator satisfies the API of Symfony &lt; 2.5.|
-| [`RecursiveValidator2Dot5ApiTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Tests/Validator/RecursiveValidator2Dot5ApiTest.md) | Verifies that a validator satisfies the API of Symfony 2.5+.|
-
-### \Symfony\Component\Validator\Util
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`PropertyPath`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Util/PropertyPath.md) | Contains utility methods for dealing with property paths.|
-
-### \Symfony\Component\Validator\Validator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`LegacyValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Validator/LegacyValidator.md) | A validator that supports both the API of Symfony &lt; 2.5 and Symfony 2.5+.|
-| [`RecursiveContextualValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Validator/RecursiveContextualValidator.md) | Recursive implementation of {@link ContextualValidatorInterface}.|
-| [`RecursiveValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Validator/RecursiveValidator.md) | Recursive implementation of {@link ValidatorInterface}.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ContextualValidatorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Validator/ContextualValidatorInterface.md) | A validator in a specific execution context.|
-| [`ValidatorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Validator/ValidatorInterface.md) | Validates PHP values against constraints.|
-
-### \Symfony\Component\Validator\Violation
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ConstraintViolationBuilderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Symfony/Component/Validator/Violation/ConstraintViolationBuilderInterface.md) | Builds {@link \Symfony\Component\Validator\ConstraintViolationInterface}<br />objects.|
-
-### \Twig
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Compiler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Compiler.md) | Compiles a node to PHP code.|
-| [`Environment`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Environment.md) | Stores the Twig configuration and renders templates.|
-| [`FileExtensionEscapingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/FileExtensionEscapingStrategy.md) | Default autoescaping strategy based on file names.|
-| [`Lexer`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Lexer.md) | Lexes a template string.|
-| [`Markup`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Markup.md) | Marks a content as safe.|
-| [`NodeTraverser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/NodeTraverser.md) | A node traverser.|
-| [`Parser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Parser.md) | Default parser implementation.|
-| [`Source`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Source.md) | Holds information about a non-compiled Twig template.|
-| [`TemplateWrapper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TemplateWrapper.md) | Exposes a template to userland.|
-| [`Token`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Token.md) | Represents a Token.|
-| [`TokenStream`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenStream.md) | Represents a token stream.|
-| [`TwigFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TwigFilter.md) | Represents a template filter.|
-| [`TwigFunction`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TwigFunction.md) | Represents a template function.|
-| [`TwigTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TwigTest.md) | Represents a template test.|
-
-### \Twig\Cache
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FilesystemCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Cache/FilesystemCache.md) | Implements a cache on the filesystem.|
-| [`NullCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Cache/NullCache.md) | Implements a no-cache strategy.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`CacheInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Cache/CacheInterface.md) | Interface implemented by cache classes.|
-
-### \Twig\Error
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Error`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Error/Error.md) | Twig base exception.|
-| [`LoaderError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Error/LoaderError.md) | Exception thrown when an error occurs during template loading.|
-| [`RuntimeError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Error/RuntimeError.md) | Exception thrown when an error occurs at runtime.|
-| [`SyntaxError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Error/SyntaxError.md) | \Exception thrown when a syntax error occurs during lexing or parsing of a template.|
-
-### \Twig\Extension
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractExtension`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Extension/AbstractExtension.md) | |
-| [`OptimizerExtension`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Extension/OptimizerExtension.md) | |
-| [`ProfilerExtension`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Extension/ProfilerExtension.md) | |
-| [`SandboxExtension`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Extension/SandboxExtension.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExtensionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Extension/ExtensionInterface.md) | Interface implemented by extension classes.|
-| [`GlobalsInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Extension/GlobalsInterface.md) | Enables usage of the deprecated Twig\Extension\AbstractExtension::getGlobals() method.|
-| [`InitRuntimeInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Extension/InitRuntimeInterface.md) | Enables usage of the deprecated Twig\Extension\AbstractExtension::initRuntime() method.|
-| [`RuntimeExtensionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Extension/RuntimeExtensionInterface.md) | |
-
-### \Twig\Loader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Loader/ArrayLoader.md) | Loads a template from an array.|
-| [`ChainLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Loader/ChainLoader.md) | Loads templates from other loaders.|
-| [`FilesystemLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Loader/FilesystemLoader.md) | Loads template from the filesystem.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExistsLoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Loader/ExistsLoaderInterface.md) | Adds an exists() method for loaders.|
-| [`LoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Loader/LoaderInterface.md) | Interface all loaders must implement.|
-| [`SourceContextLoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Loader/SourceContextLoaderInterface.md) | Adds a getSourceContext() method for loaders.|
-
-### \Twig\Node
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AutoEscapeNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/AutoEscapeNode.md) | Represents an autoescape node.|
-| [`BlockNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/BlockNode.md) | Represents a block node.|
-| [`BlockReferenceNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/BlockReferenceNode.md) | Represents a block call node.|
-| [`BodyNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/BodyNode.md) | Represents a body node.|
-| [`CheckSecurityCallNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/CheckSecurityCallNode.md) | Represents a node in the AST.|
-| [`CheckSecurityNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/CheckSecurityNode.md) | Represents a node in the AST.|
-| [`CheckToStringNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/CheckToStringNode.md) | Checks if casting an expression to __toString() is allowed by the sandbox.|
-| [`DeprecatedNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/DeprecatedNode.md) | Represents a deprecated node.|
-| [`DoNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/DoNode.md) | Represents a do node.|
-| [`EmbedNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/EmbedNode.md) | Represents an embed node.|
-| [`FlushNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/FlushNode.md) | Represents a flush node.|
-| [`ForLoopNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/ForLoopNode.md) | Internal node used by the for node.|
-| [`ForNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/ForNode.md) | Represents a for node.|
-| [`IfNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/IfNode.md) | Represents an if node.|
-| [`ImportNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/ImportNode.md) | Represents an import node.|
-| [`IncludeNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/IncludeNode.md) | Represents an include node.|
-| [`MacroNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/MacroNode.md) | Represents a macro node.|
-| [`ModuleNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/ModuleNode.md) | Represents a module node.|
-| [`Node`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Node.md) | Represents a node in the AST.|
-| [`PrintNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/PrintNode.md) | Represents a node that outputs an expression.|
-| [`SandboxNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/SandboxNode.md) | Represents a sandbox node.|
-| [`SandboxedPrintNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/SandboxedPrintNode.md) | Adds a check for the __toString() method when the variable is an object and the sandbox is activated.|
-| [`SetNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/SetNode.md) | Represents a set node.|
-| [`SpacelessNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/SpacelessNode.md) | Represents a spaceless node.|
-| [`TextNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/TextNode.md) | Represents a text node.|
-| [`WithNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/WithNode.md) | Represents a nested &quot;with&quot; scope.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`NodeCaptureInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/NodeCaptureInterface.md) | Represents a node that captures any nested displayable nodes.|
-| [`NodeOutputInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/NodeOutputInterface.md) | Represents a displayable node in the AST.|
-
-### \Twig\NodeVisitor
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractNodeVisitor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/NodeVisitor/AbstractNodeVisitor.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
-| [`EscaperNodeVisitor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/NodeVisitor/EscaperNodeVisitor.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
-| [`OptimizerNodeVisitor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/NodeVisitor/OptimizerNodeVisitor.md) | Tries to optimize the AST.|
-| [`SafeAnalysisNodeVisitor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/NodeVisitor/SafeAnalysisNodeVisitor.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
-| [`SandboxNodeVisitor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/NodeVisitor/SandboxNodeVisitor.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`NodeVisitorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/NodeVisitor/NodeVisitorInterface.md) | Interface for node visitor classes.|
-
-### \Twig\Node\Expression
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/AbstractExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`ArrayExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/ArrayExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`ArrowFunctionExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/ArrowFunctionExpression.md) | Represents an arrow function.|
-| [`AssignNameExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/AssignNameExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`BlockReferenceExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/BlockReferenceExpression.md) | Represents a block call node.|
-| [`CallExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/CallExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`ConditionalExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/ConditionalExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`ConstantExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/ConstantExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`FilterExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/FilterExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`FunctionExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/FunctionExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`GetAttrExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/GetAttrExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`MethodCallExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/MethodCallExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`NameExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/NameExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`NullCoalesceExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/NullCoalesceExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`ParentExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/ParentExpression.md) | Represents a parent node.|
-| [`TempNameExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/TempNameExpression.md) | Abstract class for all nodes that represents an expression.|
-| [`TestExpression`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/TestExpression.md) | Abstract class for all nodes that represents an expression.|
-
-### \Twig\Node\Expression\Binary
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/AbstractBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`AddBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/AddBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`AndBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/AndBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`BitwiseAndBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/BitwiseAndBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`BitwiseOrBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/BitwiseOrBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`BitwiseXorBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/BitwiseXorBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`ConcatBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/ConcatBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`DivBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/DivBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`EndsWithBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/EndsWithBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`EqualBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/EqualBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`FloorDivBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/FloorDivBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`GreaterBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/GreaterBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`GreaterEqualBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/GreaterEqualBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`InBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/InBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`LessBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/LessBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`LessEqualBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/LessEqualBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`MatchesBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/MatchesBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`ModBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/ModBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`MulBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/MulBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`NotEqualBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/NotEqualBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`NotInBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/NotInBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`OrBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/OrBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`PowerBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/PowerBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`RangeBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/RangeBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`StartsWithBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/StartsWithBinary.md) | Abstract class for all nodes that represents an expression.|
-| [`SubBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Binary/SubBinary.md) | Abstract class for all nodes that represents an expression.|
-
-### \Twig\Node\Expression\Filter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DefaultFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Filter/DefaultFilter.md) | Returns the value or the default value when it is undefined or empty.|
-
-### \Twig\Node\Expression\Test
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConstantTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Test/ConstantTest.md) | Checks if a variable is the exact same value as a constant.|
-| [`DefinedTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Test/DefinedTest.md) | Checks if a variable is defined in the current context.|
-| [`DivisiblebyTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Test/DivisiblebyTest.md) | Checks if a variable is divisible by a number.|
-| [`EvenTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Test/EvenTest.md) | Checks if a number is even.|
-| [`NullTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Test/NullTest.md) | Checks that a variable is null.|
-| [`OddTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Test/OddTest.md) | Checks if a number is odd.|
-| [`SameasTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Test/SameasTest.md) | Checks if a variable is the same as another one (=== in PHP).|
-
-### \Twig\Node\Expression\Unary
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractUnary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Unary/AbstractUnary.md) | Abstract class for all nodes that represents an expression.|
-| [`NegUnary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Unary/NegUnary.md) | Abstract class for all nodes that represents an expression.|
-| [`NotUnary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Unary/NotUnary.md) | Abstract class for all nodes that represents an expression.|
-| [`PosUnary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Node/Expression/Unary/PosUnary.md) | Abstract class for all nodes that represents an expression.|
-
-### \Twig\Profiler
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Profile`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Profiler/Profile.md) | |
-
-### \Twig\Profiler\Dumper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BaseDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Profiler/Dumper/BaseDumper.md) | |
-| [`BlackfireDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Profiler/Dumper/BlackfireDumper.md) | |
-| [`HtmlDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Profiler/Dumper/HtmlDumper.md) | |
-| [`TextDumper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Profiler/Dumper/TextDumper.md) | |
-
-### \Twig\Profiler\Node
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`EnterProfileNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Profiler/Node/EnterProfileNode.md) | Represents a profile enter node.|
-| [`LeaveProfileNode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Profiler/Node/LeaveProfileNode.md) | Represents a profile leave node.|
-
-### \Twig\Profiler\NodeVisitor
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ProfilerNodeVisitor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Profiler/NodeVisitor/ProfilerNodeVisitor.md) | Used to make node visitors compatible with Twig 1.x and 2.x.|
-
-### \Twig\RuntimeLoader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ContainerRuntimeLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/RuntimeLoader/ContainerRuntimeLoader.md) | Lazily loads Twig runtime implementations from a PSR-11 container.|
-| [`FactoryRuntimeLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/RuntimeLoader/FactoryRuntimeLoader.md) | Lazy loads the runtime implementations for a Twig element.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`RuntimeLoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/RuntimeLoader/RuntimeLoaderInterface.md) | Creates runtime implementations for Twig elements (filters/functions/tests).|
-
-### \Twig\Sandbox
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`SecurityError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Sandbox/SecurityError.md) | Exception thrown when a security error occurs at runtime.|
-| [`SecurityNotAllowedFilterError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Sandbox/SecurityNotAllowedFilterError.md) | Exception thrown when a not allowed filter is used in a template.|
-| [`SecurityNotAllowedFunctionError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Sandbox/SecurityNotAllowedFunctionError.md) | Exception thrown when a not allowed function is used in a template.|
-| [`SecurityNotAllowedMethodError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Sandbox/SecurityNotAllowedMethodError.md) | Exception thrown when a not allowed class method is used in a template.|
-| [`SecurityNotAllowedPropertyError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Sandbox/SecurityNotAllowedPropertyError.md) | Exception thrown when a not allowed class property is used in a template.|
-| [`SecurityNotAllowedTagError`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Sandbox/SecurityNotAllowedTagError.md) | Exception thrown when a not allowed tag is used in a template.|
-| [`SecurityPolicy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Sandbox/SecurityPolicy.md) | Represents a security policy which need to be enforced when sandbox mode is enabled.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`SecurityPolicyInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Sandbox/SecurityPolicyInterface.md) | Interface that all security policy classes must implements.|
-
-### \Twig\Test
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`IntegrationTestCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Test/IntegrationTestCase.md) | Integration test helper.|
-| [`NodeTestCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Test/NodeTestCase.md) | |
-
-### \Twig\TokenParser
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/AbstractTokenParser.md) | Base class for all token parsers.|
-| [`ApplyTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/ApplyTokenParser.md) | Applies filters on a section of a template.|
-| [`AutoEscapeTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/AutoEscapeTokenParser.md) | Marks a section of a template to be escaped or not.|
-| [`BlockTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/BlockTokenParser.md) | Marks a section of a template as being reusable.|
-| [`DeprecatedTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/DeprecatedTokenParser.md) | Deprecates a section of a template.|
-| [`DoTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/DoTokenParser.md) | Evaluates an expression, discarding the returned value.|
-| [`EmbedTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/EmbedTokenParser.md) | Embeds a template.|
-| [`ExtendsTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/ExtendsTokenParser.md) | Extends a template by another one.|
-| [`FilterTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/FilterTokenParser.md) | Filters a section of a template by applying filters.|
-| [`FlushTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/FlushTokenParser.md) | Flushes the output to the client.|
-| [`ForTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/ForTokenParser.md) | Loops over each item of a sequence.|
-| [`FromTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/FromTokenParser.md) | Imports macros.|
-| [`IfTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/IfTokenParser.md) | Tests a condition.|
-| [`ImportTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/ImportTokenParser.md) | Imports macros.|
-| [`IncludeTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/IncludeTokenParser.md) | Includes a template.|
-| [`MacroTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/MacroTokenParser.md) | Defines a macro.|
-| [`SandboxTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/SandboxTokenParser.md) | Marks a section of a template as untrusted code that must be evaluated in the sandbox mode.|
-| [`SetTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/SetTokenParser.md) | Defines a variable.|
-| [`SpacelessTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/SpacelessTokenParser.md) | Remove whitespaces between HTML tags.|
-| [`UseTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/UseTokenParser.md) | Imports blocks defined in another template into the current template.|
-| [`WithTokenParser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/WithTokenParser.md) | Creates a nested scope.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`TokenParserInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/TokenParser/TokenParserInterface.md) | Interface implemented by token parsers.|
-
-### \Twig\Util
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DeprecationCollector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Util/DeprecationCollector.md) | |
-| [`TemplateDirIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Twig/Util/TemplateDirIterator.md) | |
-
-### \Webmozart\Assert
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Assert`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Webmozart/Assert/Assert.md) | Efficient assertions to validate the input/output of your methods.|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Webmozart/Assert/InvalidArgumentException.md) | |
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`Mixin`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Webmozart/Assert/Mixin.md) | This trait provides nurllOr*, all* and allNullOr* variants of assertion base methods.|
-
-### \ZendBench\Stdlib
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExtractPriorityQueue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/ZendBench/Stdlib/ExtractPriorityQueue.md) | |
-| [`InsertPriorityQueue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/ZendBench/Stdlib/InsertPriorityQueue.md) | |
-| [`RemovePriorityQueue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/ZendBench/Stdlib/RemovePriorityQueue.md) | |
-
-### \Zend\Cache
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`PatternFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/PatternFactory.md) | |
-| [`PatternPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/PatternPluginManager.md) | Plugin manager implementation for cache pattern adapters|
-| [`StorageFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/StorageFactory.md) | |
-
-### \Zend\Cache\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BadMethodCallException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/BadMethodCallException.md) | |
-| [`ExtensionNotLoadedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/ExtensionNotLoadedException.md) | |
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/InvalidArgumentException.md) | |
-| [`LogicException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/LogicException.md) | |
-| [`MissingDependencyException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/MissingDependencyException.md) | |
-| [`MissingKeyException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/MissingKeyException.md) | |
-| [`OutOfSpaceException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/OutOfSpaceException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/RuntimeException.md) | |
-| [`UnexpectedValueException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/UnexpectedValueException.md) | |
-| [`UnsupportedMethodCallException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/UnsupportedMethodCallException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Exception/ExceptionInterface.md) | |
-
-### \Zend\Cache\Pattern
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractPattern`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Pattern/AbstractPattern.md) | |
-| [`CallbackCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Pattern/CallbackCache.md) | |
-| [`CaptureCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Pattern/CaptureCache.md) | |
-| [`ClassCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Pattern/ClassCache.md) | |
-| [`ObjectCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Pattern/ObjectCache.md) | |
-| [`OutputCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Pattern/OutputCache.md) | |
-| [`PatternOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Pattern/PatternOptions.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`PatternInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Pattern/PatternInterface.md) | |
-
-### \Zend\Cache\Service
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`StorageCacheAbstractServiceFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Service/StorageCacheAbstractServiceFactory.md) | Storage cache factory for multiple caches.|
-| [`StorageCacheFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Service/StorageCacheFactory.md) | Storage cache factory.|
-
-### \Zend\Cache\Storage
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AdapterPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/AdapterPluginManager.md) | Plugin manager implementation for cache storage adapters|
-| [`Capabilities`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Capabilities.md) | |
-| [`Event`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Event.md) | Representation of an event|
-| [`ExceptionEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/ExceptionEvent.md) | Representation of an event|
-| [`PluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/PluginManager.md) | Plugin manager implementation for cache plugins|
-| [`PostEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/PostEvent.md) | Representation of an event|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`AvailableSpaceCapableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/AvailableSpaceCapableInterface.md) | |
-| [`ClearByNamespaceInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/ClearByNamespaceInterface.md) | |
-| [`ClearByPrefixInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/ClearByPrefixInterface.md) | |
-| [`ClearExpiredInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/ClearExpiredInterface.md) | |
-| [`FlushableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/FlushableInterface.md) | |
-| [`IterableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/IterableInterface.md) | |
-| [`IteratorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/IteratorInterface.md) | |
-| [`OptimizableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/OptimizableInterface.md) | |
-| [`StorageInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/StorageInterface.md) | |
-| [`TaggableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/TaggableInterface.md) | |
-| [`TotalSpaceCapableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/TotalSpaceCapableInterface.md) | |
-
-### \Zend\Cache\Storage\Adapter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/AbstractAdapter.md) | |
-| [`AbstractZendServer`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/AbstractZendServer.md) | |
-| [`AdapterOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/AdapterOptions.md) | Unless otherwise marked, all options in this class affect all adapters.|
-| [`Apc`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/Apc.md) | |
-| [`ApcIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/ApcIterator.md) | |
-| [`ApcOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/ApcOptions.md) | These are options specific to the APC adapter|
-| [`BlackHole`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/BlackHole.md) | |
-| [`Dba`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/Dba.md) | |
-| [`DbaIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/DbaIterator.md) | |
-| [`DbaOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/DbaOptions.md) | These are options specific to the APC adapter|
-| [`Filesystem`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/Filesystem.md) | |
-| [`FilesystemIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/FilesystemIterator.md) | |
-| [`FilesystemOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/FilesystemOptions.md) | These are options specific to the Filesystem adapter|
-| [`KeyListIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/KeyListIterator.md) | |
-| [`Memcache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/Memcache.md) | |
-| [`MemcacheOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/MemcacheOptions.md) | These are options specific to the Memcache adapter|
-| [`MemcacheResourceManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/MemcacheResourceManager.md) | This is a resource manager for memcache|
-| [`Memcached`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/Memcached.md) | |
-| [`MemcachedOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/MemcachedOptions.md) | These are options specific to the Memcached adapter|
-| [`MemcachedResourceManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/MemcachedResourceManager.md) | This is a resource manager for memcached|
-| [`Memory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/Memory.md) | |
-| [`MemoryOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/MemoryOptions.md) | These are options specific to the APC adapter|
-| [`MongoDb`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/MongoDb.md) | |
-| [`MongoDbOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/MongoDbOptions.md) | Unless otherwise marked, all options in this class affect all adapters.|
-| [`MongoDbResourceManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/MongoDbResourceManager.md) | |
-| [`Redis`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/Redis.md) | |
-| [`RedisOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/RedisOptions.md) | Unless otherwise marked, all options in this class affect all adapters.|
-| [`RedisResourceManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/RedisResourceManager.md) | This is a resource manager for redis|
-| [`Session`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/Session.md) | |
-| [`SessionOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/SessionOptions.md) | These are options specific to the APC adapter|
-| [`WinCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/WinCache.md) | |
-| [`WinCacheOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/WinCacheOptions.md) | These are options specific to the APC adapter|
-| [`XCache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/XCache.md) | |
-| [`XCacheOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/XCacheOptions.md) | These are options specific to the XCache adapter|
-| [`ZendServerDisk`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/ZendServerDisk.md) | |
-| [`ZendServerShm`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Adapter/ZendServerShm.md) | |
-
-### \Zend\Cache\Storage\Plugin
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractPlugin`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Plugin/AbstractPlugin.md) | Abstract aggregate listener|
-| [`ClearExpiredByFactor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Plugin/ClearExpiredByFactor.md) | Abstract aggregate listener|
-| [`ExceptionHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Plugin/ExceptionHandler.md) | Abstract aggregate listener|
-| [`IgnoreUserAbort`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Plugin/IgnoreUserAbort.md) | Abstract aggregate listener|
-| [`OptimizeByFactor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Plugin/OptimizeByFactor.md) | Abstract aggregate listener|
-| [`PluginOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Plugin/PluginOptions.md) | |
-| [`Serializer`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Plugin/Serializer.md) | Abstract aggregate listener|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`PluginInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Cache/Storage/Plugin/PluginInterface.md) | Interface for self-registering event listeners.|
-
-### \Zend\Config
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractConfigFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/AbstractConfigFactory.md) | Class AbstractConfigFactory|
-| [`Config`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Config.md) | Provides a property based interface to an array.|
-| [`Factory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Factory.md) | |
-| [`ReaderPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/ReaderPluginManager.md) | ServiceManager implementation for managing plugins|
-| [`WriterPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/WriterPluginManager.md) | ServiceManager implementation for managing plugins|
-
-### \Zend\Config\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Exception/InvalidArgumentException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Exception/RuntimeException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Exception/ExceptionInterface.md) | |
-
-### \Zend\Config\Processor
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Constant`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Processor/Constant.md) | |
-| [`Filter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Processor/Filter.md) | |
-| [`Queue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Processor/Queue.md) | Re-usable, serializable priority queue implementation|
-| [`Token`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Processor/Token.md) | |
-| [`Translator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Processor/Translator.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ProcessorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Processor/ProcessorInterface.md) | |
-
-### \Zend\Config\Reader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Ini`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Reader/Ini.md) | INI config reader.|
-| [`JavaProperties`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Reader/JavaProperties.md) | Java-style properties config reader.|
-| [`Json`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Reader/Json.md) | JSON config reader.|
-| [`Xml`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Reader/Xml.md) | XML config reader.|
-| [`Yaml`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Reader/Yaml.md) | YAML config reader.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ReaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Reader/ReaderInterface.md) | |
-
-### \Zend\Config\Writer
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractWriter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Writer/AbstractWriter.md) | |
-| [`Ini`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Writer/Ini.md) | |
-| [`Json`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Writer/Json.md) | |
-| [`PhpArray`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Writer/PhpArray.md) | |
-| [`Xml`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Writer/Xml.md) | |
-| [`Yaml`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Writer/Yaml.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`WriterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Config/Writer/WriterInterface.md) | |
-
-### \Zend\EventManager
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractListenerAggregate`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/AbstractListenerAggregate.md) | Abstract aggregate listener|
-| [`Event`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/Event.md) | Representation of an event|
-| [`EventManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/EventManager.md) | Event manager: notification system|
-| [`FilterChain`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/FilterChain.md) | FilterChain: intercepting filter manager|
-| [`GlobalEventManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/GlobalEventManager.md) | Event manager: notification system|
-| [`ResponseCollection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/ResponseCollection.md) | Collection of signal handler return values|
-| [`SharedEventManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/SharedEventManager.md) | Shared/contextual EventManager|
-| [`StaticEventManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/StaticEventManager.md) | Static version of EventManager|
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`EventManagerAwareTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/EventManagerAwareTrait.md) | A trait for objects that provide events.|
-| [`ListenerAggregateTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/ListenerAggregateTrait.md) | Provides logic to easily create aggregate listeners, without worrying about<br />manually detaching events|
-| [`ProvidesEvents`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/ProvidesEvents.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`EventInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/EventInterface.md) | Representation of an event|
-| [`EventManagerAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/EventManagerAwareInterface.md) | Interface to automate setter injection for an EventManager instance|
-| [`EventManagerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/EventManagerInterface.md) | Interface for messengers|
-| [`EventsCapableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/EventsCapableInterface.md) | Interface providing events that can be attached, detached and triggered.|
-| [`ListenerAggregateInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/ListenerAggregateInterface.md) | Interface for self-registering event listeners.|
-| [`SharedEventAggregateAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/SharedEventAggregateAwareInterface.md) | Interface for allowing attachment of shared aggregate listeners.|
-| [`SharedEventManagerAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/SharedEventManagerAwareInterface.md) | Interface to automate setter injection for a SharedEventManagerInterface instance|
-| [`SharedEventManagerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/SharedEventManagerInterface.md) | Interface for shared event listener collections|
-| [`SharedEventsCapableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/SharedEventsCapableInterface.md) | Interface indicating that an object composes or can compose a<br />SharedEventManagerInterface instance.|
-| [`SharedListenerAggregateInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/SharedListenerAggregateInterface.md) | Interface for self-registering event listeners.|
-
-### \Zend\EventManager\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DomainException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/Exception/DomainException.md) | |
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/Exception/InvalidArgumentException.md) | Invalid argument exception|
-| [`InvalidCallbackException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/Exception/InvalidCallbackException.md) | Invalid callback exception|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/Exception/ExceptionInterface.md) | Base exception interface|
-
-### \Zend\EventManager\Filter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FilterIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/Filter/FilterIterator.md) | Specialized priority queue implementation for use with an intercepting<br />filter chain.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`FilterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/Filter/FilterInterface.md) | Interface for intercepting filter chains|
-
-### \Zend\EventManager\Test
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`EventListenerIntrospectionTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/EventManager/Test/EventListenerIntrospectionTrait.md) | Trait providing utility methods and assertions for use in PHPUnit test cases.|
-
-### \Zend\Filter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractDateDropdown`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/AbstractDateDropdown.md) | |
-| [`AbstractFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/AbstractFilter.md) | |
-| [`AbstractUnicode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/AbstractUnicode.md) | |
-| [`BaseName`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/BaseName.md) | |
-| [`Blacklist`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Blacklist.md) | |
-| [`Boolean`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Boolean.md) | |
-| [`Callback`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Callback.md) | |
-| [`Compress`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress.md) | Compresses a given string|
-| [`DataUnitFormatter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/DataUnitFormatter.md) | |
-| [`DateSelect`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/DateSelect.md) | |
-| [`DateTimeFormatter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/DateTimeFormatter.md) | |
-| [`DateTimeSelect`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/DateTimeSelect.md) | |
-| [`Decompress`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Decompress.md) | Decompresses a given string|
-| [`Decrypt`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Decrypt.md) | Decrypts a given string|
-| [`Digits`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Digits.md) | |
-| [`Dir`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Dir.md) | |
-| [`Encrypt`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Encrypt.md) | Encrypts a given string|
-| [`FilterChain`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/FilterChain.md) | |
-| [`FilterPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/FilterPluginManager.md) | Plugin manager implementation for the filter chain.|
-| [`HtmlEntities`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/HtmlEntities.md) | |
-| [`Inflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Inflector.md) | Filter chain for string inflection|
-| [`Int`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Int.md) | Stub class for backwards compatibility.|
-| [`MonthSelect`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/MonthSelect.md) | |
-| [`Null`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Null.md) | Stub class for backwards compatibility.|
-| [`PregReplace`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/PregReplace.md) | |
-| [`RealPath`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/RealPath.md) | |
-| [`StaticFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/StaticFilter.md) | |
-| [`StringToLower`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/StringToLower.md) | |
-| [`StringToUpper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/StringToUpper.md) | |
-| [`StringTrim`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/StringTrim.md) | |
-| [`StripNewlines`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/StripNewlines.md) | |
-| [`StripTags`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/StripTags.md) | |
-| [`ToInt`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/ToInt.md) | |
-| [`ToNull`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/ToNull.md) | |
-| [`UpperCaseWords`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/UpperCaseWords.md) | |
-| [`UriNormalize`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/UriNormalize.md) | |
-| [`Whitelist`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Whitelist.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`FilterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/FilterInterface.md) | |
-
-### \Zend\Filter\Compress
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractCompressionAlgorithm`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/AbstractCompressionAlgorithm.md) | Abstract compression adapter|
-| [`Bz2`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/Bz2.md) | Compression adapter for Bz2|
-| [`Gz`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/Gz.md) | Compression adapter for Gzip (ZLib)|
-| [`Lzf`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/Lzf.md) | Compression adapter for Lzf|
-| [`Rar`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/Rar.md) | Compression adapter for Rar|
-| [`Snappy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/Snappy.md) | Compression adapter for php snappy (http://code.google.com/p/php-snappy/)|
-| [`Tar`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/Tar.md) | Compression adapter for Tar|
-| [`Zip`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/Zip.md) | Compression adapter for zip|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`CompressionAlgorithmInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Compress/CompressionAlgorithmInterface.md) | Compression interface|
-
-### \Zend\Filter\Encrypt
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BlockCipher`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Encrypt/BlockCipher.md) | Encryption adapter for Zend\Crypt\BlockCipher|
-| [`Openssl`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Encrypt/Openssl.md) | Encryption adapter for openssl|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`EncryptionAlgorithmInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Encrypt/EncryptionAlgorithmInterface.md) | Encryption interface|
-
-### \Zend\Filter\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BadMethodCallException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Exception/BadMethodCallException.md) | |
-| [`DomainException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Exception/DomainException.md) | |
-| [`ExtensionNotLoadedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Exception/ExtensionNotLoadedException.md) | |
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Exception/InvalidArgumentException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Exception/RuntimeException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Exception/ExceptionInterface.md) | |
-
-### \Zend\Filter\File
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Decrypt`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/File/Decrypt.md) | Decrypts a given file and stores the decrypted file content|
-| [`Encrypt`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/File/Encrypt.md) | Encrypts a given file and stores the encrypted file content|
-| [`LowerCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/File/LowerCase.md) | |
-| [`Rename`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/File/Rename.md) | |
-| [`RenameUpload`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/File/RenameUpload.md) | |
-| [`UpperCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/File/UpperCase.md) | |
-
-### \Zend\Filter\Word
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractSeparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/AbstractSeparator.md) | |
-| [`CamelCaseToDash`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/CamelCaseToDash.md) | |
-| [`CamelCaseToSeparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/CamelCaseToSeparator.md) | |
-| [`CamelCaseToUnderscore`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/CamelCaseToUnderscore.md) | |
-| [`DashToCamelCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/DashToCamelCase.md) | |
-| [`DashToSeparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/DashToSeparator.md) | |
-| [`DashToUnderscore`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/DashToUnderscore.md) | |
-| [`SeparatorToCamelCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/SeparatorToCamelCase.md) | |
-| [`SeparatorToDash`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/SeparatorToDash.md) | |
-| [`SeparatorToSeparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/SeparatorToSeparator.md) | |
-| [`UnderscoreToCamelCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/UnderscoreToCamelCase.md) | |
-| [`UnderscoreToDash`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/UnderscoreToDash.md) | |
-| [`UnderscoreToSeparator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/UnderscoreToSeparator.md) | |
-| [`UnderscoreToStudlyCase`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/UnderscoreToStudlyCase.md) | |
-
-### \Zend\Filter\Word\Service
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`SeparatorToSeparatorFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Filter/Word/Service/SeparatorToSeparatorFactory.md) | |
-
-### \Zend\Hydrator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractHydrator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/AbstractHydrator.md) | |
-| [`ArraySerializable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/ArraySerializable.md) | |
-| [`ClassMethods`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/ClassMethods.md) | |
-| [`DelegatingHydrator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/DelegatingHydrator.md) | |
-| [`DelegatingHydratorFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/DelegatingHydratorFactory.md) | |
-| [`HydratorPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/HydratorPluginManager.md) | Plugin manager implementation for hydrators.|
-| [`ObjectProperty`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/ObjectProperty.md) | |
-| [`Reflection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Reflection.md) | |
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`HydratorAwareTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/HydratorAwareTrait.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExtractionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/ExtractionInterface.md) | |
-| [`FilterEnabledInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/FilterEnabledInterface.md) | |
-| [`HydrationInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/HydrationInterface.md) | |
-| [`HydratorAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/HydratorAwareInterface.md) | |
-| [`HydratorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/HydratorInterface.md) | |
-| [`HydratorOptionsInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/HydratorOptionsInterface.md) | |
-| [`NamingStrategyEnabledInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/NamingStrategyEnabledInterface.md) | |
-| [`StrategyEnabledInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/StrategyEnabledInterface.md) | |
-
-### \Zend\Hydrator\Aggregate
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AggregateHydrator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Aggregate/AggregateHydrator.md) | Aggregate hydrator that composes multiple hydrators via events|
-| [`ExtractEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Aggregate/ExtractEvent.md) | Event triggered when the {@see AggregateHydrator} extracts<br />data from an object|
-| [`HydrateEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Aggregate/HydrateEvent.md) | Event triggered when the {@see AggregateHydrator} hydrates<br />data into an object|
-| [`HydratorListener`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Aggregate/HydratorListener.md) | Aggregate listener wrapping around a hydrator.|
-
-### \Zend\Hydrator\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BadMethodCallException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Exception/BadMethodCallException.md) | Bad method call exception|
-| [`DomainException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Exception/DomainException.md) | Domain exception|
-| [`ExtensionNotLoadedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Exception/ExtensionNotLoadedException.md) | Extension not loaded exception|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Exception/InvalidArgumentException.md) | Invalid Argument Exception|
-| [`InvalidCallbackException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Exception/InvalidCallbackException.md) | Invalid callback exception|
-| [`LogicException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Exception/LogicException.md) | Logic exception|
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Exception/RuntimeException.md) | Runtime exception|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Exception/ExceptionInterface.md) | Exception marker interface|
-
-### \Zend\Hydrator\Filter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FilterComposite`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/FilterComposite.md) | |
-| [`GetFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/GetFilter.md) | |
-| [`HasFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/HasFilter.md) | |
-| [`IsFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/IsFilter.md) | |
-| [`MethodMatchFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/MethodMatchFilter.md) | |
-| [`NumberOfParameterFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/NumberOfParameterFilter.md) | |
-| [`OptionalParametersFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/OptionalParametersFilter.md) | Filter that includes methods which have no parameters or only optional parameters|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`FilterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/FilterInterface.md) | |
-| [`FilterProviderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Filter/FilterProviderInterface.md) | |
-
-### \Zend\Hydrator\Iterator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`HydratingArrayIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Iterator/HydratingArrayIterator.md) | |
-| [`HydratingIteratorIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Iterator/HydratingIteratorIterator.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`HydratingIteratorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Iterator/HydratingIteratorInterface.md) | |
-
-### \Zend\Hydrator\NamingStrategy
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayMapNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/NamingStrategy/ArrayMapNamingStrategy.md) | |
-| [`CompositeNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/NamingStrategy/CompositeNamingStrategy.md) | |
-| [`IdentityNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/NamingStrategy/IdentityNamingStrategy.md) | |
-| [`MapNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/NamingStrategy/MapNamingStrategy.md) | |
-| [`UnderscoreNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/NamingStrategy/UnderscoreNamingStrategy.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`NamingStrategyInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/NamingStrategy/NamingStrategyInterface.md) | Allow property extraction / hydration for hydrator|
-
-### \Zend\Hydrator\Strategy
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BooleanStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/BooleanStrategy.md) | This Strategy extracts and hydrates int and string values to Boolean values|
-| [`ClosureStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/ClosureStrategy.md) | |
-| [`DateTimeFormatterStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/DateTimeFormatterStrategy.md) | |
-| [`DefaultStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/DefaultStrategy.md) | |
-| [`ExplodeStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/ExplodeStrategy.md) | |
-| [`SerializableStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/SerializableStrategy.md) | |
-| [`StrategyChain`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/StrategyChain.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`StrategyInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/StrategyInterface.md) | |
-
-### \Zend\Hydrator\Strategy\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/Exception/InvalidArgumentException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Hydrator/Strategy/Exception/ExceptionInterface.md) | |
-
-### \Zend\I18n\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExtensionNotLoadedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Exception/ExtensionNotLoadedException.md) | |
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Exception/InvalidArgumentException.md) | |
-| [`OutOfBoundsException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Exception/OutOfBoundsException.md) | |
-| [`ParseException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Exception/ParseException.md) | |
-| [`RangeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Exception/RangeException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Exception/RuntimeException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Exception/ExceptionInterface.md) | |
-
-### \Zend\I18n\Filter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractLocale`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Filter/AbstractLocale.md) | |
-| [`Alnum`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Filter/Alnum.md) | |
-| [`Alpha`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Filter/Alpha.md) | |
-| [`NumberFormat`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Filter/NumberFormat.md) | |
-| [`NumberParse`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Filter/NumberParse.md) | |
-
-### \Zend\I18n\Translator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`LoaderPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/LoaderPluginManager.md) | Plugin manager implementation for translation loaders.|
-| [`TextDomain`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/TextDomain.md) | Text domain.|
-| [`Translator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Translator.md) | Translator.|
-| [`TranslatorServiceFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/TranslatorServiceFactory.md) | Translator.|
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`TranslatorAwareTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/TranslatorAwareTrait.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`TranslatorAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/TranslatorAwareInterface.md) | |
-| [`TranslatorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/TranslatorInterface.md) | Translator interface.|
-
-### \Zend\I18n\Translator\Loader
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractFileLoader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Loader/AbstractFileLoader.md) | Abstract file loader implementation; provides facilities around resolving<br />files via the include_path.|
-| [`Gettext`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Loader/Gettext.md) | Gettext loader.|
-| [`Ini`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Loader/Ini.md) | PHP INI format loader.|
-| [`PhpArray`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Loader/PhpArray.md) | PHP array loader.|
-| [`PhpMemoryArray`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Loader/PhpMemoryArray.md) | PHP Memory array loader.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`FileLoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Loader/FileLoaderInterface.md) | File loader interface.|
-| [`RemoteLoaderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Loader/RemoteLoaderInterface.md) | Remote loader interface.|
-
-### \Zend\I18n\Translator\Plural
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Parser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Plural/Parser.md) | Plural rule parser.|
-| [`Rule`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Plural/Rule.md) | Plural rule evaluator.|
-| [`Symbol`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Translator/Plural/Symbol.md) | Parser symbol.|
-
-### \Zend\I18n\Validator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Alnum`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/Alnum.md) | |
-| [`Alpha`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/Alpha.md) | |
-| [`DateTime`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/DateTime.md) | |
-| [`Float`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/Float.md) | Stub class for backwards compatibility.|
-| [`Int`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/Int.md) | Stub class for backwards compatibility.|
-| [`IsFloat`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/IsFloat.md) | |
-| [`IsInt`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/IsInt.md) | |
-| [`PhoneNumber`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/PhoneNumber.md) | |
-| [`PostCode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/Validator/PostCode.md) | |
-
-### \Zend\I18n\View
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`HelperConfig`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/View/HelperConfig.md) | Service manager configuration for i18n view helpers.|
-
-### \Zend\I18n\View\Helper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractTranslatorHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/View/Helper/AbstractTranslatorHelper.md) | |
-| [`CurrencyFormat`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/View/Helper/CurrencyFormat.md) | View helper for formatting currency.|
-| [`DateFormat`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/View/Helper/DateFormat.md) | View helper for formatting dates.|
-| [`NumberFormat`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/View/Helper/NumberFormat.md) | View helper for formatting dates.|
-| [`Plural`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/View/Helper/Plural.md) | Helper for rendering text based on a count number (like the I18n plural translation helper, but when translation<br />is not needed).|
-| [`Translate`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/View/Helper/Translate.md) | View helper for translating messages.|
-| [`TranslatePlural`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/I18n/View/Helper/TranslatePlural.md) | View helper for translating plural messages.|
-
-### \Zend\Json
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Decoder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Decoder.md) | Decode JSON encoded string to PHP variable constructs|
-| [`Encoder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Encoder.md) | Encode PHP constructs to JSON|
-| [`Expr`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Expr.md) | Class for Zend\Json\Json encode method.|
-| [`Json`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Json.md) | Class for encoding to and decoding from JSON.|
-
-### \Zend\Json\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BadMethodCallException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Exception/BadMethodCallException.md) | |
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Exception/InvalidArgumentException.md) | |
-| [`RecursionException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Exception/RecursionException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Exception/RuntimeException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Exception/ExceptionInterface.md) | |
-
-### \Zend\Json\Server
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Cache`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Cache.md) | Zend\Json\Server\Cache: cache Zend\Json\Server\Server server definition and SMD|
-| [`Client`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Client.md) | |
-| [`Error`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Error.md) | |
-| [`Request`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Request.md) | |
-| [`Response`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Response.md) | |
-| [`Server`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Server.md) | |
-| [`Smd`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Smd.md) | |
-
-### \Zend\Json\Server\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ErrorException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Exception/ErrorException.md) | Thrown by Zend\Json\Server\Client when a JSON-RPC fault response is returned.|
-| [`HttpException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Exception/HttpException.md) | Thrown by Zend\Json\Server\Client when an HTTP error occurs during an<br />JSON-RPC method call.|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Exception/InvalidArgumentException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Exception/RuntimeException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Exception/ExceptionInterface.md) | |
-
-### \Zend\Json\Server\Request
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Http`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Request/Http.md) | |
-
-### \Zend\Json\Server\Response
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Http`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Response/Http.md) | |
-
-### \Zend\Json\Server\Smd
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Service`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Json/Server/Smd/Service.md) | Create Service Mapping Description for a method|
-
-### \Zend\Math
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Rand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/Rand.md) | Pseudorandom number generator (PRNG)|
-
-### \Zend\Math\BigInteger
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AdapterPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/AdapterPluginManager.md) | Plugin manager implementation for BigInteger adapters.|
-| [`BigInteger`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/BigInteger.md) | |
-
-### \Zend\Math\BigInteger\Adapter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Bcmath`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/Adapter/Bcmath.md) | Bcmath extension adapter|
-| [`Gmp`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/Adapter/Gmp.md) | GMP extension adapter|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`AdapterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/Adapter/AdapterInterface.md) | |
-
-### \Zend\Math\BigInteger\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DivisionByZeroException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/Exception/DivisionByZeroException.md) | Division by zero exception|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/Exception/InvalidArgumentException.md) | Invalid argument exception|
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/Exception/RuntimeException.md) | Runtime exception|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/BigInteger/Exception/ExceptionInterface.md) | Invalid argument exception|
-
-### \Zend\Math\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DomainException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/Exception/DomainException.md) | Invalid argument exception|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/Exception/InvalidArgumentException.md) | Invalid argument exception|
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/Exception/RuntimeException.md) | Runtime argument exception|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/Exception/ExceptionInterface.md) | |
-
-### \Zend\Math\Source
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`HashTiming`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Math/Source/HashTiming.md) | Author:<br />George Argyros &lt;argyros.george@gmail.com&gt;|
-
-### \Zend\Serializer
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AdapterPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/AdapterPluginManager.md) | Plugin manager implementation for serializer adapters.|
-| [`Serializer`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Serializer.md) | |
-
-### \Zend\Serializer\Adapter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractAdapter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/AbstractAdapter.md) | |
-| [`AdapterOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/AdapterOptions.md) | |
-| [`IgBinary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/IgBinary.md) | |
-| [`Json`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/Json.md) | |
-| [`JsonOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/JsonOptions.md) | |
-| [`MsgPack`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/MsgPack.md) | |
-| [`PhpCode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/PhpCode.md) | |
-| [`PhpSerialize`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/PhpSerialize.md) | |
-| [`PythonPickle`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/PythonPickle.md) | |
-| [`PythonPickleOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/PythonPickleOptions.md) | |
-| [`Wddx`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/Wddx.md) | |
-| [`WddxOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/WddxOptions.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`AdapterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Adapter/AdapterInterface.md) | |
-
-### \Zend\Serializer\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExtensionNotLoadedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Exception/ExtensionNotLoadedException.md) | |
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Exception/InvalidArgumentException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Exception/RuntimeException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Serializer/Exception/ExceptionInterface.md) | |
-
-### \Zend\ServiceManager
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/AbstractPluginManager.md) | ServiceManager implementation for managing plugins|
-| [`Config`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Config.md) | |
-| [`ServiceManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/ServiceManager.md) | |
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`MutableCreationOptionsTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/MutableCreationOptionsTrait.md) | Trait for MutableCreationOptions Factories|
-| [`ServiceLocatorAwareTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/ServiceLocatorAwareTrait.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`AbstractFactoryInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/AbstractFactoryInterface.md) | |
-| [`ConfigInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/ConfigInterface.md) | |
-| [`DelegatorFactoryInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/DelegatorFactoryInterface.md) | Interface for factories that can create delegates for services|
-| [`FactoryInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/FactoryInterface.md) | |
-| [`InitializerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/InitializerInterface.md) | |
-| [`MutableCreationOptionsInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/MutableCreationOptionsInterface.md) | |
-| [`ServiceLocatorAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/ServiceLocatorAwareInterface.md) | |
-| [`ServiceLocatorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/ServiceLocatorInterface.md) | Service locator interface|
-| [`ServiceManagerAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/ServiceManagerAwareInterface.md) | |
-
-### \Zend\ServiceManager\Di
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DiAbstractServiceFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Di/DiAbstractServiceFactory.md) | |
-| [`DiInstanceManagerProxy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Di/DiInstanceManagerProxy.md) | |
-| [`DiServiceFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Di/DiServiceFactory.md) | |
-| [`DiServiceInitializer`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Di/DiServiceInitializer.md) | |
-
-### \Zend\ServiceManager\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CircularDependencyFoundException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/CircularDependencyFoundException.md) | |
-| [`CircularReferenceException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/CircularReferenceException.md) | |
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/InvalidArgumentException.md) | |
-| [`InvalidServiceNameException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/InvalidServiceNameException.md) | |
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/RuntimeException.md) | |
-| [`ServiceLocatorUsageException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/ServiceLocatorUsageException.md) | |
-| [`ServiceNotCreatedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/ServiceNotCreatedException.md) | |
-| [`ServiceNotFoundException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/ServiceNotFoundException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Exception/ExceptionInterface.md) | |
-
-### \Zend\ServiceManager\Proxy
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`LazyServiceFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Proxy/LazyServiceFactory.md) | Delegator factory responsible of instantiating lazy loading value holder proxies of<br />given services at runtime|
-| [`LazyServiceFactoryFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/ServiceManager/Proxy/LazyServiceFactoryFactory.md) | Service factory responsible of instantiating {@see \Zend\ServiceManager\Proxy\LazyServiceFactory}<br />and configuring it starting from application configuration|
-
-### \Zend\Stdlib
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractOptions`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/AbstractOptions.md) | |
-| [`ArrayObject`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ArrayObject.md) | Custom framework ArrayObject implementation|
-| [`ArrayStack`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ArrayStack.md) | ArrayObject that acts as a stack with regards to iteration|
-| [`ArrayUtils`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ArrayUtils.md) | Utility class for testing and manipulation of PHP arrays.|
-| [`CallbackHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/CallbackHandler.md) | CallbackHandler|
-| [`DateTime`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/DateTime.md) | DateTime|
-| [`ErrorHandler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ErrorHandler.md) | ErrorHandler that can be used to catch internal PHP errors<br />and convert to an ErrorException instance.|
-| [`FastPriorityQueue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/FastPriorityQueue.md) | This is an efficient implementation of an integer priority queue in PHP|
-| [`Glob`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Glob.md) | Wrapper for glob with fallback if GLOB_BRACE is not available.|
-| [`Message`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Message.md) | |
-| [`Parameters`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Parameters.md) | |
-| [`PriorityList`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/PriorityList.md) | |
-| [`PriorityQueue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/PriorityQueue.md) | Re-usable, serializable priority queue implementation|
-| [`Request`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Request.md) | |
-| [`Response`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Response.md) | |
-| [`SplPriorityQueue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/SplPriorityQueue.md) | Serializable version of SplPriorityQueue|
-| [`SplQueue`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/SplQueue.md) | Serializable version of SplQueue|
-| [`SplStack`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/SplStack.md) | Serializable version of SplStack|
-| [`StringUtils`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/StringUtils.md) | Utility class for handling strings of different character encodings<br />using available PHP extensions.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ArraySerializableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ArraySerializableInterface.md) | |
-| [`DispatchableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/DispatchableInterface.md) | |
-| [`InitializableInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/InitializableInterface.md) | Interface to allow objects to have initialization logic|
-| [`JsonSerializable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/JsonSerializable.md) | |
-| [`MessageInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/MessageInterface.md) | |
-| [`ParameterObjectInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ParameterObjectInterface.md) | |
-| [`ParametersInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ParametersInterface.md) | |
-| [`RequestInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/RequestInterface.md) | |
-| [`ResponseInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ResponseInterface.md) | |
-
-### \Zend\Stdlib\ArrayUtils
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`MergeRemoveKey`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ArrayUtils/MergeRemoveKey.md) | |
-| [`MergeReplaceKey`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ArrayUtils/MergeReplaceKey.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`MergeReplaceKeyInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/ArrayUtils/MergeReplaceKeyInterface.md) | Marker interface: can be used to replace keys completely in {@see ArrayUtils::merge()} operations|
-
-### \Zend\Stdlib\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BadMethodCallException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Exception/BadMethodCallException.md) | Bad method call exception|
-| [`DomainException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Exception/DomainException.md) | Domain exception|
-| [`ExtensionNotLoadedException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Exception/ExtensionNotLoadedException.md) | Extension not loaded exception|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Exception/InvalidArgumentException.md) | Invalid Argument Exception|
-| [`InvalidCallbackException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Exception/InvalidCallbackException.md) | Invalid callback exception|
-| [`LogicException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Exception/LogicException.md) | Logic exception|
-| [`RuntimeException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Exception/RuntimeException.md) | Runtime exception|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Exception/ExceptionInterface.md) | Exception marker interface|
-
-### \Zend\Stdlib\Extractor
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExtractionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Extractor/ExtractionInterface.md) | |
-
-### \Zend\Stdlib\Guard
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`GuardUtils`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Guard/GuardUtils.md) | Static guard helper class|
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`AllGuardsTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Guard/AllGuardsTrait.md) | An aggregate for all guard traits|
-| [`ArrayOrTraversableGuardTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Guard/ArrayOrTraversableGuardTrait.md) | Provide a guard method for array or Traversable data|
-| [`EmptyGuardTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Guard/EmptyGuardTrait.md) | Provide a guard method against empty data|
-| [`NullGuardTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Guard/NullGuardTrait.md) | Provide a guard method against null data|
-
-### \Zend\Stdlib\Hydrator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractHydrator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/AbstractHydrator.md) | |
-| [`ArraySerializable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/ArraySerializable.md) | |
-| [`ClassMethods`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/ClassMethods.md) | |
-| [`DelegatingHydrator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/DelegatingHydrator.md) | |
-| [`DelegatingHydratorFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/DelegatingHydratorFactory.md) | |
-| [`HydratorPluginManager`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/HydratorPluginManager.md) | Plugin manager implementation for hydrators.|
-| [`ObjectProperty`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/ObjectProperty.md) | |
-| [`Reflection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Reflection.md) | |
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`HydratorAwareTrait`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/HydratorAwareTrait.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`FilterEnabledInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/FilterEnabledInterface.md) | |
-| [`HydrationInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/HydrationInterface.md) | |
-| [`HydratorAwareInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/HydratorAwareInterface.md) | |
-| [`HydratorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/HydratorInterface.md) | |
-| [`HydratorOptionsInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/HydratorOptionsInterface.md) | |
-| [`NamingStrategyEnabledInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/NamingStrategyEnabledInterface.md) | |
-| [`StrategyEnabledInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/StrategyEnabledInterface.md) | |
-
-### \Zend\Stdlib\Hydrator\Aggregate
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AggregateHydrator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Aggregate/AggregateHydrator.md) | Aggregate hydrator that composes multiple hydrators via events|
-| [`ExtractEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Aggregate/ExtractEvent.md) | Event triggered when the {@see \Zend\Stdlib\Hydrator\Aggregate\AggregateHydrator} extracts<br />data from an object|
-| [`HydrateEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Aggregate/HydrateEvent.md) | Event triggered when the {@see \Zend\Stdlib\Hydrator\Aggregate\AggregateHydrator} hydrates<br />data into an object|
-| [`HydratorListener`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Aggregate/HydratorListener.md) | Aggregate listener wrapping around a hydrator. Listens<br />to {@see \Zend\Stdlib\Hydrator\Aggregate::EVENT_HYDRATE} and<br />{@see \Zend\Stdlib\Hydrator\Aggregate::EVENT_EXTRACT}|
-
-### \Zend\Stdlib\Hydrator\Filter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FilterComposite`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/FilterComposite.md) | |
-| [`GetFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/GetFilter.md) | |
-| [`HasFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/HasFilter.md) | |
-| [`IsFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/IsFilter.md) | |
-| [`MethodMatchFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/MethodMatchFilter.md) | |
-| [`NumberOfParameterFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/NumberOfParameterFilter.md) | |
-| [`OptionalParametersFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/OptionalParametersFilter.md) | Filter that includes methods which have no parameters or only optional parameters|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`FilterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/FilterInterface.md) | |
-| [`FilterProviderInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Filter/FilterProviderInterface.md) | |
-
-### \Zend\Stdlib\Hydrator\Iterator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`HydratingArrayIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Iterator/HydratingArrayIterator.md) | |
-| [`HydratingIteratorIterator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Iterator/HydratingIteratorIterator.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`HydratingIteratorInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Iterator/HydratingIteratorInterface.md) | |
-
-### \Zend\Stdlib\Hydrator\NamingStrategy
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArrayMapNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/NamingStrategy/ArrayMapNamingStrategy.md) | |
-| [`CompositeNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/NamingStrategy/CompositeNamingStrategy.md) | |
-| [`IdentityNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/NamingStrategy/IdentityNamingStrategy.md) | |
-| [`MapNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/NamingStrategy/MapNamingStrategy.md) | |
-| [`UnderscoreNamingStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/NamingStrategy/UnderscoreNamingStrategy.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`NamingStrategyInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/NamingStrategy/NamingStrategyInterface.md) | Allow property extraction / hydration for hydrator|
-
-### \Zend\Stdlib\Hydrator\Strategy
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BooleanStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/BooleanStrategy.md) | This Strategy extracts and hydrates int and string values to Boolean values|
-| [`ClosureStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/ClosureStrategy.md) | |
-| [`DateTimeFormatterStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/DateTimeFormatterStrategy.md) | |
-| [`DefaultStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/DefaultStrategy.md) | |
-| [`ExplodeStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/ExplodeStrategy.md) | |
-| [`SerializableStrategy`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/SerializableStrategy.md) | |
-| [`StrategyChain`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/StrategyChain.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`StrategyInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/StrategyInterface.md) | |
-
-### \Zend\Stdlib\Hydrator\Strategy\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/Exception/InvalidArgumentException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExceptionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/Hydrator/Strategy/Exception/ExceptionInterface.md) | |
-
-### \Zend\Stdlib\StringWrapper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AbstractStringWrapper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/StringWrapper/AbstractStringWrapper.md) | |
-| [`Iconv`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/StringWrapper/Iconv.md) | |
-| [`Intl`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/StringWrapper/Intl.md) | |
-| [`MbString`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/StringWrapper/MbString.md) | |
-| [`Native`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/StringWrapper/Native.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`StringWrapperInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/Zend/Stdlib/StringWrapper/StringWrapperInterface.md) | |
-
-### \phpDocumentor
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Application`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Application.md) | Application class for phpDocumentor.|
-| [`Bootstrap`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Bootstrap.md) | This class provides a bootstrap for all application who wish to interface with phpDocumentor.|
-| [`Configuration`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Configuration.md) | The definition for the configuration of phpDocumentor.|
-
-### \phpDocumentor\Command
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Command`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Command/Command.md) | Base command for phpDocumentor commands.|
-
-### \phpDocumentor\Command\Helper
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConfigurationHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Command/Helper/ConfigurationHelper.md) | Helper is the base class for all helper classes.|
-| [`LoggerHelper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Command/Helper/LoggerHelper.md) | Helper is the base class for all helper classes.|
-
-### \phpDocumentor\Command\Phar
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`UpdateCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Command/Phar/UpdateCommand.md) | Updates phpDocumentor.phar to the latest version.|
-
-### \phpDocumentor\Command\Project
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`RunCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Command/Project/RunCommand.md) | Parse and transform the given directory (-d&amp;#124;-f) to the given location (-t).|
-
-### \phpDocumentor\Compiler
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Compiler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Compiler.md) | Contains a series of compiler steps in a specific order; ready to be executed during transformation.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`CompilerPassInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/CompilerPassInterface.md) | Represents a single pass / business rule to be executed by the Compiler.|
-
-### \phpDocumentor\Compiler\Linker
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Linker`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Linker/Linker.md) | The linker contains all rules to replace FQSENs in the ProjectDescriptor with aliases to objects.|
-
-### \phpDocumentor\Compiler\Pass
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Debug`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Pass/Debug.md) | This class is responsible for sending statistical information to the log.|
-| [`ElementsIndexBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Pass/ElementsIndexBuilder.md) | This class constructs the index &#039;elements&#039; and populates it with all Structural Elements.|
-| [`ExampleTagsEnricher`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Pass/ExampleTagsEnricher.md) | This index builder collects all examples from tags and inserts them into the example index.|
-| [`MarkerFromTagsExtractor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Pass/MarkerFromTagsExtractor.md) | This index builder collects all markers from tags and inserts them into the marker index.|
-| [`NamespaceTreeBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Pass/NamespaceTreeBuilder.md) | Rebuilds the namespace tree from the elements found in files.|
-| [`PackageTreeBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Pass/PackageTreeBuilder.md) | Rebuilds the package tree from the elements found in files.|
-| [`ResolveInlineLinkAndSeeTags`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Compiler/Pass/ResolveInlineLinkAndSeeTags.md) | This step in the compilation process iterates through all elements and scans their descriptions for an inline `@see`<br />or `@link` tag and resolves them to a markdown link.|
-
-### \phpDocumentor\Configuration
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Loader`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Configuration/Loader.md) | Loads the template and user-defined configuration file from disk and creates a Configuration object from it.|
-| [`Logging`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Configuration/Logging.md) | Configuration definition for the logger.|
-| [`Merger`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Configuration/Merger.md) | Deep-merges any variable.|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Configuration/ServiceProvider.md) | Provides a series of services in order to handle the configuration for phpDocumentor.|
-
-### \phpDocumentor\Configuration\Merger\Annotation
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Replace`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Configuration/Merger/Annotation/Replace.md) | Declares that, when merging objects, the property with this annotation should be replaced and not merged with the<br />property of the same name in the secondary object.|
-
-### \phpDocumentor\Console\Input
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArgvInput`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Console/Input/ArgvInput.md) | Argv input for the Console component of Symfony adapted to phpDocumentor.|
-
-### \phpDocumentor\Console\Output
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Output`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Console/Output/Output.md) | A custom output class for our Console object that supports writing to the log.|
-
-### \phpDocumentor\Descriptor
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArgumentDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/ArgumentDescriptor.md) | Descriptor representing a single Argument of a method or function.|
-| [`ClassDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/ClassDescriptor.md) | Descriptor representing a Class.|
-| [`Collection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Collection.md) | Represents an easily accessible collection of elements.|
-| [`ConstantDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/ConstantDescriptor.md) | Descriptor representing a constant|
-| [`DescriptorAbstract`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/DescriptorAbstract.md) | Base class for descriptors containing the most used options.|
-| [`FileDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/FileDescriptor.md) | Represents a file in the project.|
-| [`FunctionDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/FunctionDescriptor.md) | Descriptor representing a function.|
-| [`InterfaceDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/InterfaceDescriptor.md) | Descriptor representing an Interface.|
-| [`MethodDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/MethodDescriptor.md) | Descriptor representing a Method in a Class, Interface or Trait.|
-| [`NamespaceDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/NamespaceDescriptor.md) | Represents a namespace and its children for a project.|
-| [`PackageDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/PackageDescriptor.md) | Represents the package for a class, trait, interface or file.|
-| [`ProjectAnalyzer`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/ProjectAnalyzer.md) | Analyzes a Project Descriptor and collects key information.|
-| [`ProjectDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/ProjectDescriptor.md) | Represents the entire project with its files, namespaces and indexes.|
-| [`ProjectDescriptorBuilder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/ProjectDescriptorBuilder.md) | Builds a Project Descriptor and underlying tree.|
-| [`PropertyDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/PropertyDescriptor.md) | Descriptor representing a property.|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/ServiceProvider.md) | This provider is responsible for registering the Descriptor component with the given Application.|
-| [`TagDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/TagDescriptor.md) | Base class for any tag descriptor and used when a tag has no specific descriptor.|
-| [`TraitDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/TraitDescriptor.md) | Descriptor representing a Trait.|
-
-### \phpDocumentor\Descriptor\Builder
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AssemblerAbstract`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/AssemblerAbstract.md) | Base class for all assemblers.|
-| [`AssemblerFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/AssemblerFactory.md) | Attempts to retrieve an Assembler for the provided criteria.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`AssemblerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/AssemblerInterface.md) | Interface for Assembler classes that transform data to specific Descriptor types.|
-
-### \phpDocumentor\Descriptor\Builder\Reflector
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArgumentAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/ArgumentAssembler.md) | Assembles an ArgumentDescriptor using an ArgumentReflector and ParamDescriptors.|
-| [`AssemblerAbstract`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/AssemblerAbstract.md) | Base class for all assemblers.|
-| [`ClassAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/ClassAssembler.md) | Assembles an ClassDescriptor using an ClassReflector.|
-| [`ConstantAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/ConstantAssembler.md) | Assembles a ConstantDescriptor from a ConstantReflector.|
-| [`FileAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/FileAssembler.md) | Assembles an FileDescriptor using an FileReflector and ParamDescriptors.|
-| [`FunctionAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/FunctionAssembler.md) | Assembles a FunctionDescriptor from a FunctionReflector.|
-| [`InterfaceAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/InterfaceAssembler.md) | Assembles an InterfaceDescriptor using an InterfaceReflector.|
-| [`MethodAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/MethodAssembler.md) | Assembles a MethodDescriptor from a MethodReflector.|
-| [`PropertyAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/PropertyAssembler.md) | Assembles a PropertyDescriptor from a PropertyReflector.|
-| [`TraitAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/TraitAssembler.md) | Assembles an TraitDescriptor using an TraitReflector.|
-
-### \phpDocumentor\Descriptor\Builder\Reflector\Tags
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AuthorAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/AuthorAssembler.md) | Constructs a new descriptor from the Reflector for an `@author` tag.|
-| [`DeprecatedAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/DeprecatedAssembler.md) | Constructs a new descriptor from the Reflector for an `@deprecated` tag.|
-| [`ExampleAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/ExampleAssembler.md) | This class collects data from the example tag definition of the Reflection library, tries to find the correlating<br />example file on disk and creates a complete Descriptor from that.|
-| [`GenericTagAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/GenericTagAssembler.md) | Base class for all assemblers.|
-| [`LinkAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/LinkAssembler.md) | Constructs a new descriptor from the Reflector for an `@link` tag.|
-| [`MethodAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/MethodAssembler.md) | Constructs a new descriptor from the Reflector for an `@method` tag.|
-| [`ParamAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/ParamAssembler.md) | Constructs a new descriptor from the Reflector for an `@param` tag.|
-| [`PropertyAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/PropertyAssembler.md) | Constructs a new descriptor from the Reflector for an `@property` tag.|
-| [`ReturnAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/ReturnAssembler.md) | Constructs a new descriptor from the Reflector for an `@return` tag.|
-| [`SeeAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/SeeAssembler.md) | Constructs a new Descriptor from a Reflector object for the `@see` tag.|
-| [`SinceAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/SinceAssembler.md) | Constructs a new descriptor from the Reflector for an `@since` tag.|
-| [`ThrowsAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/ThrowsAssembler.md) | Constructs a new descriptor from the Reflector for an `@throws` tag.|
-| [`TypeCollectionAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/TypeCollectionAssembler.md) | Creates a Collection of type-related value objects for the given Type Collection from the Reflector.|
-| [`UsesAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/UsesAssembler.md) | Base class for all assemblers.|
-| [`VarAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/VarAssembler.md) | Constructs a new descriptor from the Reflector for an `@var` tag.|
-| [`VersionAssembler`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Builder/Reflector/Tags/VersionAssembler.md) | Constructs a new descriptor from the Reflector for an `@version` tag.|
-
-### \phpDocumentor\Descriptor\Cache
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ProjectDescriptorMapper`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Cache/ProjectDescriptorMapper.md) | Maps a projectDescriptor to and from a cache instance.|
-
-### \phpDocumentor\Descriptor\Example
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Finder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Example/Finder.md) | Class used to find an example file&#039;s location based on a given ExampleDescriptor.|
-
-### \phpDocumentor\Descriptor\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`MissingDependencyException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Exception/MissingDependencyException.md) | This exception is thrown when a required dependency is not included.|
-
-### \phpDocumentor\Descriptor\Filter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ClassFactory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Filter/ClassFactory.md) | Retrieves a series of filters to manipulate a specific Descriptor with during building.|
-| [`Filter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Filter/Filter.md) | Filter used to manipulate a descriptor after being build.|
-| [`StripIgnore`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Filter/StripIgnore.md) | Strips any Descriptor if the ignore tag is present with that element.|
-| [`StripInternal`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Filter/StripInternal.md) | Filters a Descriptor when the @internal inline tag, or normal tag, is used.|
-| [`StripOnVisibility`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Filter/StripOnVisibility.md) | Strips any Descriptor if their visibility is allowed according to the ProjectDescriptorBuilder.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`Filterable`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Filter/Filterable.md) | Interface to determine which elements can be filtered and to provide a way to set errors on the descriptor.|
-
-### \phpDocumentor\Descriptor\Interfaces
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ArgumentInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/ArgumentInterface.md) | Describes the public interface for a descriptor of an Argument.|
-| [`ChildInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/ChildInterface.md) | Describes the public interface for any descriptor that is the child is another.|
-| [`ClassInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/ClassInterface.md) | Common interface representing the description of a class.|
-| [`ConstantInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/ConstantInterface.md) | Descriptor representing a constant on a class, trait, property or file.|
-| [`ContainerInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/ContainerInterface.md) | Interface representing the common interface for all elements that can contain sub-elements.|
-| [`ElementInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/ElementInterface.md) | Represents the public interface to which all descriptors should be held.|
-| [`FileInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/FileInterface.md) | Describes the public interface for a description of a File.|
-| [`FunctionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/FunctionInterface.md) | Descriptor representing a global function in a file.|
-| [`InterfaceInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/InterfaceInterface.md) | Represents the public interface for an interface descriptor.|
-| [`MethodInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/MethodInterface.md) | Describes the public interface of the description for a method.|
-| [`NamespaceInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/NamespaceInterface.md) | Describes the public interface for the description of a namespace.|
-| [`PackageInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/PackageInterface.md) | Describes the public interface for a package descriptor.|
-| [`ProjectInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/ProjectInterface.md) | Describes the public interface for the description of a project.|
-| [`PropertyInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/PropertyInterface.md) | Descriptor representing a property on a class or trait.|
-| [`TraitInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/TraitInterface.md) | Public interface definition for object representing traits.|
-| [`TypeInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/TypeInterface.md) | |
-| [`VisibilityInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Interfaces/VisibilityInterface.md) | |
-
-### \phpDocumentor\Descriptor\ProjectDescriptor
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Settings`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/ProjectDescriptor/Settings.md) | Contains the Settings for the current Project.|
-
-### \phpDocumentor\Descriptor\Tag
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AuthorDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/AuthorDescriptor.md) | Descriptor representing the author tag with a descriptor.|
-| [`DeprecatedDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/DeprecatedDescriptor.md) | Descriptor representing the deprecated tag with a descriptor.|
-| [`ExampleDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/ExampleDescriptor.md) | Descriptor representing the example tag with a descriptor.|
-| [`LinkDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/LinkDescriptor.md) | Descriptor representing the link tag with a descriptor.|
-| [`MethodDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/MethodDescriptor.md) | Base class for any tag descriptor and used when a tag has no specific descriptor.|
-| [`ParamDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/ParamDescriptor.md) | Descriptor representing the param tag with a function or method.|
-| [`PropertyDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/PropertyDescriptor.md) | Descriptor representing the property tag on a class or trait.|
-| [`ReturnDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/ReturnDescriptor.md) | Descriptor representing the return tag on a function or method.|
-| [`SeeDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/SeeDescriptor.md) | Base class for any tag descriptor and used when a tag has no specific descriptor.|
-| [`SinceDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/SinceDescriptor.md) | Descriptor representing the since tag with another descriptor.|
-| [`ThrowsDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/ThrowsDescriptor.md) | Descriptor representing the throws tag on a class or trait.|
-| [`UsesDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/UsesDescriptor.md) | Descriptor representing the uses tag on any element.|
-| [`VarDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/VarDescriptor.md) | Descriptor representing the var tag on a property.|
-| [`VersionDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/VersionDescriptor.md) | Descriptor representing the version tag on a class, interface, trait or file.|
-
-### \phpDocumentor\Descriptor\Tag\BaseTypes
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`TypedAbstract`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/BaseTypes/TypedAbstract.md) | Base descriptor for tags that have a type associated with them.|
-| [`TypedVariableAbstract`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Tag/BaseTypes/TypedVariableAbstract.md) | Abstract class for Descriptors with a type and variable name.|
-
-### \phpDocumentor\Descriptor\Type
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BooleanDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Type/BooleanDescriptor.md) | A type representing a boolean.|
-| [`CollectionDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Type/CollectionDescriptor.md) | Descriptor representing a collection or compound type of collection object.|
-| [`FloatDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Type/FloatDescriptor.md) | |
-| [`IntegerDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Type/IntegerDescriptor.md) | |
-| [`StringDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Type/StringDescriptor.md) | |
-| [`UnknownTypeDescriptor`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Type/UnknownTypeDescriptor.md) | This class represents any Type that could not be identified.|
-
-### \phpDocumentor\Descriptor\Validator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Error`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Descriptor/Validator/Error.md) | Struct to record a validation error.|
-
-### \phpDocumentor\Event
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`DebugEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Event/DebugEvent.md) | Event representing some debugging information for phpDocumentor.|
-| [`Dispatcher`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Event/Dispatcher.md) | Event Dispatching class.|
-| [`EventAbstract`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Event/EventAbstract.md) | Abstract class representing the base elements of a phpDocumentor event.|
-| [`LogEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Event/LogEvent.md) | Logging event for phpDocumentor where information is output to the log or<br />stdout.|
-
-### \phpDocumentor\Fileset
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Collection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Fileset/Collection.md) | Files container handling directory scanning, project root detection and ignores.|
-| [`CollectionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Fileset/CollectionTest.md) | Test case for Collection class.|
-| [`File`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Fileset/File.md) | |
-| [`FileTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Fileset/FileTest.md) | Test case for File class.|
-
-### \phpDocumentor\Fileset\Collection
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`IgnorePatterns`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Fileset/Collection/IgnorePatterns.md) | |
-| [`IgnorePatternsTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Fileset/Collection/IgnorePatternsTest.md) | Test case for IgnorePatterns class.|
-
-### \phpDocumentor\GraphViz
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Attribute`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/Attribute.md) | Class representing a single GraphViz attribute.|
-| [`Edge`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/Edge.md) | Class representing an edge (arrow, line).|
-| [`Exception`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/Exception.md) | Class representing an exception in this GraphViz component.|
-| [`Graph`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/Graph.md) | Class representing a graph; this may be a main graph but also a subgraph.|
-| [`GraphTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/GraphTest.md) | Generated by PHPUnit_SkeletonGenerator 1.2.0 on 2012-12-09 at 19:06:57.|
-| [`Node`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/Node.md) | Class representing a node / element in a graph.|
-
-### \phpDocumentor\GraphViz\Test
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AttributeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/Test/AttributeTest.md) | Test for the the class representing a GraphViz attribute.|
-| [`EdgeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/Test/EdgeTest.md) | Test for the the class representing a GraphViz edge (vertex).|
-| [`NodeTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/GraphViz/Test/NodeTest.md) | Test for the the class representing a GraphViz node.|
-
-### \phpDocumentor\Parser
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Configuration`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Configuration.md) | Configuration definition for the parser.|
-| [`Exception`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Exception.md) | Provides the basic exception for the parser package.|
-| [`File`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/File.md) | Parses a single file into a FileDescriptor and adds it to the given ProjectBuilder.|
-| [`Parser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Parser.md) | Class responsible for parsing the given file or files to the intermediate<br />structure file.|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/ServiceProvider.md) | This provider is responsible for registering the parser component with the given Application.|
-
-### \phpDocumentor\Parser\Command\Project
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ParseCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Command/Project/ParseCommand.md) | Parses the given source code and creates a structure file.|
-
-### \phpDocumentor\Parser\Configuration
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Files`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Configuration/Files.md) | Represents the settings in the phpdoc.xml related to finding the files that are to be parsed.|
-
-### \phpDocumentor\Parser\Event
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`PreFileEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Event/PreFileEvent.md) | Event thrown before the parsing of an individual file.|
-
-### \phpDocumentor\Parser\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FilesNotFoundException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Exception/FilesNotFoundException.md) | Exception that is thrown when the parser expects files but is unable to find them.|
-| [`MissingDependencyException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Exception/MissingDependencyException.md) | This exception is thrown when a required dependency is not included.|
-
-### \phpDocumentor\Parser\Util
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ParserPopulator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Parser/Util/ParserPopulator.md) | |
-
-### \phpDocumentor\Partials
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Collection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Partials/Collection.md) | Represents an easily accessible collection of partials.|
-| [`Partial`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Partials/Partial.md) | |
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Partials/ServiceProvider.md) | This provider is responsible for registering the partials component with the given Application.|
-
-### \phpDocumentor\Partials\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`MissingNameForPartialException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Partials/Exception/MissingNameForPartialException.md) | This exception is thrown when a required name is not set.|
-
-### \phpDocumentor\Plugin
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Parameter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Parameter.md) | Model representing a plugin parameter|
-| [`Plugin`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Plugin.md) | |
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/ServiceProvider.md) | |
-
-### \phpDocumentor\Plugin\Core
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Exception`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Exception.md) | Exception object for the Core Plugin.|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/ServiceProvider.md) | Register all services and subservices necessary to get phpDocumentor up and running.|
-
-### \phpDocumentor\Plugin\Core\Descriptor\Validator
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ValidationValueObject`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/ValidationValueObject.md) | |
-| [`ValidatorAbstract`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/ValidatorAbstract.md) | Base class for DocBlock Validations.|
-
-### \phpDocumentor\Plugin\Core\Descriptor\Validator\Constraints\Classes
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`HasPackageWithSubpackage`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Classes/HasPackageWithSubpackage.md) | Validates whether a file, class, interface or trait always has a package if there is a subpackage present.|
-| [`HasPackageWithSubpackageValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Classes/HasPackageWithSubpackageValidator.md) | Validates whether a file, class, interface or trait always has a package if there is a subpackage present.|
-| [`HasSinglePackage`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Classes/HasSinglePackage.md) | Validates whether a file, class, interface or trait has not more than ! package tags.|
-| [`HasSinglePackageValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Classes/HasSinglePackageValidator.md) | Validates whether a file, class, interface or trait has not more than 1 package tags.|
-| [`HasSingleSubpackage`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Classes/HasSingleSubpackage.md) | Validates whether a file, class, interface or trait has not more than 1 subpackage tags.|
-| [`HasSingleSubpackageValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Classes/HasSingleSubpackageValidator.md) | Validates whether a file, class, interface or trait has not more than 1 subpackage tags.|
-
-### \phpDocumentor\Plugin\Core\Descriptor\Validator\Constraints\Functions
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AreAllArgumentsValid`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/AreAllArgumentsValid.md) | Validates whether a function has a default return type in the docblock present.|
-| [`AreAllArgumentsValidValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/AreAllArgumentsValidValidator.md) | Base class for constraint validators.|
-| [`DoesArgumentNameMatchParam`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/DoesArgumentNameMatchParam.md) | Validates whether a function has a default return type in the docblock present.|
-| [`DoesArgumentNameMatchParamValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/DoesArgumentNameMatchParamValidator.md) | Base class for constraint validators.|
-| [`DoesArgumentTypehintMatchParam`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/DoesArgumentTypehintMatchParam.md) | Checks the typehint of the argument versus the @param tag.|
-| [`DoesArgumentTypehintMatchParamValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/DoesArgumentTypehintMatchParamValidator.md) | Base class for constraint validators.|
-| [`DoesParamsExists`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/DoesParamsExists.md) | Validates whether a function has a default return type in the docblock present.|
-| [`DoesParamsExistsValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/DoesParamsExistsValidator.md) | Base class for constraint validators.|
-| [`IsArgumentInDocBlock`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/IsArgumentInDocBlock.md) | Validates whether a function has a missing argument in the docblock.|
-| [`IsArgumentInDocBlockValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/IsArgumentInDocBlockValidator.md) | Validates if a Method or Function&#039;s arguments all have an accompanying param tag in the DocBlock.|
-| [`IsParamTypeNotAnIdeDefault`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/IsParamTypeNotAnIdeDefault.md) | Validates whether a function has a default param type in the docblock present.|
-| [`IsParamTypeNotAnIdeDefaultValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/IsParamTypeNotAnIdeDefaultValidator.md) | Validates whether the type for a param tag with a Method or Function is not a known default.|
-| [`IsReturnTypeNotAnIdeDefault`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/IsReturnTypeNotAnIdeDefault.md) | Validates whether a function has a default return type in the docblock present.|
-| [`IsReturnTypeNotAnIdeDefaultValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Functions/IsReturnTypeNotAnIdeDefaultValidator.md) | Base class for constraint validators.|
-
-### \phpDocumentor\Plugin\Core\Descriptor\Validator\Constraints\Property
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`HasSummary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Property/HasSummary.md) | Detects whether a property has a summary, or an `@var` tag with a description.|
-| [`HasSummaryValidator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Constraints/Property/HasSummaryValidator.md) | Validates whether a property has a summary, or an `@var` tag with a description.|
-
-### \phpDocumentor\Plugin\Core\Descriptor\Validator\Functions
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AreAllArgumentsValid`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Descriptor/Validator/Functions/AreAllArgumentsValid.md) | |
-
-### \phpDocumentor\Plugin\Core\Transformer\Behaviour\Tag
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AuthorTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/AuthorTag.md) | Behaviour that links to email addresses in the @author tag.|
-| [`CoversTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/CoversTag.md) | Behaviour that adds support for the @covers tag|
-| [`IgnoreTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/IgnoreTag.md) | Behaviour that adds support for @ignore tag.|
-| [`InternalTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/InternalTag.md) | Behaviour that adds support for @internal inline tag.|
-| [`LicenseTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/LicenseTag.md) | Behaviour that enables links to URLs in the @license tag.|
-| [`MethodTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/MethodTag.md) | Behaviour that adds support for the @method tag|
-| [`ParamTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/ParamTag.md) | Behaviour that adds support for the @param tags.|
-| [`PropertyTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/PropertyTag.md) | Behaviour that adds support for the property tag|
-| [`ReturnTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/ReturnTag.md) | Behaviour that adds support for the return tag|
-| [`UsesTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/UsesTag.md) | Behaviour that adds support for the uses tag|
-| [`VarTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Behaviour/Tag/VarTag.md) | Behaviour that adds support for the @method tag|
-
-### \phpDocumentor\Plugin\Core\Transformer\Writer
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Checkstyle`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Checkstyle.md) | Checkstyle transformation writer; generates checkstyle report|
-| [`FileIo`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/FileIo.md) | Writer containing file system operations.|
-| [`Pathfinder`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Pathfinder.md) | |
-| [`Sourcecode`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Sourcecode.md) | Sourcecode transformation writer; generates syntax highlighted source files in a destination&#039;s subfolder.|
-| [`Statistics`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Statistics.md) | Statistics transformation writer; generates statistic report as XML.|
-| [`Xml`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml.md) | Converts the structural information of phpDocumentor into an XML file.|
-| [`Xsl`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xsl.md) | XSL transformation writer; generates static HTML out of the structure and XSL templates.|
-
-### \phpDocumentor\Plugin\Core\Transformer\Writer\Xml
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArgumentConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml/ArgumentConverter.md) | Converter used to create an XML Element representing a method or function argument.|
-| [`ConstantConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml/ConstantConverter.md) | Converter used to create an XML Element representing the constant and its DocBlock.|
-| [`DocBlockConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml/DocBlockConverter.md) | Converter used to create an XML Element representing a DocBlock and its tags.|
-| [`InterfaceConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml/InterfaceConverter.md) | Converter used to create an XML Element representing the interface and its Constants, Methods and DocBlock.|
-| [`MethodConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml/MethodConverter.md) | Converter used to create an XML Element representing the method, its arguments and its DocBlock.|
-| [`PropertyConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml/PropertyConverter.md) | Converter used to create an XML Element representing the property and its DocBlock.|
-| [`TagConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml/TagConverter.md) | Creates an XML Element &#039;tag&#039; and appends it to the provided parent element.|
-| [`TraitConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Transformer/Writer/Xml/TraitConverter.md) | Converter used to create an XML Element representing the Trait and its Methods, Properties and DocBlock.|
-
-### \phpDocumentor\Plugin\Core\Xslt
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Extension`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Core/Xslt/Extension.md) | XSLT filters that can be used inside a template.|
-
-### \phpDocumentor\Plugin\Graphs
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Graphs/ServiceProvider.md) | |
-
-### \phpDocumentor\Plugin\Graphs\Writer
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Graph`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Graphs/Writer/Graph.md) | Writer responsible for generating various graphs.|
-
-### \phpDocumentor\Plugin\LegacyNamespaceConverter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`LegacyNamespaceFilter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/LegacyNamespaceConverter/LegacyNamespaceFilter.md) | Converts elements with underscores into a namespaced version.|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/LegacyNamespaceConverter/ServiceProvider.md) | Converts all underscored class names into namespaces.|
-
-### \phpDocumentor\Plugin\LegacyNamespaceConverter\Tests
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`LegacyNamespaceFilterTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/LegacyNamespaceConverter/Tests/LegacyNamespaceFilterTest.md) | Tests the phpDocumentor\Plugin\LegacyNamespaceConverter\LegacyNamespaceFilter class.|
-
-### \phpDocumentor\Plugin\Scrybe
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/ServiceProvider.md) | Creates and binds the components for the generation of manuals.|
-
-### \phpDocumentor\Plugin\Scrybe\Command\Manual
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BaseConvertCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Command/Manual/BaseConvertCommand.md) | Abstract Command class containing the scaffolding for the subsequent converting commands.|
-| [`ToHtmlCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Command/Manual/ToHtmlCommand.md) | Command used to tell the application to convert from a format to HTML.|
-| [`ToLatexCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Command/Manual/ToLatexCommand.md) | Command used to tell the application to convert from a format to Latex.|
-| [`ToPdfCommand`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Command/Manual/ToPdfCommand.md) | Command used to tell the application to convert from a format to PDF.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BaseConverter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/BaseConverter.md) | |
-| [`Factory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Factory.md) | This factory attempts to create a converter given an input and output format and return that.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ConverterInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/ConverterInterface.md) | This interface provides a basic contract between the Converters and all classes that want to use them.|
-| [`ToHtmlInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/ToHtmlInterface.md) | |
-| [`ToLatexInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/ToLatexInterface.md) | Interface that dictates the custom options that all converters that convert to Latex should have.|
-| [`ToPdfInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/ToPdfInterface.md) | Interface that dictates the custom options that all converters that convert to Latex should have.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\Definition
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Definition`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Definition/Definition.md) | Defines the basic properties for a single conversion process.|
-| [`Factory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Definition/Factory.md) | Factory class that is able to return a contract between an input and output format (Definition).|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConverterNotFoundException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Exception/ConverterNotFoundException.md) | Exception indicating that a requested Converter could not be found.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\Format
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Collection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Format/Collection.md) | A Collection containing all different text-bases file formats that are supported by Scrybe, their mmime-types and<br />available extensions.|
-| [`Format`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Format/Format.md) | Defines a conversion format in Scrybe.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\Format\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`FormatNotFoundException`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Format/Exception/FormatNotFoundException.md) | |
-
-### \phpDocumentor\Plugin\Scrybe\Converter\Metadata
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Assets`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Metadata/Assets.md) | This collection manages which assets were found during the discovery phase.|
-| [`Glossary`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Metadata/Glossary.md) | The glossary is a collection containing a collection of terms and uses that were discovered during the discovery<br />phase.|
-| [`TableOfContents`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Metadata/TableOfContents.md) | This collection manages which headings were discovered during the discovery phase and stores them as entries.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\Metadata\TableOfContents
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BaseEntry`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Metadata/TableOfContents/BaseEntry.md) | The Table of Contents entry provides essential information on the current entry, it&#039;s place in the structure and<br />where it points to.|
-| [`File`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Metadata/TableOfContents/File.md) | The Table of Contents File describes a file and the headings it contains.|
-| [`Heading`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Metadata/TableOfContents/Heading.md) | The Table of Contents File describes a headings and the Files and subentries it may contain.|
-| [`Module`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/Metadata/TableOfContents/Module.md) | The Table of Contents module represents an independent section of the documentation.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\RestructuredText
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Document`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/Document.md) | This is a customized RestructuredText document to register Scrybe-specific directives, roles and options.|
-| [`ToHtml`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/ToHtml.md) | Class used to convert one or more RestructuredText documents to their HTML representation.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\RestructuredText\Directives
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CodeBlock`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/Directives/CodeBlock.md) | Directive used to process `.. toctree::` and insert entries from the table of contents.|
-| [`Figure`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/Directives/Figure.md) | Directive used to process `.. figure::` and collect images as assets to be copied.|
-| [`Image`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/Directives/Image.md) | Directive used to process `.. image::` and collect images as assets to be copied.|
-| [`Toctree`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/Directives/Toctree.md) | Directive used to process `.. toctree::` and insert entries from the table of contents.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\RestructuredText\Roles
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Doc`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/Roles/Doc.md) | The :doc: role creates a link to an external document.|
-
-### \phpDocumentor\Plugin\Scrybe\Converter\RestructuredText\Visitors
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Creator`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/Visitors/Creator.md) | A specialized RestructuredText Parser/Visitor to provide assistance methods for the creation phase.|
-| [`Discover`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Converter/RestructuredText/Visitors/Discover.md) | A specialized RestructuredText Parser/Visitor to aid in the discovery phase.|
-
-### \phpDocumentor\Plugin\Scrybe\Template
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Factory`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Template/Factory.md) | A factory used to retrieve a template engine given a simplified name.|
-| [`Twig`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Template/Twig.md) | Template class to use Twig to generate templates.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`TemplateInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Scrybe/Template/TemplateInterface.md) | |
-
-### \phpDocumentor\Plugin\Twig
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Extension`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Twig/Extension.md) | Basic extension adding phpDocumentor specific functionality for Twig<br />templates.|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Twig/ServiceProvider.md) | Provides a series of services that are necessary for Twig to work with phpDocumentor.|
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ExtensionInterface`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Twig/ExtensionInterface.md) | An interface shared by all Twig interfaces intended for phpDocumentor.|
-
-### \phpDocumentor\Plugin\Twig\Writer
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Twig`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Plugin/Twig/Writer/Twig.md) | A specialized writer which uses the Twig templating engine to convert<br />templates to HTML output.|
-
-### \phpDocumentor\Reflection
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BaseReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/BaseReflector.md) | Basic reflection providing support for events and basic properties as a<br />DocBlock and names.|
-| [`BaseReflectorMock`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/BaseReflectorMock.md) | Class for testing base reflector.|
-| [`BaseReflectorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/BaseReflectorTest.md) | Class for testing base reflector.|
-| [`ClassReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/ClassReflector.md) | Provides static reflection for a class.|
-| [`ClassReflectorMock`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/ClassReflectorMock.md) | Class for testing ClassReflector.|
-| [`ClassReflectorTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/ClassReflectorTest.md) | Class for testing ClassReflector.|
-| [`ConstantReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/ConstantReflector.md) | Provides Static Reflection for file-level constants.|
-| [`DocBlock`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock.md) | Parses the DocBlock for any structure.|
-| [`DocBlockTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlockTest.md) | Test class for phpDocumentor\Reflection\DocBlock|
-| [`Exception`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/Exception.md) | An exception specifically originating from the Reflection component.|
-| [`FileReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/FileReflector.md) | Reflection class for a full file.|
-| [`FunctionReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/FunctionReflector.md) | Provides Static Reflection for functions.|
-| [`IncludeReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/IncludeReflector.md) | Basic reflection providing support for events and basic properties as a<br />DocBlock and names.|
-| [`InterfaceReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/InterfaceReflector.md) | Basic reflection providing support for events and basic properties as a<br />DocBlock and names.|
-| [`Lexer`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/Lexer.md) | Custom lexer for phpDocumentor.|
-| [`NodeExprMock`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/NodeExprMock.md) | Class for testing PhpParser_Node_Expr.|
-| [`NodeStmtMock`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/NodeStmtMock.md) | Class for testing PhpParser_Node_Stmt.|
-| [`NodeStmtMock2`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/NodeStmtMock2.md) | Class for testing PhpParser_Node_Stmt.|
-| [`PrettyPrinter`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/PrettyPrinter.md) | Custom PrettyPrinter for phpDocumentor.|
-| [`PrettyPrinterTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/PrettyPrinterTest.md) | Class for testing the PrettyPrinter.|
-| [`ReflectionAbstract`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/ReflectionAbstract.md) | Provides basic event logging and dispatching for every reflection class.|
-| [`TraitReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/TraitReflector.md) | Provides static reflection for a class.|
-| [`Traverser`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/Traverser.md) | The source code traverser that scans the given source code and transforms<br />it into tokens.|
-
-### \phpDocumentor\Reflection\ClassReflector
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ConstantReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/ClassReflector/ConstantReflector.md) | Provides Static Reflection for file-level constants.|
-| [`MethodReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/ClassReflector/MethodReflector.md) | Provides Static Reflection for functions.|
-| [`PropertyReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/ClassReflector/PropertyReflector.md) | Basic reflection providing support for events and basic properties as a<br />DocBlock and names.|
-
-### \phpDocumentor\Reflection\DocBlock
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Context`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Context.md) | The context in which a DocBlock occurs.|
-| [`Description`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Description.md) | Parses a Description of a DocBlock or tag.|
-| [`DescriptionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/DescriptionTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Description|
-| [`Location`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Location.md) | The location a DocBlock occurs within a file.|
-| [`Serializer`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Serializer.md) | Serializes a DocBlock instance.|
-| [`Tag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag.md) | Parses a tag definition for a DocBlock.|
-| [`TagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/TagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\VarTag|
-
-### \phpDocumentor\Reflection\DocBlock\Tag
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AuthorTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/AuthorTag.md) | Reflection class for an @author tag in a Docblock.|
-| [`CoversTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/CoversTag.md) | Reflection class for a @covers tag in a Docblock.|
-| [`CoversTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/CoversTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\CoversTag|
-| [`DeprecatedTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/DeprecatedTag.md) | Reflection class for a @deprecated tag in a Docblock.|
-| [`DeprecatedTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/DeprecatedTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\DeprecatedTag|
-| [`ExampleTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/ExampleTag.md) | Reflection class for a @example tag in a Docblock.|
-| [`ExampleTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/ExampleTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\ExampleTag|
-| [`LinkTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/LinkTag.md) | Reflection class for a @link tag in a Docblock.|
-| [`LinkTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/LinkTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\LinkTag|
-| [`MethodTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/MethodTag.md) | Reflection class for a @method in a Docblock.|
-| [`MethodTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/MethodTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\MethodTag|
-| [`ParamTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/ParamTag.md) | Reflection class for a @param tag in a Docblock.|
-| [`ParamTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/ParamTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\ParamTag|
-| [`PropertyReadTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/PropertyReadTag.md) | Reflection class for a @property-read tag in a Docblock.|
-| [`PropertyTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/PropertyTag.md) | Reflection class for a @property tag in a Docblock.|
-| [`PropertyWriteTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/PropertyWriteTag.md) | Reflection class for a @property-write tag in a Docblock.|
-| [`ReturnTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/ReturnTag.md) | Reflection class for a @return tag in a Docblock.|
-| [`ReturnTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/ReturnTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\ReturnTag|
-| [`SeeTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/SeeTag.md) | Reflection class for a @see tag in a Docblock.|
-| [`SeeTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/SeeTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\SeeTag|
-| [`SinceTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/SinceTag.md) | Reflection class for a @since tag in a Docblock.|
-| [`SinceTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/SinceTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\SinceTag|
-| [`SourceTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/SourceTag.md) | Reflection class for a @source tag in a Docblock.|
-| [`SourceTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/SourceTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\SourceTag|
-| [`ThrowsTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/ThrowsTag.md) | Reflection class for a @throws tag in a Docblock.|
-| [`ThrowsTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/ThrowsTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\ThrowsTag|
-| [`UsesTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/UsesTag.md) | Reflection class for a @uses tag in a Docblock.|
-| [`UsesTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/UsesTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\UsesTag|
-| [`VarTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/VarTag.md) | Reflection class for a @var tag in a Docblock.|
-| [`VarTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/VarTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\VarTag|
-| [`VersionTag`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/VersionTag.md) | Reflection class for a @version tag in a Docblock.|
-| [`VersionTagTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Tag/VersionTagTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Tag\VersionTag|
-
-### \phpDocumentor\Reflection\DocBlock\Type
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Collection`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Type/Collection.md) | Collection|
-| [`CollectionTest`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/DocBlock/Type/CollectionTest.md) | Test class for \phpDocumentor\Reflection\DocBlock\Type\Collection|
-
-### \phpDocumentor\Reflection\Event
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ExportDocBlockTagEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/Event/ExportDocBlockTagEvent.md) | Abstract class representing the base elements of a phpDocumentor event.|
-| [`PostDocBlockExtractionEvent`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/Event/PostDocBlockExtractionEvent.md) | Abstract class representing the base elements of a phpDocumentor event.|
-
-### \phpDocumentor\Reflection\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`UnparsableFile`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/Exception/UnparsableFile.md) | Exception representing any situation where the file is not parsable.|
-| [`UnreadableFile`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/Exception/UnreadableFile.md) | Exception representing any error in the Reflection library due to a file not<br />being readable or accessible.|
-
-### \phpDocumentor\Reflection\FunctionReflector
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ArgumentReflector`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Reflection/FunctionReflector/ArgumentReflector.md) | Basic reflection providing support for events and basic properties as a<br />DocBlock and names.|
-
-### \phpDocumentor\Transformer
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Configuration`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Transformer/Configuration.md) | Configuration definition for the transformer.|
-| [`Exception`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Transformer/Exception.md) | Provides the basic exception for the parser package.|
-| [`ServiceProvider`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Transformer/ServiceProvider.md) | This provider is responsible for registering the transformer component with the given Application.|
-| [`Template`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Transformer/Template.md) | Model representing a template.|
-| [`Transformation`](https://github.com/4dboard/proxy-yxorp/blob/main/docs/classes/phpDocumentor/Transformer/Transformation.md) | Class representing a single Tra
+| [`ConfigCacheFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/ConfigCacheFactoryInterface.md) | Interface for a ConfigCache factory. This factory creates<br />an instance of ConfigCacheInterface and initializes the<br />cache if necessary.|
+| [`ConfigCacheInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/ConfigCacheInterface.md) | Interface for ConfigCache.|
+| [`FileLocatorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/FileLocatorInterface.md) | |
+| [`ResourceCheckerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Symfony/Component/Config/ResourceCheckerInterface.md) | Interface for ResourceCheckers.|
