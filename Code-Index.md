@@ -1016,3 +1016,4 @@
 | [`ShutdownStrategyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Shutdown/ShutdownStrategyInterface.md) | |
 
 ***
+
