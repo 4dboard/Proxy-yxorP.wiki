@@ -29,6 +29,7 @@
 | [`Parsedown`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Parsedown.md) | |
 | [`ParsedownExtra`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ParsedownExtra.md) | |
 | [`ParsedownExtraTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ParsedownExtraTest.md) | |
+| [`PhpToken`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PhpToken.md) | |
 | [`PriorityQueue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PriorityQueue.md) | This file is part of the Cockpit project.|
 | [`RedisLite`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/RedisLite.md) | RedisLite class.|
 | [`SVGSanitizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/SVGSanitizer.md) | Class SVGSanitizer|
@@ -36,24 +37,11 @@
 | [`UnhandledMatchError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/UnhandledMatchError.md) | |
 | [`ValueError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/ValueError.md) | |
 | [`blockListPluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/blockListPluginAction.md) | |
-| [`cacheStoreAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/cacheStoreAction.md) | |
-| [`checkFilesAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/checkFilesAction.md) | |
 | [`cookiePluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/cookiePluginAction.md) | |
 | [`dailyMotionPluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/dailyMotionPluginAction.md) | |
-| [`debubEnablingAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/debubEnablingAction.md) | |
-| [`debugHandlerAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/debugHandlerAction.md) | |
 | [`headerRewritePluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/headerRewritePluginAction.md) | |
 | [`logPluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/logPluginAction.md) | |
-| [`mimeTypesAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/mimeTypesAction.md) | |
-| [`overridePluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/overridePluginAction.md) | |
 | [`proxifyPluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/proxifyPluginAction.md) | |
-| [`proxyClientAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/proxyClientAction.md) | |
-| [`readyCheckAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/readyCheckAction.md) | |
-| [`requestBodyAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/requestBodyAction.md) | |
-| [`requestResponseAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/requestResponseAction.md) | |
-| [`resourceHandlerAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/resourceHandlerAction.md) | |
-| [`setHeadersAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/setHeadersAction.md) | |
-| [`snagHandlerAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/snagHandlerAction.md) | |
 | [`streamPluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/streamPluginAction.md) | |
 | [`twitterPluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/twitterPluginAction.md) | |
 | [`youtubePluginAction`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/youtubePluginAction.md) | |
@@ -164,7 +152,7 @@
 
 | Class | Description |
 |-------|-------------|
-| [`InstalledVersions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Composer/InstalledVersions.md) | |
+| [`InstalledVersions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Composer/InstalledVersions.md) | This class is copied in every Composer installed project and available to all|
 
 ### \Composer\Autoload
 
@@ -185,6 +173,7 @@
 | [`ExpiredException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Firebase/JWT/ExpiredException.md) | |
 | [`JWK`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Firebase/JWT/JWK.md) | JSON Web Key implementation, based on this spec:<br />https://tools.ietf.org/html/draft-ietf-jose-json-web-key-41|
 | [`JWT`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Firebase/JWT/JWT.md) | JSON Web Token implementation, based on this spec:<br />https://tools.ietf.org/html/rfc7519|
+| [`Key`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Firebase/JWT/Key.md) | |
 | [`SignatureInvalidException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Firebase/JWT/SignatureInvalidException.md) | |
 
 ### \Forms\Controller
@@ -204,6 +193,21 @@
 |-------|-------------|
 | [`PrettyVersions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Jean85/PrettyVersions.md) | |
 | [`Version`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Jean85/Version.md) | |
+
+### \Jean85\Exception
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ProvidedPackageException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Jean85/Exception/ProvidedPackageException.md) | |
+| [`ReplacedPackageException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Jean85/Exception/ReplacedPackageException.md) | |
+
+#### Interfaces
+
+| Interface | Description |
+|-----------|-------------|
+| [`VersionMissingExceptionInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/Jean85/Exception/VersionMissingExceptionInterface.md) | |
 
 ### \League\ColorExtractor
 
@@ -323,6 +327,7 @@
 | [`ExtensionMimeTypeDetector`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/League/MimeTypeDetection/ExtensionMimeTypeDetector.md) | |
 | [`FinfoMimeTypeDetector`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/League/MimeTypeDetection/FinfoMimeTypeDetector.md) | |
 | [`GeneratedExtensionToMimeTypeMap`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/League/MimeTypeDetection/GeneratedExtensionToMimeTypeMap.md) | |
+| [`OverridingExtensionToMimeTypeMap`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/League/MimeTypeDetection/OverridingExtensionToMimeTypeMap.md) | |
 
 #### Interfaces
 
@@ -490,10 +495,212 @@
 | [`ListIndexes`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Operation/ListIndexes.md) | Operation for the listIndexes command.|
 | [`MapReduce`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Operation/MapReduce.md) | Operation for the mapReduce command.|
 | [`ModifyCollection`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Operation/ModifyCollection.md) | Operation for the collMod command.|
+| [`RenameCollection`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Operation/RenameCollection.md) | Operation for the renameCollection command.|
 | [`ReplaceOne`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Operation/ReplaceOne.md) | Operation for replacing a single document with the update command.|
 | [`UpdateMany`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Operation/UpdateMany.md) | Operation for updating multiple documents with the update command.|
 | [`UpdateOne`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Operation/UpdateOne.md) | Operation for updating a single document with the update command.|
 | [`Watch`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Operation/Watch.md) | Operation for creating a change stream with the aggregate command.|
+
+### \MongoDB\Tests
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ClientFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/ClientFunctionalTest.md) | Functional tests for the Client class.|
+| [`ClientTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/ClientTest.md) | Unit tests for the Client class.|
+| [`CommandObserver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/CommandObserver.md) | Observes command documents using the driver&#039;s monitoring API.|
+| [`DocumentationExamplesTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/DocumentationExamplesTest.md) | Documentation examples to be parsed for inclusion in the MongoDB manual.|
+| [`FunctionalTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/FunctionalTestCase.md) | |
+| [`FunctionsTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/FunctionsTest.md) | Unit tests for utility functions.|
+| [`PedantryTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/PedantryTest.md) | Pedantic tests that have nothing to do with functional correctness.|
+| [`TestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/TestCase.md) | |
+
+### \MongoDB\Tests\Collection
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`CollectionFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Collection/CollectionFunctionalTest.md) | Functional tests for the Collection class.|
+| [`CrudSpecFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Collection/CrudSpecFunctionalTest.md) | CRUD spec functional tests.|
+| [`FunctionalTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Collection/FunctionalTestCase.md) | Base class for Collection functional tests.|
+
+### \MongoDB\Tests\Command
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`ListCollectionsTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Command/ListCollectionsTest.md) | |
+| [`ListDatabasesTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Command/ListDatabasesTest.md) | |
+
+### \MongoDB\Tests\Database
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`CollectionManagementFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Database/CollectionManagementFunctionalTest.md) | Functional tests for collection management methods.|
+| [`DatabaseFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Database/DatabaseFunctionalTest.md) | Functional tests for the Database class.|
+| [`FunctionalTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Database/FunctionalTestCase.md) | Base class for Database functional tests.|
+
+### \MongoDB\Tests\GridFS
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`BucketFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/GridFS/BucketFunctionalTest.md) | Functional tests for the Bucket class.|
+| [`FunctionalTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/GridFS/FunctionalTestCase.md) | Base class for GridFS functional tests.|
+| [`ReadableStreamFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/GridFS/ReadableStreamFunctionalTest.md) | Functional tests for the internal ReadableStream class.|
+| [`StreamWrapperFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/GridFS/StreamWrapperFunctionalTest.md) | Functional tests for the internal StreamWrapper class.|
+| [`UnusableStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/GridFS/UnusableStream.md) | |
+| [`WritableStreamFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/GridFS/WritableStreamFunctionalTest.md) | Functional tests for the internal WritableStream class.|
+
+### \MongoDB\Tests\Model
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`BSONArrayTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/BSONArrayTest.md) | |
+| [`BSONDocumentTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/BSONDocumentTest.md) | |
+| [`BSONIteratorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/BSONIteratorTest.md) | |
+| [`CachingIteratorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/CachingIteratorTest.md) | |
+| [`ChangeStreamIteratorTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/ChangeStreamIteratorTest.md) | |
+| [`CollectionInfoTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/CollectionInfoTest.md) | |
+| [`DatabaseInfoTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/DatabaseInfoTest.md) | |
+| [`IndexInfoFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/IndexInfoFunctionalTest.md) | |
+| [`IndexInfoTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/IndexInfoTest.md) | |
+| [`IndexInputTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/IndexInputTest.md) | |
+| [`UncloneableObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Model/UncloneableObject.md) | This class is used by the BSONArray and BSONDocument clone tests.|
+
+### \MongoDB\Tests\Operation
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AggregateFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/AggregateFunctionalTest.md) | Base class for Operation functional tests.|
+| [`AggregateTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/AggregateTest.md) | Base class for Operation unit tests.|
+| [`BulkWriteFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/BulkWriteFunctionalTest.md) | Base class for Operation functional tests.|
+| [`BulkWriteTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/BulkWriteTest.md) | Base class for Operation unit tests.|
+| [`CountDocumentsFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/CountDocumentsFunctionalTest.md) | Base class for Operation functional tests.|
+| [`CountDocumentsTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/CountDocumentsTest.md) | Base class for Operation unit tests.|
+| [`CountFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/CountFunctionalTest.md) | Base class for Operation functional tests.|
+| [`CountTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/CountTest.md) | Base class for Operation unit tests.|
+| [`CreateCollectionFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/CreateCollectionFunctionalTest.md) | Base class for Operation functional tests.|
+| [`CreateCollectionTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/CreateCollectionTest.md) | Base class for Operation unit tests.|
+| [`CreateIndexesFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/CreateIndexesFunctionalTest.md) | Base class for Operation functional tests.|
+| [`CreateIndexesTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/CreateIndexesTest.md) | Base class for Operation unit tests.|
+| [`DatabaseCommandFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DatabaseCommandFunctionalTest.md) | Base class for Operation functional tests.|
+| [`DatabaseCommandTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DatabaseCommandTest.md) | Base class for Operation unit tests.|
+| [`DeleteFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DeleteFunctionalTest.md) | Base class for Operation functional tests.|
+| [`DeleteTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DeleteTest.md) | Base class for Operation unit tests.|
+| [`DistinctFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DistinctFunctionalTest.md) | Base class for Operation functional tests.|
+| [`DistinctTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DistinctTest.md) | Base class for Operation unit tests.|
+| [`DropCollectionFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DropCollectionFunctionalTest.md) | Base class for Operation functional tests.|
+| [`DropCollectionTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DropCollectionTest.md) | Base class for Operation unit tests.|
+| [`DropDatabaseFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DropDatabaseFunctionalTest.md) | Base class for Operation functional tests.|
+| [`DropDatabaseTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DropDatabaseTest.md) | Base class for Operation unit tests.|
+| [`DropIndexesFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DropIndexesFunctionalTest.md) | Base class for Operation functional tests.|
+| [`DropIndexesTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/DropIndexesTest.md) | Base class for Operation unit tests.|
+| [`EstimatedDocumentCountTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/EstimatedDocumentCountTest.md) | Base class for Operation unit tests.|
+| [`ExplainFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ExplainFunctionalTest.md) | Base class for Operation functional tests.|
+| [`ExplainTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ExplainTest.md) | Base class for Operation unit tests.|
+| [`FindAndModifyFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FindAndModifyFunctionalTest.md) | Base class for Operation functional tests.|
+| [`FindAndModifyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FindAndModifyTest.md) | Base class for Operation unit tests.|
+| [`FindFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FindFunctionalTest.md) | Base class for Operation functional tests.|
+| [`FindOneAndDeleteTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FindOneAndDeleteTest.md) | Base class for Operation unit tests.|
+| [`FindOneAndReplaceTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FindOneAndReplaceTest.md) | Base class for Operation unit tests.|
+| [`FindOneAndUpdateTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FindOneAndUpdateTest.md) | Base class for Operation unit tests.|
+| [`FindOneFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FindOneFunctionalTest.md) | Base class for Operation functional tests.|
+| [`FindTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FindTest.md) | Base class for Operation unit tests.|
+| [`FunctionalTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/FunctionalTestCase.md) | Base class for Operation functional tests.|
+| [`InsertManyFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/InsertManyFunctionalTest.md) | Base class for Operation functional tests.|
+| [`InsertManyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/InsertManyTest.md) | Base class for Operation unit tests.|
+| [`InsertOneFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/InsertOneFunctionalTest.md) | Base class for Operation functional tests.|
+| [`InsertOneTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/InsertOneTest.md) | Base class for Operation unit tests.|
+| [`ListCollectionNamesFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ListCollectionNamesFunctionalTest.md) | Base class for Operation functional tests.|
+| [`ListCollectionsFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ListCollectionsFunctionalTest.md) | Base class for Operation functional tests.|
+| [`ListDatabaseNamesFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ListDatabaseNamesFunctionalTest.md) | Base class for Operation functional tests.|
+| [`ListDatabasesFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ListDatabasesFunctionalTest.md) | Base class for Operation functional tests.|
+| [`ListIndexesFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ListIndexesFunctionalTest.md) | Base class for Operation functional tests.|
+| [`ListIndexesTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ListIndexesTest.md) | Base class for Operation unit tests.|
+| [`MapReduceFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/MapReduceFunctionalTest.md) | Base class for Operation functional tests.|
+| [`MapReduceTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/MapReduceTest.md) | Base class for Operation unit tests.|
+| [`ModifyCollectionFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ModifyCollectionFunctionalTest.md) | Base class for Operation functional tests.|
+| [`ModifyCollectionTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ModifyCollectionTest.md) | Base class for Operation unit tests.|
+| [`RenameCollectionFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/RenameCollectionFunctionalTest.md) | Base class for Operation functional tests.|
+| [`RenameCollectionTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/RenameCollectionTest.md) | Base class for Operation unit tests.|
+| [`ReplaceOneTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/ReplaceOneTest.md) | Base class for Operation unit tests.|
+| [`TestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/TestCase.md) | Base class for Operation unit tests.|
+| [`UpdateFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/UpdateFunctionalTest.md) | Base class for Operation functional tests.|
+| [`UpdateManyTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/UpdateManyTest.md) | Base class for Operation unit tests.|
+| [`UpdateOneTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/UpdateOneTest.md) | Base class for Operation unit tests.|
+| [`UpdateTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/UpdateTest.md) | Base class for Operation unit tests.|
+| [`WatchFunctionalTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/WatchFunctionalTest.md) | Base class for Operation functional tests.|
+| [`WatchTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/Operation/WatchTest.md) | Although these are unit tests, we extend FunctionalTestCase because Watch is<br />constructed with a Manager instance.|
+
+### \MongoDB\Tests\SpecTests
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`AtlasDataLakeSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/AtlasDataLakeSpecTest.md) | Atlas Data Lake spec tests.|
+| [`ChangeStreamsSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/ChangeStreamsSpecTest.md) | Change Streams spec tests.|
+| [`ClientSideEncryptionSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/ClientSideEncryptionSpecTest.md) | Client-side encryption spec tests.|
+| [`CommandExpectations`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/CommandExpectations.md) | Spec test CommandStartedEvent expectations.|
+| [`CommandMonitoringSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/CommandMonitoringSpecTest.md) | Command monitoring spec tests.|
+| [`Context`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/Context.md) | Execution context for spec tests.|
+| [`DocumentsMatchConstraint`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/DocumentsMatchConstraint.md) | Constraint that checks if one document matches another.|
+| [`DocumentsMatchConstraintTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/DocumentsMatchConstraintTest.md) | |
+| [`ErrorExpectation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/ErrorExpectation.md) | Spec test operation error expectation.|
+| [`FunctionalTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/FunctionalTestCase.md) | Base class for spec test runners.|
+| [`Operation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/Operation.md) | Spec test operation.|
+| [`PrimaryStepDownSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/PrimaryStepDownSpecTest.md) | Base class for spec test runners.|
+| [`ReadWriteConcernSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/ReadWriteConcernSpecTest.md) | Base class for spec test runners.|
+| [`ResultExpectation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/ResultExpectation.md) | Spec test operation result expectation.|
+| [`RetryableReadsSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/RetryableReadsSpecTest.md) | Retryable reads spec tests.|
+| [`RetryableWritesSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/RetryableWritesSpecTest.md) | Retryable writes spec tests.|
+| [`TransactionsSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/SpecTests/TransactionsSpecTest.md) | Transactions spec tests.|
+
+### \MongoDB\Tests\UnifiedSpecTests
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`CollectionData`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/CollectionData.md) | |
+| [`Context`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Context.md) | Execution context for spec tests.|
+| [`EntityMap`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/EntityMap.md) | |
+| [`EventCollector`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/EventCollector.md) | EventCollector handles &quot;storeEventsAsEntities&quot; for client entities.|
+| [`EventObserver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/EventObserver.md) | EventObserver handles &quot;observeEvents&quot; for client entities and assertions for<br />&quot;expectEvents&quot; and special operations (e.g. assertSameLsidOnLastTwoCommands).|
+| [`ExpectedError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/ExpectedError.md) | |
+| [`ExpectedResult`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/ExpectedResult.md) | |
+| [`FailPointObserver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/FailPointObserver.md) | |
+| [`Loop`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Loop.md) | |
+| [`Operation`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Operation.md) | |
+| [`RunOnRequirement`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/RunOnRequirement.md) | |
+| [`UnifiedSpecTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/UnifiedSpecTest.md) | Unified test format spec tests.|
+| [`UnifiedTestCase`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/UnifiedTestCase.md) | Unified test case model class.|
+| [`UnifiedTestRunner`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/UnifiedTestRunner.md) | Unified test runner.|
+| [`Util`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Util.md) | |
+
+### \MongoDB\Tests\UnifiedSpecTests\Constraint
+
+#### Classes
+
+| Class | Description |
+|-------|-------------|
+| [`IsBsonType`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Constraint/IsBsonType.md) | |
+| [`IsBsonTypeTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Constraint/IsBsonTypeTest.md) | |
+| [`Matches`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Constraint/Matches.md) | Constraint that checks if one value matches another.|
+| [`MatchesTest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Constraint/MatchesTest.md) | |
+| [`SerializableArray`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Constraint/SerializableArray.md) | |
+| [`SerializableObject`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/MongoDB/Tests/UnifiedSpecTests/Constraint/SerializableObject.md) | |
 
 ### \MongoHybrid
 
@@ -530,14 +737,11 @@
 | [`POP3`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PHPMailer/PHPMailer/POP3.md) | PHPMailer POP-Before-SMTP Authentication Class.|
 | [`SMTP`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PHPMailer/PHPMailer/SMTP.md) | PHPMailer RFC821 SMTP email transport class.|
 
-### \PackageVersions
+#### Interfaces
 
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Installer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PackageVersions/Installer.md) | |
-| [`Versions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PackageVersions/Versions.md) | This class is generated by composer/package-versions-deprecated, specifically by|
+| Interface | Description |
+|-----------|-------------|
+| [`OAuthTokenProvider`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/PHPMailer/PHPMailer/OAuthTokenProvider.md) | OAuthTokenProvider - OAuth2 token provider interface.|
 
 ### \SimpleStorage
 
@@ -584,436 +788,4 @@
 |-------|-------------|
 | [`SimpleImage`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/claviska/SimpleImage.md) | A PHP class that makes working with images as simple as possible.|
 
-### \yxorP\events
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ev`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/events/ev.md) | ev eventloop|
-| [`revolt`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/events/revolt.md) | |
-| [`select`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/events/select.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`eventInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/events/eventInterface.md) | |
-
-### \yxorP\http
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`cache`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/http/cache.md) | |
-| [`paramStore`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/http/paramStore.md) | |
-| [`request`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/http/request.md) | |
-| [`response`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/http/response.md) | |
-| [`timer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/http/timer.md) | |
-| [`worker`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/http/worker.md) | |
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`actionState`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/http/actionState.md) | |
-
-### \yxorP\minify
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`areplacer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/areplacer.md) | |
-| [`attributesSimplifier`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/attributesSimplifier.md) | |
-| [`htmlCommentsRemover`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/htmlCommentsRemover.md) | |
-| [`inlineCssMinifier`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/inlineCssMinifier.md) | |
-| [`inlineJavascriptMinifier`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/inlineJavascriptMinifier.md) | |
-| [`minify`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/minify.md) | |
-| [`quotesRemover`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/quotesRemover.md) | |
-| [`whitespacesRemover`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/whitespacesRemover.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`minfyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/minify/minfyInterface.md) | |
-
-### \yxorP\parser
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`domain`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/domain.md) | |
-| [`idna`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/idna.md) | |
-| [`idnaInfo`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/idnaInfo.md) | |
-| [`resolvedDomain`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/resolvedDomain.md) | |
-| [`rules`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/rules.md) | |
-| [`stream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/stream.md) | |
-| [`suffix`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/suffix.md) | |
-| [`syntaxError`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/syntaxError.md) | |
-| [`topLevelDomains`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/topLevelDomains.md) | |
-| [`unableToLoadPublicSuffixList`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/unableToLoadPublicSuffixList.md) | |
-| [`unableToLoadResource`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/unableToLoadResource.md) | |
-| [`unableToLoadTopLevelDomainList`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/unableToLoadTopLevelDomainList.md) | |
-| [`unableToResolveDomain`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/unableToResolveDomain.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`aHostInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/aHostInterface.md) | |
-| [`cannotProcessHostInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/cannotProcessHostInterface.md) | |
-| [`domainNameInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/domainNameInterface.md) | |
-| [`domainNameProviderInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/domainNameProviderInterface.md) | |
-| [`domainNameResolverInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/domainNameResolverInterface.md) | |
-| [`effectiveTopLevelDomainInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/effectiveTopLevelDomainInterface.md) | |
-| [`publicSuffixListInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/publicSuffixListInterface.md) | |
-| [`resolvedInterfaceDomainNameInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/resolvedInterfaceDomainNameInterface.md) | |
-| [`resourceUriInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/resourceUriInterface.md) | |
-| [`topInterfaceLevelDomainListInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/topInterfaceLevelDomainListInterface.md) | |
-
-### \yxorP\parser\Storage
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`psrStorageFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/psrStorageFactory.md) | |
-| [`publicSuffixListPsr16Cache`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/publicSuffixListPsr16Cache.md) | |
-| [`publicSuffixListPsr18Client`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/publicSuffixListPsr18Client.md) | |
-| [`rulesStorage`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/rulesStorage.md) | |
-| [`timeToLive`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/timeToLive.md) | |
-| [`topLevelDomainListPsr16Cache`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/topLevelDomainListPsr16Cache.md) | |
-| [`topLevelDomainListPsr18Client`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/topLevelDomainListPsr18Client.md) | |
-| [`topLevelDomainsStorage`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/topLevelDomainsStorage.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`publicSuffixListCacheInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/publicSuffixListCacheInterface.md) | |
-| [`publicSuffixListClientInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/publicSuffixListClientInterface.md) | |
-| [`publicSuffixListStorageFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/publicSuffixListStorageFactoryInterface.md) | |
-| [`publicSuffixListStorageInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/publicSuffixListStorageInterface.md) | |
-| [`topLevelDomainListCacheInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/topLevelDomainListCacheInterface.md) | |
-| [`topLevelDomainListClientInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/topLevelDomainListClientInterface.md) | |
-| [`topLevelDomainListStorageFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/topLevelDomainListStorageFactoryInterface.md) | |
-| [`topLevelDomainListStorageInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/parser/Storage/topLevelDomainListStorageInterface.md) | |
-
-### \yxorP\protocols
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`frame`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/frame.md) | |
-| [`http`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/http.md) | |
-| [`text`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/text.md) | |
-| [`websocket`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/websocket.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`protocolInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/protocolInterface.md) | |
-
-### \yxorP\protocols\Http
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Session`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/Session.md) | |
-| [`SessionException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/SessionException.md) | |
-| [`chunk`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/chunk.md) | |
-| [`request`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/request.md) | |
-| [`response`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/response.md) | |
-| [`serverSentEvents`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/serverSentEvents.md) | |
-
-### \yxorP\protocols\Http\Session
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`fileSessionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/Session/fileSessionHandler.md) | |
-| [`redisClusterSessionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/Session/redisClusterSessionHandler.md) | |
-| [`redisSessionHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/Session/redisSessionHandler.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`sessionHandlerInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/protocols/Http/Session/sessionHandlerInterface.md) | |
-
-### \yxorP\proxy
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Client`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Client.md) | |
-| [`HandlerStack`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/HandlerStack.md) | |
-| [`MessageFormatter`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/MessageFormatter.md) | |
-| [`Middleware`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Middleware.md) | |
-| [`Pool`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Pool.md) | |
-| [`PrepareBodyMiddleware`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/PrepareBodyMiddleware.md) | |
-| [`RedirectMiddleware`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/RedirectMiddleware.md) | |
-| [`RequestOptions`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/RequestOptions.md) | |
-| [`RetryMiddleware`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/RetryMiddleware.md) | |
-| [`TransferStats`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/TransferStats.md) | |
-| [`UriTemplate`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/UriTemplate.md) | |
-| [`Utils`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Utils.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ClientInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/ClientInterface.md) | |
-
-### \yxorP\proxy\Apromise
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AARejectionException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/AARejectionException.md) | |
-| [`AggregateExceptionAA`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/AggregateExceptionAA.md) | |
-| [`CancellationExceptionAA`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/CancellationExceptionAA.md) | |
-| [`Coroutine`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/Coroutine.md) | |
-| [`EachPromise`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/EachPromise.md) | |
-| [`FulfilledPromise`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/FulfilledPromise.md) | |
-| [`Promise`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/Promise.md) | |
-| [`RejectedPromise`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/RejectedPromise.md) | |
-| [`TaskQueue`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/TaskQueue.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`PromiseInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/PromiseInterface.md) | |
-| [`PromisorInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/PromisorInterface.md) | |
-| [`TaskQueueInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Apromise/TaskQueueInterface.md) | |
-
-### \yxorP\proxy\Cookie
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CookieJar`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Cookie/CookieJar.md) | |
-| [`FileCookieJar`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Cookie/FileCookieJar.md) | |
-| [`SessionCookieJar`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Cookie/SessionCookieJar.md) | |
-| [`SetCookie`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Cookie/SetCookie.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`CookieJarInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Cookie/CookieJarInterface.md) | |
-
-### \yxorP\proxy\Exception
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AATransferException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/AATransferException.md) | |
-| [`ArequestExceptionAA`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/ArequestExceptionAA.md) | |
-| [`BadResponseException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/BadResponseException.md) | |
-| [`ClientException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/ClientException.md) | |
-| [`ConnectException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/ConnectException.md) | |
-| [`InvalidArgumentException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/InvalidArgumentException.md) | |
-| [`SeekException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/SeekException.md) | |
-| [`ServerException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/ServerException.md) | |
-| [`TooManyRedirectsException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/TooManyRedirectsException.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ProxyException`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Exception/ProxyException.md) | |
-
-### \yxorP\proxy\Handler
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CurlFactory`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Handler/CurlFactory.md) | |
-| [`CurlHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Handler/CurlHandler.md) | |
-| [`CurlMultiHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Handler/CurlMultiHandler.md) | |
-| [`EasyHandle`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Handler/EasyHandle.md) | |
-| [`MockHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Handler/MockHandler.md) | |
-| [`Proxy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Handler/Proxy.md) | |
-| [`StreamHandler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Handler/StreamHandler.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`CurlFactoryInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Handler/CurlFactoryInterface.md) | |
-
-### \yxorP\proxy\Psr7
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`AppendStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/AppendStream.md) | |
-| [`BufferStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/BufferStream.md) | |
-| [`CachingStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/CachingStream.md) | |
-| [`DroppingStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/DroppingStream.md) | |
-| [`FnStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/FnStream.md) | |
-| [`InflateStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/InflateStream.md) | |
-| [`LazyOpenStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/LazyOpenStream.md) | |
-| [`LimitStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/LimitStream.md) | |
-| [`MultipartStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/MultipartStream.md) | |
-| [`NoSeekStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/NoSeekStream.md) | |
-| [`PumpStream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/PumpStream.md) | |
-| [`Request`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/Request.md) | |
-| [`Response`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/Response.md) | |
-| [`Rfc7230`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/Rfc7230.md) | |
-| [`ServerRequest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/ServerRequest.md) | |
-| [`Stream`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/Stream.md) | |
-| [`StreamWrapper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/StreamWrapper.md) | |
-| [`UploadedFile`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/UploadedFile.md) | |
-| [`Uri`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/Uri.md) | |
-| [`UriNormalizer`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/UriNormalizer.md) | |
-| [`UriResolver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/UriResolver.md) | |
-
-#### Traits
-
-| Trait | Description |
-|-------|-------------|
-| [`AStreamDecoratorTrait`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/AStreamDecoratorTrait.md) | |
-| [`MessageTrait`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/proxy/Psr7/MessageTrait.md) | |
-
-### \yxorP\psr\Http\Message
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`MessageInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/psr/Http/Message/MessageInterface.md) | HTTP messages consist of requests from a client to a server and responses<br />from a server to a client. This interface defines the methods common to<br />each.|
-| [`RequestInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/psr/Http/Message/RequestInterface.md) | Representation of an outgoing, client-side request.|
-| [`ResponseInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/psr/Http/Message/ResponseInterface.md) | Representation of an outgoing, server-side response.|
-| [`ServerRequestInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/psr/Http/Message/ServerRequestInterface.md) | Representation of an incoming, server-side HTTP request.|
-| [`StreamInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/psr/Http/Message/StreamInterface.md) | Describes a data stream.|
-| [`UploadedFileInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/psr/Http/Message/UploadedFileInterface.md) | Value object representing a file uploaded through an HTTP request.|
-| [`UriInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/psr/Http/Message/UriInterface.md) | Value object representing a URI.|
-
-### \yxorP\snag
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Client`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Client.md) | |
-| [`Configuration`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Configuration.md) | |
-| [`Env`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Env.md) | |
-| [`ErrorTypes`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/ErrorTypes.md) | |
-| [`Handler`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Handler.md) | |
-| [`HttpClient`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/HttpClient.md) | |
-| [`Pipeline`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Pipeline.md) | |
-| [`Report`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Report.md) | |
-| [`SessionTracker`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/SessionTracker.md) | |
-| [`Stacktrace`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Stacktrace.md) | |
-| [`Utils`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Utils.md) | |
-
-### \yxorP\snag\Breadcrumbs
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Breadcrumb`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Breadcrumbs/Breadcrumb.md) | |
-| [`Recorder`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Breadcrumbs/Recorder.md) | |
-
-### \yxorP\snag\Callbacks
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`CustomUser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Callbacks/CustomUser.md) | |
-| [`EnvironmentData`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Callbacks/EnvironmentData.md) | |
-| [`GlobalMetaData`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Callbacks/GlobalMetaData.md) | |
-| [`RequestContext`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Callbacks/RequestContext.md) | |
-| [`RequestCookies`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Callbacks/RequestCookies.md) | |
-| [`RequestMetaData`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Callbacks/RequestMetaData.md) | |
-| [`RequestSession`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Callbacks/RequestSession.md) | |
-| [`RequestUser`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Callbacks/RequestUser.md) | |
-
-### \yxorP\snag\DateTime
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`Clock`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/DateTime/Clock.md) | |
-| [`Date`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/DateTime/Date.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ClockInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/DateTime/ClockInterface.md) | |
-
-### \yxorP\snag\Internal
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`ProxyCompat`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Internal/ProxyCompat.md) | |
-
-### \yxorP\snag\Middleware
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BreadcrumbData`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Middleware/BreadcrumbData.md) | |
-| [`CallbackBridge`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Middleware/CallbackBridge.md) | |
-| [`DiscardClasses`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Middleware/DiscardClasses.md) | |
-| [`NotificationSkipper`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Middleware/NotificationSkipper.md) | |
-| [`SessionData`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Middleware/SessionData.md) | |
-
-### \yxorP\snag\Request
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`BasicResolver`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Request/BasicResolver.md) | |
-| [`ConsoleRequest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Request/ConsoleRequest.md) | |
-| [`NullRequest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Request/NullRequest.md) | |
-| [`PhpRequest`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Request/PhpRequest.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`RequestInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Request/RequestInterface.md) | |
-| [`ResolverInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Request/ResolverInterface.md) | |
-
-### \yxorP\snag\Shutdown
-
-#### Classes
-
-| Class | Description |
-|-------|-------------|
-| [`PhpShutdownStrategy`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Shutdown/PhpShutdownStrategy.md) | |
-
-#### Interfaces
-
-| Interface | Description |
-|-----------|-------------|
-| [`ShutdownStrategyInterface`](https://github.com/4dboard/proxy-yxorp/tree/main/docs/classes/yxorP/snag/Shutdown/ShutdownStrategyInterface.md) | |
-
 ***
-
